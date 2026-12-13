@@ -54,6 +54,16 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 .pr{font-size:22px;font-weight:800;color:var(--r);text-align:right}
 .meta{font-size:14px;color:var(--mut)}
 .deal .lnk{padding:0;min-height:36px;width:100%;text-align:right}
+.ed{background:none;border:0;color:var(--mut);width:40px;height:44px;font-size:19px;flex:none}
+#hint{margin:-4px 0 10px;font-size:15px}
+#hint button{background:var(--y);color:#14201a;border:0;border-radius:8px;padding:8px 12px;font-weight:700;margin:4px 6px 0 0}
+.ov{position:fixed;inset:0;background:#0008;display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.ov[hidden]{display:none}
+.sheet{background:var(--bg);width:100%;max-width:720px;border-radius:18px 18px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
+.sheet h3{margin:0;font-size:20px}
+.sheet input,.sheet select{height:50px;border:2px solid var(--line);border-radius:12px;padding:0 12px;background:var(--bg);color:var(--ink);width:100%}
+.row{display:flex;gap:8px}.row .btn{flex:1}
+.btn.sec{background:var(--card);color:var(--ink)}
 .off{background:var(--y);color:#14201a;text-align:center;font-size:14px;font-weight:600;padding:6px}
 </style>
 </head>
@@ -73,6 +83,7 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <select id="addC" aria-label="Kategorie"></select>
 <button class="btn" type="submit">Dazu</button>
 </form>
+<div id="hint"></div>
 <div class="bar"><div class="prog"><i id="pg"></i></div><span id="pt" style="font-size:14px;color:var(--mut)"></span></div>
 <div class="bar"><button class="lnk" id="onlyNeed">Nur was noch fehlt</button><button class="lnk" id="reset">Alle Haken weg</button></div>
 <div id="list"></div>
@@ -84,6 +95,12 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div id="deals"></div>
 </section>
 </main>
+<div class="ov" id="ov" hidden><form class="sheet" id="edF">
+<h3>Produkt ändern</h3>
+<input id="edN" aria-label="Name" autocomplete="off">
+<select id="edC" aria-label="Kategorie"></select>
+<div class="row"><button type="button" class="btn sec" id="edX">Abbrechen</button><button class="btn" type="submit">Speichern</button></div>
+</form></div>
 <script>
 {
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Sonstiges"];
@@ -98,12 +115,25 @@ let items=load("items",null);
 if(!items){items=[];for(const c in START)for(const n of START[c])items.push({id:norm(n)+Math.random().toString(36).slice(2,6),name:n,cat:c,checked:false});save("items",items)}
 let data=load("angebote",{deals:[]}),need=false,mkt="Alle";
 const deals=()=>Array.isArray(data.deals)?data.deals:[];
-$("addC").innerHTML=CATS.map(c=>`<option>${c}</option>`).join("");
+$("addC").innerHTML=$("edC").innerHTML=CATS.map(c=>`<option>${c}</option>`).join("");
 const num=p=>parseFloat(String(p).replace(/[^\d,.]/g,"").replace(",","."))||999;
+// Tippfehler-Toleranz: Abstand zwischen zwei Wörtern (Levenshtein)
+function lev(a,b){if(a===b)return 0;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
+const tol=w=>w.length>=7?2:w.length>=4?1:0;
+const close=(a,b)=>a.includes(b)||(b.includes(a)&&a.length>3)||lev(a,b)<=Math.min(tol(a),tol(b));
+const words=s=>norm(s).split(/[^a-z0-9äöüß]+/).filter(x=>x.length>3);
 function dealFor(name){const n=norm(name);if(n.length<3)return null;
-  const w=n.split(/[\s-]+/).filter(x=>x.length>3);
-  const h=deals().filter(d=>{const p=norm(d.produkt);return p.includes(n)||w.some(x=>p.includes(x))});
+  const w=words(name);
+  const h=deals().filter(d=>{const p=norm(d.produkt);if(p.includes(n))return true;const pw=words(d.produkt);return w.some(x=>pw.some(y=>close(y,x)))});
   return h.sort((a,b)=>num(a.preis)-num(b.preis))[0]||null}
+// Kategorie automatisch erraten
+const KW={"Obst":"apfel äpfel banane birne orange mandarine clementine nektarine pfirsich kiwi mango ananas traube beere erdbeer himbeer heidelbeer blaubeer zitrone limette melone kirsche pflaume obst avocado","Gemüse":"kartoffel zwiebel tomate gurke lauch karotte möhre paprika salat petersilie knoblauch brokkoli zucchini spinat pilz champignon kohl gemüse ingwer dill basilikum mais rucola","Milch & Eier":"milch joghurt skyr quark käse butter sahne schmand kefir ei eier actimel mozzarella philadelphia frischkäse hüttenkäse rjaschenka ayran géramont gouda","Fleisch":"hähnchen huhn pute rind schwein hack bacon speck wurst salami schinken steak burger patties fisch lachs thunfisch würstchen","Getränke":"wasser saft cola fanta sprite tee kaffee eiskaffee bier wein limo energy oatly smoothie","Tiefkühl":"tiefkühl pizza tk eis pommes","Vorrat":"nudel spaghetti reis mehl zucker salz öl essig ketchup senf mayo honig müsli hafer haferflocken brot toast nuss nüsse walnuss konserve dose soße kebab tortilla backpulver olivenöl sonnenblumenöl rapsöl"};
+function guessCat(name){const ws=words(name);for(const c in KW){const ks=KW[c].split(" ");if(ws.some(w=>ks.some(k=>{k=norm(k);return w===k||(k.length>=4&&(w.includes(k)||lev(w,k)<=Math.min(tol(w),tol(k))))})))return c}return null}
+const VOCAB=()=>[...new Set([...Object.values(START).flat(),...items.map(i=>i.name),...deals().map(d=>d.produkt)])];
+function suggest(name){const n=norm(name.trim());if(n.length<4)return null;
+  const v=VOCAB();if(v.some(x=>norm(x)===n))return null;
+  let best=null,bd=9;for(const x of v){const d=lev(n,norm(x));if(d<bd){bd=d;best=x}}
+  return bd>0&&bd<=Math.max(1,tol(n))?best:null}
 const isMine=d=>d.meins||items.some(i=>dealFor(i.name)===d);
 function renderList(){
   const done=items.filter(i=>i.checked).length;
@@ -114,7 +144,7 @@ function renderList(){
   const show=items.filter(i=>!need||!i.checked);
   $("list").innerHTML=items.length?CATS.map(c=>{const r=show.filter(i=>(i.cat||"Sonstiges")===c).sort((a,b)=>a.name.localeCompare(b.name,"de"));
     return r.length?`<h2>${c}</h2><ul>${r.map(i=>{const d=dealFor(i.name);
-      return `<li class="it${i.checked?" done":""}"><label><input type="checkbox" data-id="${esc(i.id)}"${i.checked?" checked":""}><span><span class="nm">${esc(i.name)}</span>${d?`<span class="tag">${esc(d.markt)} ${esc(d.preis)}</span>`:""}</span></label><button class="del" data-del="${esc(i.id)}" aria-label="${esc(i.name)} löschen">×</button></li>`}).join("")}</ul>`:""}).join(""):'<p class="note">Noch keine Produkte. Füg oben welche hinzu.</p>';
+      return `<li class="it${i.checked?" done":""}"><label><input type="checkbox" data-id="${esc(i.id)}"${i.checked?" checked":""}><span><span class="nm">${esc(i.name)}</span>${d?`<span class="tag">${esc(d.markt)} ${esc(d.preis)}</span>`:""}</span></label><button class="ed" data-ed="${esc(i.id)}" aria-label="${esc(i.name)} ändern">✎</button><button class="del" data-del="${esc(i.id)}" aria-label="${esc(i.name)} löschen">×</button></li>`}).join("")}</ul>`:""}).join(""):'<p class="note">Noch keine Produkte. Füg oben welche hinzu.</p>';
 }
 function renderDeals(){
   $("chips").innerHTML=MARKETS.map(m=>`<button data-m="${m}" aria-pressed="${m===mkt}">${m}</button>`).join("");
@@ -133,9 +163,24 @@ $("onlyNeed").onclick=()=>{need=!need;renderList()};
 $("mineOnly").onchange=renderDeals;
 $("chips").onclick=e=>{const b=e.target.closest("[data-m]");if(b){mkt=b.dataset.m;renderDeals()}};
 function addItem(name,cat){name=name.trim();if(!name||items.some(i=>norm(i.name)===norm(name)))return;items.push({id:norm(name)+Date.now(),name,cat,checked:false});commit()}
-$("addF").onsubmit=e=>{e.preventDefault();addItem($("addN").value,$("addC").value);$("addN").value=""};
+let catTouched=false;
+$("addC").onchange=()=>catTouched=true;
+$("addN").oninput=()=>{const v=$("addN").value;
+  if(!catTouched){const g=guessCat(v);if(g)$("addC").value=g}
+  const s=suggest(v);
+  $("hint").innerHTML=s?`Meintest du <button type="button" id="sug">${esc(s)}</button>`:"";
+  if(s)$("sug").onclick=()=>{$("addN").value=s;if(!catTouched){const g=guessCat(s);if(g)$("addC").value=g}$("hint").innerHTML="";$("addN").focus()}};
+$("addF").onsubmit=e=>{e.preventDefault();const v=$("addN").value;if(!v.trim())return;
+  if(items.some(i=>norm(i.name)===norm(v.trim()))){$("hint").textContent="Steht schon auf deiner Liste.";return}
+  addItem(v,$("addC").value);$("addN").value="";$("hint").innerHTML="";catTouched=false;$("addC").value="Obst"};
 $("list").onchange=e=>{const i=items.find(x=>x.id===e.target.dataset.id);if(i){i.checked=e.target.checked;commit()}};
-$("list").onclick=e=>{const id=e.target.dataset.del;if(id){items=items.filter(x=>x.id!==id);commit()}};
+let editing=null;
+$("list").onclick=e=>{const id=e.target.dataset.del;if(id){items=items.filter(x=>x.id!==id);commit();return}
+  const ed=e.target.dataset.ed;if(ed){editing=items.find(x=>x.id===ed);if(!editing)return;$("edN").value=editing.name;$("edC").value=editing.cat||"Sonstiges";$("ov").hidden=false}};
+const closeEd=()=>{$("ov").hidden=true;editing=null};
+$("edX").onclick=closeEd;
+$("ov").onclick=e=>{if(e.target===$("ov"))closeEd()};
+$("edF").onsubmit=e=>{e.preventDefault();const n=$("edN").value.trim();if(editing&&n){editing.name=n;editing.cat=$("edC").value;commit()}closeEd()};
 $("deals").onclick=e=>{const k=e.target.dataset.addd;if(k==null)return;addItem(deals()[k].produkt,"Sonstiges");e.target.textContent="✓ drauf"};
 $("reset").onclick=()=>{items.forEach(i=>i.checked=false);commit()};
 render();
