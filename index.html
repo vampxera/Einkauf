@@ -31,7 +31,7 @@ header{background:var(--g);color:#fff;padding:calc(12px + env(safe-area-inset-to
 h1{margin:0;font-size:30px;line-height:1.05;font-weight:800}
 .sub{opacity:.85;font-size:14px;margin:4px 0 8px}
 .tabs{display:flex;gap:4px}
-.tabs button{flex:1;background:none;border:0;color:#fff;padding:12px 8px;font-weight:700;border-bottom:4px solid transparent;opacity:.75}
+.tabs button{flex:1;background:none;border:0;color:#fff;padding:12px 2px;font-weight:700;white-space:nowrap;font-size:15px;border-bottom:4px solid transparent;opacity:.75}
 .tabs button[aria-selected=true]{border-color:var(--y);opacity:1}
 .cnt{display:inline-block;background:var(--y);color:#14201a;border-radius:99px;padding:0 8px;font-size:13px;margin-left:6px}
 .off{background:var(--y);color:#14201a;text-align:center;font-size:14px;font-weight:600;padding:6px}
@@ -76,6 +76,17 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 .near .st span{color:var(--mut);white-space:nowrap}
 .near .btn{width:100%;margin-top:8px;height:44px}
 .near .mut{color:var(--mut);font-size:14px}
+#mapBox{position:relative;margin:0 -16px}
+#map{height:calc(100vh - 250px);height:calc(100dvh - 250px);min-height:320px;background:var(--card)}
+#locBtn{position:absolute;right:12px;bottom:12px;z-index:500;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#0c6b3c;box-shadow:0 2px 10px #0004;display:grid;place-items:center}
+#mapChips button{display:inline-flex;align-items:center;gap:6px}
+#mapChips i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.leaflet-popup-content{font:15px/1.4 -apple-system,system-ui,sans-serif;margin:12px 14px}
+.leaflet-popup-content b{font-size:17px}
+.pp{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.pp button,.pp a{border:0;border-radius:10px;padding:8px 10px;font-weight:700;font-size:14px;text-decoration:none;background:#0c6b3c;color:#fff!important;cursor:pointer}
+.pp a{background:#e8efe9;color:#14201a!important}
+.icb{width:48px;height:48px;padding:0;display:grid;place-items:center;flex:none}
 .ov{position:fixed;inset:0;background:#0009;display:flex;align-items:flex-end;justify-content:center;z-index:20}
 .ov[hidden],.toast[hidden]{display:none}
 .sheet{background:var(--bg);width:100%;max-width:720px;border-radius:18px 18px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
@@ -93,6 +104,7 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div class="tabs" role="tablist">
 <button role="tab" id="t-liste" aria-selected="true"><span data-t="tabList">Liste</span> <span class="cnt" id="c-liste">0</span></button>
 <button role="tab" id="t-ang" aria-selected="false"><span data-t="tabDeals">Angebote</span> <span class="cnt" id="c-ang">0</span></button>
+<button role="tab" id="t-map" aria-selected="false"><span data-t="tabMap">Karte</span></button>
 </div></div></header>
 <div class="off" id="off" hidden data-t="offline">Offline – du siehst die zuletzt geladenen Angebote</div>
 <main>
@@ -117,8 +129,13 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <button type="button" class="btn sec" id="more" hidden style="width:100%"></button>
 <details class="near" id="notif" style="margin-top:16px"><summary style="font-weight:700;cursor:pointer;min-height:32px" data-t="nTitle">🔔 Mitteilungen bei neuen Angeboten</summary>
 <ol style="padding-left:20px;margin:10px 0" id="nSteps"></ol>
-<div class="row"><input class="f" id="nTopic" readonly value="einkauf-vampxera-q7m4x9" aria-label="Thema" style="font-family:ui-monospace,monospace;font-size:15px"><button type="button" class="btn" id="nCopy" data-t="nCopy">Kopieren</button></div>
+<div class="row"><input class="f" id="nTopic" readonly value="einkauf-vampxera-q7m4x9" aria-label="Thema" style="font-family:ui-monospace,monospace;font-size:15px"><button type="button" class="btn sec icb" id="nCopy"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
 </details>
+</section>
+<section id="v-map" hidden>
+<div class="chips" id="mapChips"></div>
+<div id="mapBox"><div id="map"></div><button type="button" id="locBtn" aria-label="Mein Standort"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button></div>
+<p class="note" id="mapInfo" style="margin-top:10px"></p>
 </section>
 </main>
 <div class="ov" id="ov" hidden><form class="sheet" id="edF" autocomplete="off">
@@ -130,7 +147,7 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU" data-t="undo">Rückgängig</button></div>
 <script>
 {
-const VER="7";
+const VER="8";
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Drogerie & Haushalt","Sonstiges"];
 const MARKETS=["Alle","Nähe","Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
 const CHAINS=["Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
@@ -153,11 +170,11 @@ const sameName=(a,b)=>{a=norm(a);b=norm(b);return a===b||close2(a,b,Math.min(tol
 
 
 const T={
-de:{nTitle:"🔔 Mitteilungen bei neuen Angeboten",nCopy:"Kopieren",nCopied:"Kopiert ✓",nSteps:["Lade die kostenlose App „ntfy“ aus dem App Store bzw. Play Store.","Öffne ntfy, tippe auf „+“ (Thema abonnieren).","Füge dieses Thema ein und tippe auf „Abonnieren“:"],nearChip:"📍 In der Nähe",nearTitle:"📍 Supermärkte in deiner Nähe",nearFind:"📍 Märkte in meiner Nähe finden",nearUpd:"Standort aktualisieren",nearWait:"Suche Märkte in deiner Nähe …",nearNone:"Keine passenden Märkte im Umkreis von 2 km gefunden.",nearErr:"Standort nicht verfügbar. Bitte Standortzugriff für die App erlauben.",nearNet:"Märkte konnten nicht geladen werden (kein Internet?).",nearAge:a=>`Stand: ${a}`,nearHint:"Ohne Standort werden alle Märkte angezeigt.",searchPh:"Angebote durchsuchen …",allCats:"Alle Kategorien",more:n=>`Mehr anzeigen (${n} weitere)`,found:n=>`${n} Treffer`,title:"Einkauf",tabList:"Liste",tabDeals:"Angebote",offline:"Offline – du siehst die zuletzt geladenen Angebote",addPh:"Produkt hinzufügen …",add:"Dazu",reset:"Alle Haken weg",mineOnly:"Nur meine Produkte",editTitle:"Produkt ändern",cancel:"Abbrechen",save:"Speichern",undo:"Rückgängig",
+de:{tabMap:"Karte",mapAll:"Alle",mapLoading:"Karte wird geladen …",mapNoData:"Die Supermarkt-Daten werden gerade erstellt. Bitte in ein paar Minuten nochmal öffnen.",mapInfo:(n,s)=>`${n} Märkte auf der Karte. Tippe auf einen Punkt für Details. Daten: OpenStreetMap, Stand ${s}.`,ppDeals:n=>`Angebote (${n})`,ppRoute:"Route",locate:"Mein Standort",nearShow:"Auf Karte zeigen",nCopyA:"Thema kopieren",nTitle:"🔔 Mitteilungen bei neuen Angeboten",nCopy:"Kopieren",nCopied:"Kopiert ✓",nSteps:["Lade die kostenlose App „ntfy“ aus dem App Store bzw. Play Store.","Öffne ntfy, tippe auf „+“ (Thema abonnieren).","Füge dieses Thema ein und tippe auf „Abonnieren“:"],nearChip:"📍 In der Nähe",nearTitle:"📍 Supermärkte in deiner Nähe",nearFind:"📍 Märkte in meiner Nähe finden",nearUpd:"Standort aktualisieren",nearWait:"Suche Märkte in deiner Nähe …",nearNone:"Keine passenden Märkte im Umkreis von 2 km gefunden.",nearErr:"Standort nicht verfügbar. Erlaube den Standort: Einstellungen → Datenschutz → Ortungsdienste → Safari-Websites (bzw. bei Android: Chrome) → „Beim Verwenden“.",nearNet:"Die Supermarkt-Liste konnte nicht geladen werden. Bitte einmal mit Internet öffnen.",nearAge:a=>`Stand: ${a}`,nearHint:"Ohne Standort werden alle Märkte angezeigt.",searchPh:"Angebote durchsuchen …",allCats:"Alle Kategorien",more:n=>`Mehr anzeigen (${n} weitere)`,found:n=>`${n} Treffer`,title:"Einkauf",tabList:"Liste",tabDeals:"Angebote",offline:"Offline – du siehst die zuletzt geladenen Angebote",addPh:"Produkt hinzufügen …",add:"Dazu",reset:"Alle Haken weg",mineOnly:"Nur meine Produkte",editTitle:"Produkt ändern",cancel:"Abbrechen",save:"Speichern",undo:"Rückgängig",
  sub:"Deine Einkaufsliste",subDeals:(n,w)=>`${n} Angebote · ${w}`,prog:(a,b)=>`${a} von ${b} im Wagen`,onlyNeed:"Nur was noch fehlt",showAll:"Alle zeigen",empty:"Noch keine Produkte. Füg oben welche hinzu.",allDone:"Alles im Wagen! 🎉",
  all:"Alle",until:"bis",addList:"+ Liste",noneFilter:"Nichts gefunden für diesen Filter.",noDeals:"Noch keine Angebote. Sie kommen montags und donnerstags früh automatisch rein.",dealsInfo:(w,a)=>`${w||"Aktuelle Angebote"}${a?" · aktualisiert "+a:""}. Gelb = steht auf deiner Liste.`,
  didYouMean:"Meintest du",unknown:v=>`⚠️ „${v}“ kenne ich nicht. Vertippt?`,force:"Trotzdem hinzufügen",dup:v=>`„${v}“ steht schon auf deiner Liste.`,deleted:v=>`„${v}“ gelöscht`,exists:v=>`„${v}“ gibt's schon`,onList:v=>`„${v}“ steht auf der Liste`,added:v=>`„${v}“ hinzugefügt`,unchecked:"Alle Haken entfernt",edit:v=>`${v} ändern`,del:v=>`${v} löschen`},
-ru:{nTitle:"🔔 Уведомления о новых акциях",nCopy:"Копировать",nCopied:"Скопировано ✓",nSteps:["Скачайте бесплатное приложение «ntfy» из App Store или Play Store.","Откройте ntfy и нажмите «+» (подписаться на тему).","Вставьте эту тему и нажмите «Подписаться»:"],nearChip:"📍 Рядом",nearTitle:"📍 Супермаркеты рядом",nearFind:"📍 Найти магазины рядом",nearUpd:"Обновить местоположение",nearWait:"Ищу магазины рядом …",nearNone:"Подходящих магазинов в радиусе 2 км не найдено.",nearErr:"Местоположение недоступно. Разрешите приложению доступ к геолокации.",nearNet:"Не удалось загрузить магазины (нет интернета?).",nearAge:a=>`Обновлено: ${a}`,nearHint:"Без геолокации показываются все магазины.",searchPh:"Поиск по акциям …",allCats:"Все категории",more:n=>`Показать ещё (${n})`,found:n=>`Найдено: ${n}`,title:"Покупки",tabList:"Список",tabDeals:"Акции",offline:"Нет интернета – показаны последние загруженные акции",addPh:"Добавить продукт …",add:"Добавить",reset:"Снять все отметки",mineOnly:"Только мои продукты",editTitle:"Изменить продукт",cancel:"Отмена",save:"Сохранить",undo:"Отменить",
+ru:{tabMap:"Карта",mapAll:"Все",mapLoading:"Карта загружается …",mapNoData:"Данные о магазинах ещё создаются. Откройте через несколько минут.",mapInfo:(n,s)=>`Магазинов на карте: ${n}. Нажмите на точку, чтобы узнать подробности. Данные: OpenStreetMap, ${s}.`,ppDeals:n=>`Акции (${n})`,ppRoute:"Маршрут",locate:"Моё местоположение",nearShow:"Показать на карте",nCopyA:"Скопировать тему",nTitle:"🔔 Уведомления о новых акциях",nCopy:"Копировать",nCopied:"Скопировано ✓",nSteps:["Скачайте бесплатное приложение «ntfy» из App Store или Play Store.","Откройте ntfy и нажмите «+» (подписаться на тему).","Вставьте эту тему и нажмите «Подписаться»:"],nearChip:"📍 Рядом",nearTitle:"📍 Супермаркеты рядом",nearFind:"📍 Найти магазины рядом",nearUpd:"Обновить местоположение",nearWait:"Ищу магазины рядом …",nearNone:"Подходящих магазинов в радиусе 2 км не найдено.",nearErr:"Местоположение недоступно. Разрешите доступ: Настройки → Конфиденциальность → Службы геолокации → Сайты Safari (на Android: Chrome) → «При использовании».",nearNet:"Не удалось загрузить список магазинов. Откройте приложение один раз с интернетом.",nearAge:a=>`Обновлено: ${a}`,nearHint:"Без геолокации показываются все магазины.",searchPh:"Поиск по акциям …",allCats:"Все категории",more:n=>`Показать ещё (${n})`,found:n=>`Найдено: ${n}`,title:"Покупки",tabList:"Список",tabDeals:"Акции",offline:"Нет интернета – показаны последние загруженные акции",addPh:"Добавить продукт …",add:"Добавить",reset:"Снять все отметки",mineOnly:"Только мои продукты",editTitle:"Изменить продукт",cancel:"Отмена",save:"Сохранить",undo:"Отменить",
  sub:"Ваш список покупок",subDeals:(n,w)=>`Акций: ${n} · ${w}`,prog:(a,b)=>`${a} из ${b} в корзине`,onlyNeed:"Только то, что нужно",showAll:"Показать всё",empty:"Пока нет продуктов. Добавьте их сверху.",allDone:"Всё в корзине! 🎉",
  all:"Все",until:"до",addList:"+ В список",noneFilter:"По этому фильтру ничего не найдено.",noDeals:"Акций пока нет. Они появляются автоматически по понедельникам и четвергам утром.",dealsInfo:(w,a)=>`${w||"Текущие акции"}${a?" · обновлено "+a:""}. Жёлтым – то, что есть в вашем списке.`,
  didYouMean:"Может быть:",unknown:v=>`⚠️ Слово «${v}» незнакомо. Опечатка?`,force:"Всё равно добавить",dup:v=>`«${v}» уже есть в списке.`,deleted:v=>`«${v}» удалено`,exists:v=>`«${v}» уже есть`,onList:v=>`«${v}» есть в списке`,added:v=>`«${v}» добавлено`,unchecked:"Все отметки сняты",edit:v=>`Изменить: ${v}`,del:v=>`Удалить: ${v}`}};
@@ -226,7 +243,7 @@ function applyLang(){document.documentElement.lang=lang;document.title=t("title"
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=t(e.dataset.tp));
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
-  fillCats();$("nSteps").innerHTML=t("nSteps").map(x=>`<li>${esc(x)}</li>`).join("");$("hint").innerHTML="";render()}
+  $("nCopy").setAttribute("aria-label",t("nCopyA"));$("locBtn").setAttribute("aria-label",t("locate"));fillCats();$("nSteps").innerHTML=t("nSteps").map(x=>`<li>${esc(x)}</li>`).join("");$("hint").innerHTML="";render()}
 document.querySelector(".lang").onclick=e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===lang)return;lang=b.dataset.l;save("lang",lang);applyLang()};
 fillCats();$("addC").value="Sonstiges";
 function renderList(){
@@ -259,56 +276,81 @@ function render(){renderList();renderDeals();const n=deals().length;$("sub").tex
 const commit=()=>{save("items",items);render()};
 
 
-// ---------- Standort: Supermärkte in der Nähe (OpenStreetMap) ----------
-let near=load("near",null),nearState="";
-function chainOf(tags){const s=norm((tags.brand||"")+" "+(tags.name||"")+" "+(tags.operator||""));
-  if(s.includes("lidl"))return"Lidl";if(s.includes("aldi"))return"Aldi";if(s.includes("kaufland"))return"Kaufland";
-  if(s.includes("edeka")||s.includes("e center")||s.includes("e-center")||s.includes("marktkauf"))return"Edeka";
-  if(s.includes("netto"))return"Netto";if(s.includes("rewe"))return"Rewe";if(s.includes("penny"))return"Penny";if(s.includes("norma"))return"Norma";return null}
+// ---------- Standort + Karte (Supermarkt-Daten: maerkte.json aus OpenStreetMap) ----------
+const COL={Lidl:"#0050aa",Aldi:"#00a0e1",Edeka:"#f5c400",Netto:"#e2001a",Kaufland:"#a5001e",Rewe:"#cc071e",Penny:"#ff6f00",Norma:"#7a1fa2"};
+let near=load("near",null),nearState="",MK=null,me=load("me",null);
+async function maerkte(){if(MK)return MK;try{const r=await get("maerkte.json");if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j.m)||!j.m.length)throw 0;MK=j;return MK}catch(e){return null}}
 function dist(a,b,c,d){const R=6371000,r=x=>x*Math.PI/180,dl=r(c-a),dn=r(d-b),h=Math.sin(dl/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 const fmtD=m=>m<1000?Math.round(m/10)*10+" m":(m/1000).toFixed(1).replace(".",",")+" km";
 function nearChains(){return near&&Array.isArray(near.stores)?[...new Set(near.stores.map(s=>s.chain))]:[]}
 const isApple=/iPhone|iPad|Macintosh/.test(navigator.userAgent);
-const mapUrl=s=>isApple?`https://maps.apple.com/?ll=${s.lat},${s.lon}&q=${encodeURIComponent(s.name)}`:`https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`;
+const mapUrl=(la,lo,n)=>isApple?`https://maps.apple.com/?daddr=${la},${lo}&q=${encodeURIComponent(n)}`:`https://www.google.com/maps/dir/?api=1&destination=${la},${lo}`;
 function renderNear(){const el=$("near");if(!el)return;
   if(nearState==="wait"){el.innerHTML=`<p class="mut">${t("nearWait")}</p>`;return}
   let h="";
   if(near&&near.stores&&near.stores.length){
-    h=`<b>${t("nearTitle")}</b>`+near.stores.slice(0,8).map(s=>`<div class="st"><a href="${esc(mapUrl(s))}" target="_blank" rel="noopener">${esc(s.chain)}${s.street?" · "+esc(s.street):""}</a><span>${fmtD(s.dist)}</span></div>`).join("")+`<p class="mut">${t("nearAge",esc(near.time||""))}</p>`;
+    h=`<b>${t("nearTitle")}</b>`+near.stores.slice(0,6).map(s=>`<div class="st"><a href="${esc(mapUrl(s.lat,s.lon,s.chain))}" target="_blank" rel="noopener"><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${COL[s.chain]};margin-right:6px"></i>${esc(s.chain)}${s.street?" · "+esc(s.street):""}</a><span>${fmtD(s.dist)}</span></div>`).join("")+`<p class="mut">${t("nearAge",esc(near.time||""))}</p>`;
   }else if(near&&near.stores){h=`<p class="mut">${t("nearNone")}</p>`}
   else h=`<p class="mut">${t("nearHint")}</p>`;
   if(nearState==="err")h+=`<p class="mut" style="color:var(--r)">${t("nearErr")}</p>`;
   if(nearState==="net")h+=`<p class="mut" style="color:var(--r)">${t("nearNet")}</p>`;
-  h+=`<button type="button" class="btn${near?" sec":""}" id="nearBtn">${near?t("nearUpd"):t("nearFind")}</button>`;
-  el.innerHTML=h;$("nearBtn").onclick=locate}
-function locate(){if(!navigator.geolocation){nearState="err";renderNear();return}
-  nearState="wait";renderNear();
-  navigator.geolocation.getCurrentPosition(async p=>{const la=p.coords.latitude,lo=p.coords.longitude;
-    const q=`[out:json][timeout:20];nwr["shop"="supermarket"](around:2000,${la.toFixed(5)},${lo.toFixed(5)});out center tags 80;`;
-    try{const c=new AbortController();const tm=setTimeout(()=>c.abort(),25000);
-      const r=await fetch("https://overpass-api.de/api/interpreter?data="+encodeURIComponent(q),{signal:c.signal});clearTimeout(tm);
-      if(!r.ok)throw 0;const j=await r.json();
-      const stores=(j.elements||[]).map(e=>{const tg=e.tags||{},ch=chainOf(tg),y=e.lat??(e.center&&e.center.lat),x=e.lon??(e.center&&e.center.lon);if(!ch||y==null)return null;
-        return{chain:ch,name:tg.name||ch,street:[tg["addr:street"],tg["addr:housenumber"]].filter(Boolean).join(" "),lat:+y.toFixed(5),lon:+x.toFixed(5),dist:Math.round(dist(la,lo,y,x))}}).filter(Boolean).sort((a,b)=>a.dist-b.dist);
-      const d=new Date();near={time:d.toLocaleDateString(lang)+" "+d.toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"}),stores};save("near",near);nearState="";
-      if(stores.length)mkt="Nähe";shown=60;renderDeals()
-    }catch(e){nearState="net";renderNear()}
-  },()=>{nearState="err";renderNear()},{enableHighAccuracy:false,timeout:15000,maximumAge:300000})}
+  h+=`<div class="row" style="margin-top:8px"><button type="button" class="btn${near?" sec":""}" id="nearBtn" style="margin:0">${near?t("nearUpd"):t("nearFind")}</button>${near&&near.stores&&near.stores.length?`<button type="button" class="btn sec" id="nearMap" style="margin:0">${t("nearShow")}</button>`:""}</div>`;
+  el.innerHTML=h;$("nearBtn").onclick=()=>locate();if($("nearMap"))$("nearMap").onclick=()=>tab("map")}
+function getPos(){return new Promise((ok,no)=>{if(!navigator.geolocation)return no();navigator.geolocation.getCurrentPosition(p=>ok([p.coords.latitude,p.coords.longitude]),no,{enableHighAccuracy:true,timeout:15000,maximumAge:120000})})}
+async function locate(fromMap){nearState="wait";renderNear();
+  let pos;try{pos=await getPos()}catch(e){nearState="err";renderNear();if(fromMap)mapMsg(t("nearErr"));return null}
+  me=pos;save("me",me);
+  const M=await maerkte();if(!M){nearState="net";renderNear();if(fromMap)mapMsg(t("nearNet"));return pos}
+  const stores=M.m.map(([c,st,la,lo])=>({chain:c,street:st,lat:la,lon:lo,dist:Math.round(dist(pos[0],pos[1],la,lo))})).filter(s=>s.dist<=2000).sort((a,b)=>a.dist-b.dist);
+  const d=new Date();near={time:d.toLocaleDateString(lang)+" "+d.toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"}),stores};save("near",near);nearState="";
+  if(stores.length&&!fromMap)mkt="Nähe";shown=60;renderDeals();if(LM)showMe(true);return pos}
+
+// ---------- Karte (Leaflet) ----------
+let LM=null,LG={},meM=null,hidden=new Set(load("hideChains",[]));
+function loadLeaflet(){return new Promise((ok,no)=>{if(window.L)return ok();const c=document.createElement("link");c.rel="stylesheet";c.href="lib/leaflet.css";document.head.appendChild(c);const s=document.createElement("script");s.src="lib/leaflet.js";s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+const mapMsg=m=>{$("mapInfo").textContent=m};
+function mapChips(){$("mapChips").innerHTML=CHAINS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${!hidden.has(c)}"><i style="background:${COL[c]}"></i>${c}</button>`).join("")}
+$("mapChips").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;const c=b.dataset.c;hidden.has(c)?hidden.delete(c):hidden.add(c);save("hideChains",[...hidden]);mapChips();for(const k in LG){if(hidden.has(k))LM.removeLayer(LG[k]);else LG[k].addTo(LM)}};
+function showMe(pan){if(!LM||!me)return;if(meM)meM.setLatLng(me);else meM=L.circleMarker(me,{radius:9,color:"#fff",weight:3,fillColor:"#1a73e8",fillOpacity:1}).addTo(LM);if(pan)LM.setView(me,Math.max(LM.getZoom(),15))}
+async function openMap(){mapChips();
+  if(LM){setTimeout(()=>LM.invalidateSize(),50);return}
+  mapMsg(t("mapLoading"));
+  try{await loadLeaflet()}catch(e){mapMsg(t("nearNet"));return}
+  const start=me||[52.4315,13.5450];
+  LM=L.map("map",{preferCanvas:true,zoomControl:false,attributionControl:true}).setView(start,15);LM.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank">Leaflet</a>');
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>'}).addTo(LM);
+  L.control.zoom({position:"topright"}).addTo(LM);
+  const M=await maerkte();
+  if(!M){mapMsg(t("mapNoData"))}else{
+    
+    for(const c of CHAINS)LG[c]=L.layerGroup();
+    for(const [c,st,la,lo] of M.m){if(!LG[c])continue;
+      const mk=L.circleMarker([la,lo],{radius:10,color:"#fff",weight:2,fillColor:COL[c],fillOpacity:1});
+      mk.bindPopup(()=>{const n=deals().filter(d=>norm(d.markt).includes(norm(c))).length;const dd=me?" · "+fmtD(dist(me[0],me[1],la,lo)):"";
+        return `<b>${esc(c)}</b><br>${esc(st||"")}${dd}<div class="pp"><button type="button" data-goto="${c}">${esc(t("ppDeals",n))}</button><a href="${esc(mapUrl(la,lo,c))}" target="_blank" rel="noopener">${esc(t("ppRoute"))}</a></div>`});
+      mk.addTo(LG[c])}
+    for(const c of CHAINS)if(!hidden.has(c))LG[c].addTo(LM);
+    mapMsg(t("mapInfo",M.m.length,M.stand||""))}
+  LM.on("popupopen",e=>{const b=e.popup.getElement().querySelector("[data-goto]");if(b)b.onclick=()=>{mkt=b.dataset.goto;shown=60;LM.closePopup();tab("ang");renderDeals()}});
+  showMe(false);
+  if(!me)locate(true).then(p=>{if(p)showMe(true)});
+  setTimeout(()=>LM.invalidateSize(),100)}
+$("locBtn").onclick=async()=>{const p=await locate(true);if(p)showMe(true)};
 // ---------- Rückgängig ----------
 let undoFn=null,toastT=0;
 function toast(msg,fn){$("toastT").textContent=msg;undoFn=fn;$("toastU").hidden=!fn;$("toast").hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{$("toast").hidden=true;undoFn=null},5000)}
 $("toastU").onclick=()=>{if(undoFn)undoFn();undoFn=null;$("toast").hidden=true};
 
 // ---------- Bedienung ----------
-function tab(t){const l=t==="liste";$("v-liste").hidden=!l;$("v-ang").hidden=l;$("t-liste").setAttribute("aria-selected",l);$("t-ang").setAttribute("aria-selected",!l);save("tab",t);scrollTo(0,0)}
-$("t-liste").onclick=()=>tab("liste");$("t-ang").onclick=()=>tab("ang");
-if(load("tab","liste")==="ang")tab("ang");
+function tab(x){for(const[k,v]of[["liste","v-liste"],["ang","v-ang"],["map","v-map"]]){$(v).hidden=x!==k;$("t-"+(k==="liste"?"liste":k)).setAttribute("aria-selected",x===k)}save("tab",x);scrollTo(0,0);if(x==="map")openMap()}
+$("t-liste").onclick=()=>tab("liste");$("t-ang").onclick=()=>tab("ang");$("t-map").onclick=()=>tab("map");
+{const lt=load("tab","liste");if(lt==="ang"||lt==="map")setTimeout(()=>tab(lt),0)}
 $("onlyNeed").onclick=()=>{need=!need;renderList()};
 $("mineOnly").onchange=()=>{shown=60;renderDeals()};
 let qT=0;$("q").oninput=()=>{clearTimeout(qT);qT=setTimeout(()=>{shown=60;renderDeals()},150)};
 $("qc").onchange=()=>{shown=60;renderDeals()};
 $("more").onclick=()=>{shown+=60;renderDeals()};
-$("nCopy").onclick=async()=>{const i=$("nTopic");try{await navigator.clipboard.writeText(i.value)}catch(e){i.select();try{document.execCommand("copy")}catch(_){}}$("nCopy").textContent=t("nCopied");setTimeout(()=>$("nCopy").textContent=t("nCopy"),2000)};
+$("nCopy").onclick=async()=>{const i=$("nTopic");try{await navigator.clipboard.writeText(i.value)}catch(e){i.select();try{document.execCommand("copy")}catch(_){}}const b=$("nCopy"),old=b.innerHTML;b.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#0c6b3c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>';toast(t("nCopied"));setTimeout(()=>b.innerHTML=old,2000)};
 $("chips").onclick=e=>{const b=e.target.closest("[data-m]");if(b){mkt=b.dataset.m;shown=60;renderDeals()}};
 function addItem(name,cat){name=name.trim().replace(/\s+/g," ");if(!name)return false;
   if(items.some(i=>norm(i.name)===norm(name))){$("hint").textContent=t("dup",name);return false}
