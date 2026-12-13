@@ -1,0 +1,26 @@
+name: Mitteilung bei neuen Angeboten
+on:
+  push:
+    branches: [main]
+    paths: [angebote.json]
+  workflow_dispatch:
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Nachricht an ntfy senden
+        env:
+          TOPIC: einkauf-vampxera-q7m4x9
+        run: |
+          MSG=$(python3 - <<'PY'
+          import json,collections
+          d=json.load(open("angebote.json",encoding="utf-8"))
+          deals=d.get("deals",[])
+          c=collections.Counter(x.get("markt","?") for x in deals)
+          mine=[x for x in deals if x.get("meins")]
+          maerkte=", ".join(f"{k} {v}" for k,v in c.most_common())
+          print(f"{len(deals)} Angebote / акций ({maerkte}). Davon {len(mine)} für deine Liste. {d.get('woche','')}")
+          PY
+          )
+          curl -sS -H "Title: Neue Angebote / Новые акции" -H "Tags: shopping_cart" -H "Click: https://vampxera.github.io/Einkauf/" -d "$MSG" "https://ntfy.sh/$TOPIC"

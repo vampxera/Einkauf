@@ -68,6 +68,14 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 .pr{font-size:22px;font-weight:800;color:var(--r);text-align:right;white-space:nowrap}
 .meta{font-size:14px;color:var(--mut)}
 .deal .lnk{padding:0;min-height:40px;width:100%;text-align:right}
+.near{background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.near b{display:block;margin-bottom:6px}
+.near .st{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:15px}
+.near .st:first-of-type{border-top:0}
+.near .st a{color:var(--gl);font-weight:600;text-decoration:none}
+.near .st span{color:var(--mut);white-space:nowrap}
+.near .btn{width:100%;margin-top:8px;height:44px}
+.near .mut{color:var(--mut);font-size:14px}
 .ov{position:fixed;inset:0;background:#0009;display:flex;align-items:flex-end;justify-content:center;z-index:20}
 .ov[hidden],.toast[hidden]{display:none}
 .sheet{background:var(--bg);width:100%;max-width:720px;border-radius:18px 18px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
@@ -100,12 +108,17 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div id="list"></div>
 </section>
 <section id="v-ang" hidden>
+<div class="near" id="near"></div>
 <p class="note" id="angInfo"></p>
 <label class="bar" style="cursor:pointer;min-height:44px"><input type="checkbox" id="mineOnly" style="width:22px;height:22px;accent-color:#0c6b3c;margin:0"> <span data-t="mineOnly">Nur meine Produkte</span></label>
 <div class="add" style="grid-template-columns:minmax(0,1fr) auto"><input class="f" id="q" type="search" data-tp="searchPh" placeholder="Angebote durchsuchen …" aria-label="Suche" autocomplete="off" enterkeyhint="search"><select class="f" id="qc" aria-label="Kategorie" style="max-width:150px"></select></div>
 <div class="chips" id="chips"></div>
 <div id="deals"></div>
 <button type="button" class="btn sec" id="more" hidden style="width:100%"></button>
+<details class="near" id="notif" style="margin-top:16px"><summary style="font-weight:700;cursor:pointer;min-height:32px" data-t="nTitle">🔔 Mitteilungen bei neuen Angeboten</summary>
+<ol style="padding-left:20px;margin:10px 0" id="nSteps"></ol>
+<div class="row"><input class="f" id="nTopic" readonly value="einkauf-vampxera-q7m4x9" aria-label="Thema" style="font-family:ui-monospace,monospace;font-size:15px"><button type="button" class="btn" id="nCopy" data-t="nCopy">Kopieren</button></div>
+</details>
 </section>
 </main>
 <div class="ov" id="ov" hidden><form class="sheet" id="edF" autocomplete="off">
@@ -117,9 +130,10 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU" data-t="undo">Rückgängig</button></div>
 <script>
 {
-const VER="6";
+const VER="7";
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Drogerie & Haushalt","Sonstiges"];
-const MARKETS=["Alle","Lidl","Aldi","Edeka","Netto","Kaufland"];
+const MARKETS=["Alle","Nähe","Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
+const CHAINS=["Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
 const START={"Getränke":["Volvic Wasser 6er","Eiskaffee","Tee","Oatly Barista"],"Milch & Eier":["Skyr","Milch","Rjaschenka","Schmand","Actimel","Kefir","Butter","Kondensmilch","Géramont","Philadelphia","Frischkäse","Hüttenkäse","Eier"],"Fleisch":["Hähnchen","Bacon","Burger Patties Rind"],"Obst":["Mandarinen","Äpfel","Bananen","Orangen","Nektarinen","Himbeeren","Erdbeeren","Heidelbeeren"],"Gemüse":["Kartoffeln","Zwiebeln","Tomaten","Gurken","Lauch","Karotten","Paprika","Salat","Petersilie"],"Vorrat":["Haferflocken","Hafermüsli","Nudeln","Spaghetti","Reis","Mehl","Kebab-Brot","Honig","Nüsse","Walnüsse","Ketchup","Sonnenblumenöl","Olivenöl"],"Tiefkühl":["Tiefkühlpizza"]};
 const KW={"Obst":"apfel äpfel banane bananen birne orange mandarine clementine nektarine pfirsich kiwi mango ananas trauben beeren erdbeere himbeere heidelbeere blaubeere zitrone limette melone kirsche pflaume obst avocado","Gemüse":"kartoffel zwiebel tomate gurke lauch karotte möhre paprika salat petersilie knoblauch brokkoli zucchini spinat pilze champignons kohl gemüse ingwer dill basilikum mais rucola","Milch & Eier":"milch joghurt skyr quark käse butter sahne schmand kefir eier actimel mozzarella philadelphia frischkäse hüttenkäse rjaschenka ayran géramont gouda","Fleisch":"hähnchen huhn pute rind rinder schwein hack hackfleisch bacon speck wurst salami schinken steak burger patties fisch lachs thunfisch würstchen","Getränke":"wasser saft cola fanta sprite tee kaffee eiskaffee bier wein limo energy oatly smoothie","Tiefkühl":"tiefkühl tiefkühlpizza pizza pommes eiscreme","Drogerie & Haushalt":"zahnpasta zahnbürste duschgel shampoo deo seife klopapier toilettenpapier küchenrolle taschentücher spülmittel waschmittel weichspüler müllbeutel schwamm rasierer creme","Vorrat":"nudeln spaghetti reis mehl zucker salz essig ketchup senf mayo honig müsli hafer haferflocken brot toast nüsse walnüsse konserve soße kebab tortilla backpulver olivenöl sonnenblumenöl rapsöl"};
 const EXTRA="brot brötchen toast baguette croissant brezel kuchen torte keks kekse waffeln schokolade chips flips gummibärchen bonbons kaugummi müsliriegel riegel cornflakes marmelade konfitüre nutella erdnussbutter aufstrich margarine pudding sahne buttermilch kakao kaffee espresso cappuccino kaffeebohnen kaffeepads kapseln orangensaft apfelsaft multivitaminsaft limonade sprudel mineralwasser eistee energydrink bier radler wein sekt wodka whisky rum gin likör schnaps eis eiscreme lasagne kroketten fischstäbchen erbsen bohnen linsen kichererbsen sardinen hering garnelen shrimps forelle kabeljau wiener bratwurst leberwurst aufschnitt emmentaler feta parmesan camembert brie cheddar halloumi tofu tempeh hummus falafel couscous bulgur quinoa polenta gnocchi tortellini ravioli penne fusilli makkaroni basmati süßkartoffel chili pfeffer hefe vanille zimt paprikapulver curry oregano thymian rosmarin schnittlauch koriander minze mayonnaise remoulade sojasoße pesto tomatenmark passata brühe suppe bouillon eisbergsalat feldsalat blumenkohl rosenkohl weißkohl rotkohl kohlrabi sellerie fenchel aubergine kürbis radieschen rettich spargel grapefruit papaya wassermelone kirschen pflaumen aprikosen brombeeren johannisbeeren datteln feigen rosinen mandeln haselnüsse cashews erdnüsse pistazien sonnenblumenkerne kürbiskerne chiasamen leinsamen granola ahornsirup rinderhack hähnchenbrust putenbrust schnitzel kotelett gulasch geschnetzeltes döner gyros fladenbrot wraps nachos popcorn reiswaffeln zwieback knäckebrot salami joghurt quark lachs zahnseide mundspülung spülung deodorant handseife bodylotion sonnencreme rasierschaum wattepads wattestäbchen tampons binden windeln spülmaschinentabs tabs allzweckreiniger putzmittel glasreiniger reiniger alufolie frischhaltefolie backpapier gefrierbeutel batterien kerzen streichhölzer katzenfutter hundefutter coca pepsi milka haribo barilla oetker knorr maggi kinder ritter lindt redbull monster alpro müller ehrmann danone landliebe weihenstephan bärenmarke kerrygold gerolsteiner volvic vittel evian saskia lipton jacobs tchibo dallmayr lavazza nescafe kelloggs hipp iglo wagner ristorante lorenz chio pringles rügenwalder wiesenhof meica bonne maman zott arla président almette kaufland lidl aldi edeka netto buchweizen pelmeni";
@@ -131,19 +145,19 @@ const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 function lev(a,b){if(a===b)return 0;if(!a.length)return b.length;if(!b.length)return a.length;let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
-function near(a,b,m){if(m<=0)return a===b;if(Math.abs(a.length-b.length)>m)return false;return lev(a,b)<=m}
+function close2(a,b,m){if(m<=0)return a===b;if(Math.abs(a.length-b.length)>m)return false;return lev(a,b)<=m}
 const tol=w=>w.length>=7?2:w.length>=4?1:0;
 // Zwei Wörter gelten als gleich: identisch, max. 1–2 Tippfehler, oder Wort steckt am Ende eines zusammengesetzten Worts (Vollmilch → milch)
-const wm=(a,b)=>a===b||near(a,b,Math.min(tol(a),tol(b)))||(b.length>=5&&a.length>b.length&&a.endsWith(b));
-const sameName=(a,b)=>{a=norm(a);b=norm(b);return a===b||near(a,b,Math.min(tol(a),tol(b)))};
+const wm=(a,b)=>a===b||close2(a,b,Math.min(tol(a),tol(b)))||(b.length>=5&&a.length>b.length&&a.endsWith(b));
+const sameName=(a,b)=>{a=norm(a);b=norm(b);return a===b||close2(a,b,Math.min(tol(a),tol(b)))};
 
 
 const T={
-de:{searchPh:"Angebote durchsuchen …",allCats:"Alle Kategorien",more:n=>`Mehr anzeigen (${n} weitere)`,found:n=>`${n} Treffer`,title:"Einkauf",tabList:"Liste",tabDeals:"Angebote",offline:"Offline – du siehst die zuletzt geladenen Angebote",addPh:"Produkt hinzufügen …",add:"Dazu",reset:"Alle Haken weg",mineOnly:"Nur meine Produkte",editTitle:"Produkt ändern",cancel:"Abbrechen",save:"Speichern",undo:"Rückgängig",
+de:{nTitle:"🔔 Mitteilungen bei neuen Angeboten",nCopy:"Kopieren",nCopied:"Kopiert ✓",nSteps:["Lade die kostenlose App „ntfy“ aus dem App Store bzw. Play Store.","Öffne ntfy, tippe auf „+“ (Thema abonnieren).","Füge dieses Thema ein und tippe auf „Abonnieren“:"],nearChip:"📍 In der Nähe",nearTitle:"📍 Supermärkte in deiner Nähe",nearFind:"📍 Märkte in meiner Nähe finden",nearUpd:"Standort aktualisieren",nearWait:"Suche Märkte in deiner Nähe …",nearNone:"Keine passenden Märkte im Umkreis von 2 km gefunden.",nearErr:"Standort nicht verfügbar. Bitte Standortzugriff für die App erlauben.",nearNet:"Märkte konnten nicht geladen werden (kein Internet?).",nearAge:a=>`Stand: ${a}`,nearHint:"Ohne Standort werden alle Märkte angezeigt.",searchPh:"Angebote durchsuchen …",allCats:"Alle Kategorien",more:n=>`Mehr anzeigen (${n} weitere)`,found:n=>`${n} Treffer`,title:"Einkauf",tabList:"Liste",tabDeals:"Angebote",offline:"Offline – du siehst die zuletzt geladenen Angebote",addPh:"Produkt hinzufügen …",add:"Dazu",reset:"Alle Haken weg",mineOnly:"Nur meine Produkte",editTitle:"Produkt ändern",cancel:"Abbrechen",save:"Speichern",undo:"Rückgängig",
  sub:"Deine Einkaufsliste",subDeals:(n,w)=>`${n} Angebote · ${w}`,prog:(a,b)=>`${a} von ${b} im Wagen`,onlyNeed:"Nur was noch fehlt",showAll:"Alle zeigen",empty:"Noch keine Produkte. Füg oben welche hinzu.",allDone:"Alles im Wagen! 🎉",
  all:"Alle",until:"bis",addList:"+ Liste",noneFilter:"Nichts gefunden für diesen Filter.",noDeals:"Noch keine Angebote. Sie kommen montags und donnerstags früh automatisch rein.",dealsInfo:(w,a)=>`${w||"Aktuelle Angebote"}${a?" · aktualisiert "+a:""}. Gelb = steht auf deiner Liste.`,
  didYouMean:"Meintest du",unknown:v=>`⚠️ „${v}“ kenne ich nicht. Vertippt?`,force:"Trotzdem hinzufügen",dup:v=>`„${v}“ steht schon auf deiner Liste.`,deleted:v=>`„${v}“ gelöscht`,exists:v=>`„${v}“ gibt's schon`,onList:v=>`„${v}“ steht auf der Liste`,added:v=>`„${v}“ hinzugefügt`,unchecked:"Alle Haken entfernt",edit:v=>`${v} ändern`,del:v=>`${v} löschen`},
-ru:{searchPh:"Поиск по акциям …",allCats:"Все категории",more:n=>`Показать ещё (${n})`,found:n=>`Найдено: ${n}`,title:"Покупки",tabList:"Список",tabDeals:"Акции",offline:"Нет интернета – показаны последние загруженные акции",addPh:"Добавить продукт …",add:"Добавить",reset:"Снять все отметки",mineOnly:"Только мои продукты",editTitle:"Изменить продукт",cancel:"Отмена",save:"Сохранить",undo:"Отменить",
+ru:{nTitle:"🔔 Уведомления о новых акциях",nCopy:"Копировать",nCopied:"Скопировано ✓",nSteps:["Скачайте бесплатное приложение «ntfy» из App Store или Play Store.","Откройте ntfy и нажмите «+» (подписаться на тему).","Вставьте эту тему и нажмите «Подписаться»:"],nearChip:"📍 Рядом",nearTitle:"📍 Супермаркеты рядом",nearFind:"📍 Найти магазины рядом",nearUpd:"Обновить местоположение",nearWait:"Ищу магазины рядом …",nearNone:"Подходящих магазинов в радиусе 2 км не найдено.",nearErr:"Местоположение недоступно. Разрешите приложению доступ к геолокации.",nearNet:"Не удалось загрузить магазины (нет интернета?).",nearAge:a=>`Обновлено: ${a}`,nearHint:"Без геолокации показываются все магазины.",searchPh:"Поиск по акциям …",allCats:"Все категории",more:n=>`Показать ещё (${n})`,found:n=>`Найдено: ${n}`,title:"Покупки",tabList:"Список",tabDeals:"Акции",offline:"Нет интернета – показаны последние загруженные акции",addPh:"Добавить продукт …",add:"Добавить",reset:"Снять все отметки",mineOnly:"Только мои продукты",editTitle:"Изменить продукт",cancel:"Отмена",save:"Сохранить",undo:"Отменить",
  sub:"Ваш список покупок",subDeals:(n,w)=>`Акций: ${n} · ${w}`,prog:(a,b)=>`${a} из ${b} в корзине`,onlyNeed:"Только то, что нужно",showAll:"Показать всё",empty:"Пока нет продуктов. Добавьте их сверху.",allDone:"Всё в корзине! 🎉",
  all:"Все",until:"до",addList:"+ В список",noneFilter:"По этому фильтру ничего не найдено.",noDeals:"Акций пока нет. Они появляются автоматически по понедельникам и четвергам утром.",dealsInfo:(w,a)=>`${w||"Текущие акции"}${a?" · обновлено "+a:""}. Жёлтым – то, что есть в вашем списке.`,
  didYouMean:"Может быть:",unknown:v=>`⚠️ Слово «${v}» незнакомо. Опечатка?`,force:"Всё равно добавить",dup:v=>`«${v}» уже есть в списке.`,deleted:v=>`«${v}» удалено`,exists:v=>`«${v}» уже есть`,onList:v=>`«${v}» есть в списке`,added:v=>`«${v}» добавлено`,unchecked:"Все отметки сняты",edit:v=>`Изменить: ${v}`,del:v=>`Удалить: ${v}`}};
@@ -170,16 +184,17 @@ const num=p=>{const v=parseFloat(String(p).replace(/[^\d,.]/g,"").replace(",",".
 const RUK=Object.keys(RU2DE).map(k=>[norm(k),RU2DE[k]]);
 const TD=new Map();function toDe(name){if(TD.has(name))return TD.get(name);const r=toDe0(name);TD.set(name,r);return r}
 function toDe0(name){const ws=norm(name).split(/[^a-z0-9а-я]+/).filter(Boolean);if(!ws.some(w=>/[а-я]/.test(w)))return null;
-  return ws.map(w=>{if(!/[а-я]/.test(w))return w;for(const[k,v]of RUK)if(near(w,k,tol(w)))return v;return w}).join(" ")}
+  return ws.map(w=>{if(!/[а-я]/.test(w))return w;for(const[k,v]of RUK)if(close2(w,k,tol(w)))return v;return w}).join(" ")}
 function matches(d,name){const de=toDe(name);if(de&&de!==norm(name)&&matches1(d,de))return true;return matches1(d,name)}
 function matches1(d,name){
   if(d.fuer)return String(d.fuer).split(/[;|]/).some(f=>sameName(f,name));
   const iw=words(name),dw=d._w||(d._w=words(d.produkt));if(!iw.length)return false;
   return iw.some(x=>x.length>=4&&dw.some(y=>wm(y,x)))}
 let MC={key:"",best:new Map(),mine:new Set()};
-function mcache(){const ds=deals();const key=DC.k+"|"+items.map(i=>i.name).join("\u0001");if(MC.key===key)return MC;
+function mcache(){const ds=deals();const nc=nearChains();const key=DC.k+"|"+nc.join()+"|"+items.map(i=>i.name).join("\u0001");if(MC.key===key)return MC;
+  const okD=d=>!nc.length||nc.some(c=>norm(d.markt).includes(norm(c)));
   const best=new Map(),mine=new Set();
-  for(const i of items){let b=null;for(const d of ds)if(matches(d,i.name)){mine.add(d);if(!b||num(d.preis)<num(b.preis))b=d}best.set(norm(i.name),b)}
+  for(const i of items){let b=null;for(const d of ds)if(matches(d,i.name)){mine.add(d);if(okD(d)&&(!b||num(d.preis)<num(b.preis)))b=d}best.set(norm(i.name),b)}
   for(const d of ds)if(d.meins===true)mine.add(d);
   return MC={key,best,mine}}
 function dealFor(name){const c=mcache();const k=norm(name);return c.best.has(k)?c.best.get(k):(deals().filter(d=>matches(d,name)).sort((a,b)=>num(a.preis)-num(b.preis))[0]||null)}
@@ -189,7 +204,7 @@ const dcat=d=>d._k||(d._k=(d.kategorie==="Non-Food"||d.kategorie==="Non Food")?"
 // Kategorie erraten
 const KWS=Object.entries(KW).map(([c,s])=>[c,(s+" "+(KW_RU[c]||"")).trim().split(" ").map(norm)]);
 function guessCat(name){const ws=words(name);let best=null,bs=0;
-  for(const[c,ks]of KWS)for(const w of ws)for(const k of ks){let s=0;if(w===k)s=3;else if(k.length>=4&&(w.endsWith(k)||w.startsWith(k)))s=2;else if(k.length>=4&&near(w,k,Math.min(tol(w),tol(k))))s=1;if(s>bs){bs=s;best=c}}
+  for(const[c,ks]of KWS)for(const w of ws)for(const k of ks){let s=0;if(w===k)s=3;else if(k.length>=4&&(w.endsWith(k)||w.startsWith(k)))s=2;else if(k.length>=4&&close2(w,k,Math.min(tol(w),tol(k))))s=1;if(s>bs){bs=s;best=c}}
   return best}
 // Tippfehler-Vorschlag
 function vocab(){return [...items.map(i=>i.name),...Object.values(START).flat(),...Object.values(KW),...Object.values(KW_RU),EXTRA,...(Array.isArray(data.deals)?data.deals.map(d=>d.produkt):[])]}
@@ -211,7 +226,7 @@ function applyLang(){document.documentElement.lang=lang;document.title=t("title"
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=t(e.dataset.tp));
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
-  fillCats();$("hint").innerHTML="";render()}
+  fillCats();$("nSteps").innerHTML=t("nSteps").map(x=>`<li>${esc(x)}</li>`).join("");$("hint").innerHTML="";render()}
 document.querySelector(".lang").onclick=e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===lang)return;lang=b.dataset.l;save("lang",lang);applyLang()};
 fillCats();$("addC").value="Sonstiges";
 function renderList(){
@@ -229,9 +244,9 @@ function renderList(){
 }
 let shown=60;
 function renderDeals(){
-  $("chips").innerHTML=MARKETS.map(m=>`<button type="button" data-m="${m}" aria-pressed="${m===mkt}">${m==="Alle"?t("all"):m}</button>`).join("");
+  $("chips").innerHTML=MARKETS.filter(m=>m!=="Nähe"||nearChains().length).map(m=>`<button type="button" data-m="${m}" aria-pressed="${m===mkt}">${m==="Alle"?t("all"):m==="Nähe"?t("nearChip"):m}</button>`).join("");renderNear();
   const all=deals();const q=words($("q").value),qc=$("qc").value;
-  const r=all.filter(d=>(mkt==="Alle"||norm(d.markt).includes(norm(mkt)))&&(!$("mineOnly").checked||isMine(d))&&(!qc||dcat(d)===qc)
+  const r=all.filter(d=>(mkt==="Alle"||(mkt==="Nähe"?nearChains().some(c=>norm(d.markt).includes(norm(c))):norm(d.markt).includes(norm(mkt))))&&(!$("mineOnly").checked||isMine(d))&&(!qc||dcat(d)===qc)
       &&(!q.length||q.every(x=>{const dw=d._s||(d._s=words(d.produkt+" "+(d.fuer||"")));return dw.some(y=>y.includes(x)||wm(y,x))})))
     .sort((a,b)=>isMine(b)-isMine(a)||CATS.indexOf(dcat(a))-CATS.indexOf(dcat(b))||String(a.markt).localeCompare(String(b.markt))||num(a.preis)-num(b.preis));
   $("c-ang").textContent=all.length;
@@ -243,6 +258,42 @@ function renderDeals(){
 function render(){renderList();renderDeals();const n=deals().length;$("sub").textContent=n?t("subDeals",n,data.woche||""):t("sub")}
 const commit=()=>{save("items",items);render()};
 
+
+// ---------- Standort: Supermärkte in der Nähe (OpenStreetMap) ----------
+let near=load("near",null),nearState="";
+function chainOf(tags){const s=norm((tags.brand||"")+" "+(tags.name||"")+" "+(tags.operator||""));
+  if(s.includes("lidl"))return"Lidl";if(s.includes("aldi"))return"Aldi";if(s.includes("kaufland"))return"Kaufland";
+  if(s.includes("edeka")||s.includes("e center")||s.includes("e-center")||s.includes("marktkauf"))return"Edeka";
+  if(s.includes("netto"))return"Netto";if(s.includes("rewe"))return"Rewe";if(s.includes("penny"))return"Penny";if(s.includes("norma"))return"Norma";return null}
+function dist(a,b,c,d){const R=6371000,r=x=>x*Math.PI/180,dl=r(c-a),dn=r(d-b),h=Math.sin(dl/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+const fmtD=m=>m<1000?Math.round(m/10)*10+" m":(m/1000).toFixed(1).replace(".",",")+" km";
+function nearChains(){return near&&Array.isArray(near.stores)?[...new Set(near.stores.map(s=>s.chain))]:[]}
+const isApple=/iPhone|iPad|Macintosh/.test(navigator.userAgent);
+const mapUrl=s=>isApple?`https://maps.apple.com/?ll=${s.lat},${s.lon}&q=${encodeURIComponent(s.name)}`:`https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`;
+function renderNear(){const el=$("near");if(!el)return;
+  if(nearState==="wait"){el.innerHTML=`<p class="mut">${t("nearWait")}</p>`;return}
+  let h="";
+  if(near&&near.stores&&near.stores.length){
+    h=`<b>${t("nearTitle")}</b>`+near.stores.slice(0,8).map(s=>`<div class="st"><a href="${esc(mapUrl(s))}" target="_blank" rel="noopener">${esc(s.chain)}${s.street?" · "+esc(s.street):""}</a><span>${fmtD(s.dist)}</span></div>`).join("")+`<p class="mut">${t("nearAge",esc(near.time||""))}</p>`;
+  }else if(near&&near.stores){h=`<p class="mut">${t("nearNone")}</p>`}
+  else h=`<p class="mut">${t("nearHint")}</p>`;
+  if(nearState==="err")h+=`<p class="mut" style="color:var(--r)">${t("nearErr")}</p>`;
+  if(nearState==="net")h+=`<p class="mut" style="color:var(--r)">${t("nearNet")}</p>`;
+  h+=`<button type="button" class="btn${near?" sec":""}" id="nearBtn">${near?t("nearUpd"):t("nearFind")}</button>`;
+  el.innerHTML=h;$("nearBtn").onclick=locate}
+function locate(){if(!navigator.geolocation){nearState="err";renderNear();return}
+  nearState="wait";renderNear();
+  navigator.geolocation.getCurrentPosition(async p=>{const la=p.coords.latitude,lo=p.coords.longitude;
+    const q=`[out:json][timeout:20];nwr["shop"="supermarket"](around:2000,${la.toFixed(5)},${lo.toFixed(5)});out center tags 80;`;
+    try{const c=new AbortController();const tm=setTimeout(()=>c.abort(),25000);
+      const r=await fetch("https://overpass-api.de/api/interpreter?data="+encodeURIComponent(q),{signal:c.signal});clearTimeout(tm);
+      if(!r.ok)throw 0;const j=await r.json();
+      const stores=(j.elements||[]).map(e=>{const tg=e.tags||{},ch=chainOf(tg),y=e.lat??(e.center&&e.center.lat),x=e.lon??(e.center&&e.center.lon);if(!ch||y==null)return null;
+        return{chain:ch,name:tg.name||ch,street:[tg["addr:street"],tg["addr:housenumber"]].filter(Boolean).join(" "),lat:+y.toFixed(5),lon:+x.toFixed(5),dist:Math.round(dist(la,lo,y,x))}}).filter(Boolean).sort((a,b)=>a.dist-b.dist);
+      const d=new Date();near={time:d.toLocaleDateString(lang)+" "+d.toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"}),stores};save("near",near);nearState="";
+      if(stores.length)mkt="Nähe";shown=60;renderDeals()
+    }catch(e){nearState="net";renderNear()}
+  },()=>{nearState="err";renderNear()},{enableHighAccuracy:false,timeout:15000,maximumAge:300000})}
 // ---------- Rückgängig ----------
 let undoFn=null,toastT=0;
 function toast(msg,fn){$("toastT").textContent=msg;undoFn=fn;$("toastU").hidden=!fn;$("toast").hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{$("toast").hidden=true;undoFn=null},5000)}
@@ -257,6 +308,7 @@ $("mineOnly").onchange=()=>{shown=60;renderDeals()};
 let qT=0;$("q").oninput=()=>{clearTimeout(qT);qT=setTimeout(()=>{shown=60;renderDeals()},150)};
 $("qc").onchange=()=>{shown=60;renderDeals()};
 $("more").onclick=()=>{shown+=60;renderDeals()};
+$("nCopy").onclick=async()=>{const i=$("nTopic");try{await navigator.clipboard.writeText(i.value)}catch(e){i.select();try{document.execCommand("copy")}catch(_){}}$("nCopy").textContent=t("nCopied");setTimeout(()=>$("nCopy").textContent=t("nCopy"),2000)};
 $("chips").onclick=e=>{const b=e.target.closest("[data-m]");if(b){mkt=b.dataset.m;shown=60;renderDeals()}};
 function addItem(name,cat){name=name.trim().replace(/\s+/g," ");if(!name)return false;
   if(items.some(i=>norm(i.name)===norm(name))){$("hint").textContent=t("dup",name);return false}
@@ -291,6 +343,7 @@ $("deals").onclick=e=>{const b=e.target.closest("[data-addd]");if(!b)return;cons
   const ex=items.find(i=>sameName(i.name,name));
   if(ex){ex.checked=false;commit();toast(t("onList",ex.name))}else{addItem(name,(dcat(d)!=="Non-Food"?dcat(d):null)||guessCat(name)||"Sonstiges");toast(t("added",name))}};
 $("reset").onclick=()=>{const was=items.filter(i=>i.checked).map(i=>i.id);if(!was.length)return;items.forEach(i=>i.checked=false);commit();toast(t("unchecked"),()=>{items.forEach(i=>{if(was.includes(i.id))i.checked=true});commit()})};
+if(nearChains().length)mkt="Nähe";
 applyLang();
 
 // ---------- Angebote laden + Updates ----------
