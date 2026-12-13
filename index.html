@@ -231,7 +231,7 @@ async function get(url){const c=new AbortController();const t=setTimeout(()=>c.a
 async function refresh(){
   let r;
   try{r=await get("angebote.json")}catch(e){$("off").hidden=false;return}
-  $("off").hidden=true;
+  $("off").hidden=navigator.onLine!==false;
   try{if(!r.ok)return;const j=await r.json();
     if(j&&Array.isArray(j.deals)){
       if(j.woche&&j.woche!==data.woche&&items.some(i=>i.checked)){items.forEach(i=>i.checked=false);save("items",items)}
@@ -241,6 +241,7 @@ async function checkVersion(){
   if(!$("ov").hidden||$("addN").value)return;
   try{const r=await get("version.txt");if(!r.ok)return;const v=(await r.text()).trim();
     if(v&&v!==VER&&!sessionStorage.getItem("rl"+v)){sessionStorage.setItem("rl"+v,"1");location.reload()}}catch(e){}}
+if(navigator.onLine===false)$("off").hidden=false;
 refresh();checkVersion();
 addEventListener("online",()=>{refresh();checkVersion()});
 addEventListener("offline",()=>{$("off").hidden=false});
