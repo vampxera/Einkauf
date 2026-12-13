@@ -24,6 +24,10 @@ button{cursor:pointer}:focus-visible{outline:3px solid var(--y);outline-offset:2
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 header{background:var(--g);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 0;position:sticky;top:0;z-index:5}
 .hw,main{max-width:720px;margin:auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lang{display:flex;background:#ffffff26;border-radius:10px;padding:3px}
+.lang button{background:none;border:0;color:#fff;font-weight:700;font-size:14px;min-width:44px;height:36px;border-radius:8px;opacity:.8}
+.lang button[aria-pressed=true]{background:#fff;color:#0c6b3c;opacity:1}
 h1{margin:0;font-size:30px;line-height:1.05;font-weight:800}
 .sub{opacity:.85;font-size:14px;margin:4px 0 8px}
 .tabs{display:flex;gap:4px}
@@ -76,51 +80,51 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 </head>
 <body>
 <header><div class="hw">
-<h1>Einkauf</h1>
-<div class="sub" id="sub">Deine Einkaufsliste</div>
+<div class="top"><h1 data-t="title">Einkauf</h1><div class="lang" role="group" aria-label="Sprache / Язык"><button type="button" data-l="de">DE</button><button type="button" data-l="ru">RU</button></div></div>
+<div class="sub" id="sub"></div>
 <div class="tabs" role="tablist">
-<button role="tab" id="t-liste" aria-selected="true">Liste <span class="cnt" id="c-liste">0</span></button>
-<button role="tab" id="t-ang" aria-selected="false">Angebote <span class="cnt" id="c-ang">0</span></button>
+<button role="tab" id="t-liste" aria-selected="true"><span data-t="tabList">Liste</span> <span class="cnt" id="c-liste">0</span></button>
+<button role="tab" id="t-ang" aria-selected="false"><span data-t="tabDeals">Angebote</span> <span class="cnt" id="c-ang">0</span></button>
 </div></div></header>
-<div class="off" id="off" hidden>Offline – du siehst die zuletzt geladenen Angebote</div>
+<div class="off" id="off" hidden data-t="offline">Offline – du siehst die zuletzt geladenen Angebote</div>
 <main>
 <section id="v-liste">
 <form class="add" id="addF" autocomplete="off">
-<input class="f" id="addN" placeholder="Produkt hinzufügen …" aria-label="Produkt" enterkeyhint="done" autocapitalize="sentences">
+<input class="f" id="addN" placeholder="Produkt hinzufügen …" data-tp="addPh" aria-label="Produkt" enterkeyhint="done" autocapitalize="sentences">
 <select class="f" id="addC" aria-label="Kategorie"></select>
-<button class="btn" type="submit">Dazu</button>
+<button class="btn" type="submit" data-t="add">Dazu</button>
 </form>
 <div id="hint" aria-live="polite"></div>
 <div class="bar"><div class="prog"><i id="pg"></i></div><span id="pt" style="font-size:14px;color:var(--mut)"></span></div>
-<div class="bar"><button class="lnk" id="onlyNeed">Nur was noch fehlt</button><button class="lnk" id="reset">Alle Haken weg</button></div>
+<div class="bar"><button class="lnk" id="onlyNeed">Nur was noch fehlt</button><button class="lnk" id="reset" data-t="reset">Alle Haken weg</button></div>
 <div id="list"></div>
 </section>
 <section id="v-ang" hidden>
 <p class="note" id="angInfo"></p>
-<label class="bar" style="cursor:pointer;min-height:44px"><input type="checkbox" id="mineOnly" style="width:22px;height:22px;accent-color:#0c6b3c;margin:0"> Nur meine Produkte</label>
+<label class="bar" style="cursor:pointer;min-height:44px"><input type="checkbox" id="mineOnly" style="width:22px;height:22px;accent-color:#0c6b3c;margin:0"> <span data-t="mineOnly">Nur meine Produkte</span></label>
 <div class="chips" id="chips"></div>
 <div id="deals"></div>
 </section>
 </main>
 <div class="ov" id="ov" hidden><form class="sheet" id="edF" autocomplete="off">
-<h3>Produkt ändern</h3>
+<h3 data-t="editTitle">Produkt ändern</h3>
 <input class="f" id="edN" aria-label="Name">
 <select class="f" id="edC" aria-label="Kategorie"></select>
-<div class="row"><button type="button" class="btn sec" id="edX">Abbrechen</button><button class="btn" type="submit">Speichern</button></div>
+<div class="row"><button type="button" class="btn sec" id="edX" data-t="cancel">Abbrechen</button><button class="btn" type="submit" data-t="save">Speichern</button></div>
 </form></div>
-<div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU">Rückgängig</button></div>
+<div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU" data-t="undo">Rückgängig</button></div>
 <script>
 {
-const VER="4";
+const VER="5";
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Drogerie & Haushalt","Sonstiges"];
 const MARKETS=["Alle","Lidl","Aldi","Edeka","Netto","Kaufland"];
 const START={"Getränke":["Volvic Wasser 6er","Eiskaffee","Tee","Oatly Barista"],"Milch & Eier":["Skyr","Milch","Rjaschenka","Schmand","Actimel","Kefir","Butter","Kondensmilch","Géramont","Philadelphia","Frischkäse","Hüttenkäse","Eier"],"Fleisch":["Hähnchen","Bacon","Burger Patties Rind"],"Obst":["Mandarinen","Äpfel","Bananen","Orangen","Nektarinen","Himbeeren","Erdbeeren","Heidelbeeren"],"Gemüse":["Kartoffeln","Zwiebeln","Tomaten","Gurken","Lauch","Karotten","Paprika","Salat","Petersilie"],"Vorrat":["Haferflocken","Hafermüsli","Nudeln","Spaghetti","Reis","Mehl","Kebab-Brot","Honig","Nüsse","Walnüsse","Ketchup","Sonnenblumenöl","Olivenöl"],"Tiefkühl":["Tiefkühlpizza"]};
 const KW={"Obst":"apfel äpfel banane bananen birne orange mandarine clementine nektarine pfirsich kiwi mango ananas trauben beeren erdbeere himbeere heidelbeere blaubeere zitrone limette melone kirsche pflaume obst avocado","Gemüse":"kartoffel zwiebel tomate gurke lauch karotte möhre paprika salat petersilie knoblauch brokkoli zucchini spinat pilze champignons kohl gemüse ingwer dill basilikum mais rucola","Milch & Eier":"milch joghurt skyr quark käse butter sahne schmand kefir eier actimel mozzarella philadelphia frischkäse hüttenkäse rjaschenka ayran géramont gouda","Fleisch":"hähnchen huhn pute rind rinder schwein hack hackfleisch bacon speck wurst salami schinken steak burger patties fisch lachs thunfisch würstchen","Getränke":"wasser saft cola fanta sprite tee kaffee eiskaffee bier wein limo energy oatly smoothie","Tiefkühl":"tiefkühl tiefkühlpizza pizza pommes eiscreme","Drogerie & Haushalt":"zahnpasta zahnbürste duschgel shampoo deo seife klopapier toilettenpapier küchenrolle taschentücher spülmittel waschmittel weichspüler müllbeutel schwamm rasierer creme","Vorrat":"nudeln spaghetti reis mehl zucker salz essig ketchup senf mayo honig müsli hafer haferflocken brot toast nüsse walnüsse konserve soße kebab tortilla backpulver olivenöl sonnenblumenöl rapsöl"};
-const EXTRA="brot brötchen toast baguette croissant brezel kuchen torte keks kekse waffeln schokolade chips flips gummibärchen bonbons kaugummi müsliriegel riegel cornflakes marmelade konfitüre nutella erdnussbutter aufstrich margarine pudding sahne buttermilch kakao kaffee espresso cappuccino kaffeebohnen kaffeepads kapseln orangensaft apfelsaft multivitaminsaft limonade sprudel mineralwasser eistee energydrink bier radler wein sekt wodka whisky rum gin likör schnaps eis eiscreme lasagne kroketten fischstäbchen erbsen bohnen linsen kichererbsen sardinen hering garnelen shrimps forelle kabeljau wiener bratwurst leberwurst aufschnitt emmentaler feta parmesan camembert brie cheddar halloumi tofu tempeh hummus falafel couscous bulgur quinoa polenta gnocchi tortellini ravioli penne fusilli makkaroni basmati süßkartoffel chili pfeffer hefe vanille zimt paprikapulver curry oregano thymian rosmarin schnittlauch koriander minze mayonnaise remoulade sojasoße pesto tomatenmark passata brühe suppe bouillon eisbergsalat feldsalat blumenkohl rosenkohl weißkohl rotkohl kohlrabi sellerie fenchel aubergine kürbis radieschen rettich spargel grapefruit papaya wassermelone kirschen pflaumen aprikosen brombeeren johannisbeeren datteln feigen rosinen mandeln haselnüsse cashews erdnüsse pistazien sonnenblumenkerne kürbiskerne chiasamen leinsamen granola ahornsirup rinderhack hähnchenbrust putenbrust schnitzel kotelett gulasch geschnetzeltes döner gyros fladenbrot wraps nachos popcorn reiswaffeln zwieback knäckebrot salami joghurt quark lachs zahnseide mundspülung spülung deodorant handseife bodylotion sonnencreme rasierschaum wattepads wattestäbchen tampons binden windeln spülmaschinentabs tabs allzweckreiniger putzmittel glasreiniger reiniger alufolie frischhaltefolie backpapier gefrierbeutel batterien kerzen streichhölzer katzenfutter hundefutter coca pepsi milka haribo barilla oetker knorr maggi kinder ritter lindt redbull monster alpro müller ehrmann danone landliebe weihenstephan bärenmarke kerrygold gerolsteiner volvic vittel evian saskia lipton jacobs tchibo dallmayr lavazza nescafe kelloggs hipp iglo wagner ristorante lorenz chio pringles rügenwalder wiesenhof meica bonne maman zott arla président almette kaufland lidl aldi edeka netto";
+const EXTRA="brot brötchen toast baguette croissant brezel kuchen torte keks kekse waffeln schokolade chips flips gummibärchen bonbons kaugummi müsliriegel riegel cornflakes marmelade konfitüre nutella erdnussbutter aufstrich margarine pudding sahne buttermilch kakao kaffee espresso cappuccino kaffeebohnen kaffeepads kapseln orangensaft apfelsaft multivitaminsaft limonade sprudel mineralwasser eistee energydrink bier radler wein sekt wodka whisky rum gin likör schnaps eis eiscreme lasagne kroketten fischstäbchen erbsen bohnen linsen kichererbsen sardinen hering garnelen shrimps forelle kabeljau wiener bratwurst leberwurst aufschnitt emmentaler feta parmesan camembert brie cheddar halloumi tofu tempeh hummus falafel couscous bulgur quinoa polenta gnocchi tortellini ravioli penne fusilli makkaroni basmati süßkartoffel chili pfeffer hefe vanille zimt paprikapulver curry oregano thymian rosmarin schnittlauch koriander minze mayonnaise remoulade sojasoße pesto tomatenmark passata brühe suppe bouillon eisbergsalat feldsalat blumenkohl rosenkohl weißkohl rotkohl kohlrabi sellerie fenchel aubergine kürbis radieschen rettich spargel grapefruit papaya wassermelone kirschen pflaumen aprikosen brombeeren johannisbeeren datteln feigen rosinen mandeln haselnüsse cashews erdnüsse pistazien sonnenblumenkerne kürbiskerne chiasamen leinsamen granola ahornsirup rinderhack hähnchenbrust putenbrust schnitzel kotelett gulasch geschnetzeltes döner gyros fladenbrot wraps nachos popcorn reiswaffeln zwieback knäckebrot salami joghurt quark lachs zahnseide mundspülung spülung deodorant handseife bodylotion sonnencreme rasierschaum wattepads wattestäbchen tampons binden windeln spülmaschinentabs tabs allzweckreiniger putzmittel glasreiniger reiniger alufolie frischhaltefolie backpapier gefrierbeutel batterien kerzen streichhölzer katzenfutter hundefutter coca pepsi milka haribo barilla oetker knorr maggi kinder ritter lindt redbull monster alpro müller ehrmann danone landliebe weihenstephan bärenmarke kerrygold gerolsteiner volvic vittel evian saskia lipton jacobs tchibo dallmayr lavazza nescafe kelloggs hipp iglo wagner ristorante lorenz chio pringles rügenwalder wiesenhof meica bonne maman zott arla président almette kaufland lidl aldi edeka netto buchweizen pelmeni";
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>String(s??"").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").trim();
-const words=s=>norm(s).split(/[^a-z0-9]+/).filter(x=>x.length>=3);
+const words=s=>norm(s).split(/[^a-z0-9а-я]+/).filter(x=>x.length>=3);
 const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
@@ -130,9 +134,26 @@ const tol=w=>w.length>=7?2:w.length>=4?1:0;
 const wm=(a,b)=>a===b||lev(a,b)<=Math.min(tol(a),tol(b))||(b.length>=5&&a.length>b.length&&a.endsWith(b));
 const sameName=(a,b)=>{a=norm(a);b=norm(b);return a===b||lev(a,b)<=Math.min(tol(a),tol(b))};
 
+
+const T={
+de:{title:"Einkauf",tabList:"Liste",tabDeals:"Angebote",offline:"Offline – du siehst die zuletzt geladenen Angebote",addPh:"Produkt hinzufügen …",add:"Dazu",reset:"Alle Haken weg",mineOnly:"Nur meine Produkte",editTitle:"Produkt ändern",cancel:"Abbrechen",save:"Speichern",undo:"Rückgängig",
+ sub:"Deine Einkaufsliste",subDeals:(n,w)=>`${n} Angebote · ${w}`,prog:(a,b)=>`${a} von ${b} im Wagen`,onlyNeed:"Nur was noch fehlt",showAll:"Alle zeigen",empty:"Noch keine Produkte. Füg oben welche hinzu.",allDone:"Alles im Wagen! 🎉",
+ all:"Alle",until:"bis",addList:"+ Liste",noneFilter:"Nichts gefunden für diesen Filter.",noDeals:"Noch keine Angebote. Sie kommen montags und donnerstags früh automatisch rein.",dealsInfo:(w,a)=>`${w||"Aktuelle Angebote"}${a?" · aktualisiert "+a:""}. Gelb = steht auf deiner Liste.`,
+ didYouMean:"Meintest du",unknown:v=>`⚠️ „${v}“ kenne ich nicht. Vertippt?`,force:"Trotzdem hinzufügen",dup:v=>`„${v}“ steht schon auf deiner Liste.`,deleted:v=>`„${v}“ gelöscht`,exists:v=>`„${v}“ gibt's schon`,onList:v=>`„${v}“ steht auf der Liste`,added:v=>`„${v}“ hinzugefügt`,unchecked:"Alle Haken entfernt",edit:v=>`${v} ändern`,del:v=>`${v} löschen`},
+ru:{title:"Покупки",tabList:"Список",tabDeals:"Акции",offline:"Нет интернета – показаны последние загруженные акции",addPh:"Добавить продукт …",add:"Добавить",reset:"Снять все отметки",mineOnly:"Только мои продукты",editTitle:"Изменить продукт",cancel:"Отмена",save:"Сохранить",undo:"Отменить",
+ sub:"Ваш список покупок",subDeals:(n,w)=>`Акций: ${n} · ${w}`,prog:(a,b)=>`${a} из ${b} в корзине`,onlyNeed:"Только то, что нужно",showAll:"Показать всё",empty:"Пока нет продуктов. Добавьте их сверху.",allDone:"Всё в корзине! 🎉",
+ all:"Все",until:"до",addList:"+ В список",noneFilter:"По этому фильтру ничего не найдено.",noDeals:"Акций пока нет. Они появляются автоматически по понедельникам и четвергам утром.",dealsInfo:(w,a)=>`${w||"Текущие акции"}${a?" · обновлено "+a:""}. Жёлтым – то, что есть в вашем списке.`,
+ didYouMean:"Может быть:",unknown:v=>`⚠️ Слово «${v}» незнакомо. Опечатка?`,force:"Всё равно добавить",dup:v=>`«${v}» уже есть в списке.`,deleted:v=>`«${v}» удалено`,exists:v=>`«${v}» уже есть`,onList:v=>`«${v}» есть в списке`,added:v=>`«${v}» добавлено`,unchecked:"Все отметки сняты",edit:v=>`Изменить: ${v}`,del:v=>`Удалить: ${v}`}};
+const CAT_RU={"Obst":"Фрукты","Gemüse":"Овощи и зелень","Milch & Eier":"Молочное и яйца","Fleisch":"Мясо и рыба","Vorrat":"Бакалея","Getränke":"Напитки","Tiefkühl":"Заморозка","Drogerie & Haushalt":"Гигиена и быт","Sonstiges":"Другое"};
+const KW_RU={"Obst":"яблоко яблоки банан бананы груша груши апельсин апельсины мандарин мандарины лимон лайм киви виноград клубника малина черника голубика вишня черешня слива сливы персик персики нектарин нектарины арбуз дыня ананас манго фрукты хурма гранат авокадо","Gemüse":"картошка картофель лук чеснок помидор помидоры томат томаты огурец огурцы морковь морковка капуста перец кабачок кабачки баклажан свекла редис салат укроп петрушка зелень кинза брокколи грибы шампиньоны кукуруза тыква овощи имбирь шпинат","Milch & Eier":"молоко кефир ряженка сметана творог сыр масло сливки йогурт яйца яйцо простокваша айран брынза сырки","Fleisch":"курица куриное куриная грудка окорочка мясо говядина свинина баранина фарш колбаса сосиски сардельки ветчина бекон рыба селедка сельдь лосось семга скумбрия тунец индейка котлеты креветки","Getränke":"вода минералка сок чай кофе пиво вино квас лимонад кола компот","Tiefkühl":"пельмени вареники мороженое пицца заморозка","Drogerie & Haushalt":"паста зубная щетка шампунь мыло гель туалетная бумага салфетки порошок средство губка пакеты дезодорант крем","Vorrat":"хлеб батон булочки лаваш гречка рис макароны спагетти мука сахар соль подсолнечное оливковое мед мёд крупа овсянка геркулес горох фасоль чечевица консервы кетчуп майонез горчица уксус печенье конфеты шоколад орехи семечки варенье хлопья мюсли сухари"};
+const RU2DE={"молоко":"milch","кефир":"kefir","ряженка":"rjaschenka","сметана":"schmand","творог":"quark","сыр":"käse","масло":"butter","сливки":"sahne","йогурт":"joghurt","яйца":"eier","яйцо":"eier","курица":"hähnchen","куриное":"hähnchen","куриная":"hähnchen","окорочка":"hähnchenschenkel","говядина":"rind","свинина":"schwein","фарш":"hackfleisch","колбаса":"wurst","сосиски":"würstchen","ветчина":"schinken","бекон":"bacon","рыба":"fisch","лосось":"lachs","семга":"lachs","тунец":"thunfisch","индейка":"pute","хлеб":"brot","рис":"reis","макароны":"nudeln","спагетти":"spaghetti","мука":"mehl","сахар":"zucker","соль":"salz","мед":"honig","гречка":"buchweizen","овсянка":"haferflocken","геркулес":"haferflocken","кетчуп":"ketchup","майонез":"mayonnaise","горчица":"senf","орехи":"nüsse","чай":"tee","кофе":"kaffee","вода":"wasser","сок":"saft","пиво":"bier","вино":"wein","картошка":"kartoffeln","картофель":"kartoffeln","лук":"zwiebeln","чеснок":"knoblauch","помидоры":"tomaten","томаты":"tomaten","огурцы":"gurken","морковь":"karotten","капуста":"kohl","перец":"paprika","салат":"salat","укроп":"dill","петрушка":"petersilie","грибы":"champignons","шампиньоны":"champignons","яблоки":"äpfel","бананы":"bananen","апельсины":"orangen","мандарины":"mandarinen","лимон":"zitrone","виноград":"trauben","клубника":"erdbeeren","малина":"himbeeren","черника":"heidelbeeren","груши":"birnen","мороженое":"eis","пицца":"pizza","пельмени":"pelmeni","шоколад":"schokolade","печенье":"kekse","креветки":"garnelen","шампунь":"shampoo","мыло":"seife"};
+const P=new URLSearchParams(location.search);
+let lang=load("lang",null)||(P.get("lang")==="ru"?"ru":"de");save("lang",lang);
+const t=(k,...a)=>{const v=(T[lang]&&T[lang][k]!==undefined)?T[lang][k]:T.de[k];return typeof v==="function"?v(...a):v};
+const catName=c=>lang==="ru"?(CAT_RU[c]||c):c;
 // ---------- Daten ----------
 let items=load("items",null);
-if(!Array.isArray(items)){items=[];for(const c in START)for(const n of START[c])items.push({id:uid(),name:n,cat:c,checked:false});save("items",items)}
+if(!Array.isArray(items)){items=[];if(!P.has("leer"))for(const c in START)for(const n of START[c])items.push({id:uid(),name:n,cat:c,checked:false});save("items",items)}
 items=items.filter(i=>i&&i.name).map(i=>({id:i.id||uid(),name:String(i.name),cat:CATS.includes(i.cat)?i.cat:"Sonstiges",checked:!!i.checked}));
 let data=load("angebote",{deals:[]});
 let need=false,mkt="Alle";
@@ -142,7 +163,11 @@ try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}ca
 function until(g){const m=String(g||"").match(/(\d{1,2})\.(\d{1,2})\.?(\d{2,4})?/);if(!m)return null;const now=new Date();let y=m[3]?(+m[3]<100?2000+ +m[3]:+m[3]):now.getFullYear();const mo=+m[2]-1;if(!m[3]&&mo<now.getMonth()-6)y++;if(!m[3]&&mo>now.getMonth()+6)y--;return new Date(y,mo,+m[1],23,59,59)}
 const deals=()=>(Array.isArray(data.deals)?data.deals:[]).filter(d=>d&&d.produkt&&!(until(d.gueltig)<new Date()));
 const num=p=>{const v=parseFloat(String(p).replace(/[^\d,.]/g,"").replace(",","."));return isNaN(v)?999:v};
-function matches(d,name){
+const RUK=Object.keys(RU2DE).map(k=>[norm(k),RU2DE[k]]);
+function toDe(name){const ws=norm(name).split(/[^a-z0-9а-я]+/).filter(Boolean);if(!ws.some(w=>/[а-я]/.test(w)))return null;
+  return ws.map(w=>{if(!/[а-я]/.test(w))return w;let b=null,bd=99;for(const[k,v]of RUK){const d=lev(w,k);if(d<bd){bd=d;b=v}}return bd<=tol(w)?b:w}).join(" ")}
+function matches(d,name){const de=toDe(name);if(de&&de!==norm(name)&&matches1(d,de))return true;return matches1(d,name)}
+function matches1(d,name){
   if(d.fuer)return String(d.fuer).split(/[;|]/).some(f=>sameName(f,name));
   const iw=words(name),dw=words(d.produkt);if(!iw.length)return false;
   return iw.some(x=>x.length>=4&&dw.some(y=>wm(y,x)))}
@@ -150,48 +175,55 @@ function dealFor(name){return deals().filter(d=>matches(d,name)).sort((a,b)=>num
 const isMine=d=>d.meins===true||items.some(i=>matches(d,i.name));
 
 // Kategorie erraten
-const KWS=Object.entries(KW).map(([c,s])=>[c,s.split(" ").map(norm)]);
+const KWS=Object.entries(KW).map(([c,s])=>[c,(s+" "+(KW_RU[c]||"")).trim().split(" ").map(norm)]);
 function guessCat(name){const ws=words(name);let best=null,bs=0;
   for(const[c,ks]of KWS)for(const w of ws)for(const k of ks){let s=0;if(w===k)s=3;else if(k.length>=4&&(w.endsWith(k)||w.startsWith(k)))s=2;else if(k.length>=4&&lev(w,k)<=Math.min(tol(w),tol(k)))s=1;if(s>bs){bs=s;best=c}}
   return best}
 // Tippfehler-Vorschlag
-function vocab(){return [...items.map(i=>i.name),...Object.values(START).flat(),...Object.values(KW),EXTRA,...(Array.isArray(data.deals)?data.deals.map(d=>d.produkt):[])]}
+function vocab(){return [...items.map(i=>i.name),...Object.values(START).flat(),...Object.values(KW),...Object.values(KW_RU),EXTRA,...(Array.isArray(data.deals)?data.deals.map(d=>d.produkt):[])]}
 // Ist das ein bekanntes Produkt? (mind. ein Wort passt zu einem bekannten Wort)
 function known(name){const ws=words(name);if(!ws.length)return false;
   const V=new Set(vocab().flatMap(words));
   return ws.some(w=>{if(V.has(w))return true;for(const v of V){if(v.length>=4&&(w.endsWith(v)||w.startsWith(v)))return true}return false})}
 function suggest(name){const n=norm(name);if(n.length<4)return null;
   const own=[...new Set([...items.map(i=>i.name),...Object.values(START).flat()])];
-  const gen=[...new Set((Object.values(KW).join(" ")+" "+EXTRA).split(" "))];
+  const gen=[...new Set((Object.values(KW).join(" ")+" "+Object.values(KW_RU).join(" ")+" "+EXTRA).split(" "))];
   if([...own,...gen].some(x=>norm(x)===n))return null;
   for(const v of [own,gen]){let best=null,bd=99;for(const x of v){const d=lev(n,norm(x));if(d<bd){bd=d;best=x}}
-    if(bd>0&&bd<=tol(n))return best.charAt(0).toUpperCase()+best.slice(1)}
+    if(bd>0&&bd<=(n.length>=6?2:tol(n)))return best.charAt(0).toUpperCase()+best.slice(1)}
   return null}
 // ---------- Anzeige ----------
-const opts=CATS.map(c=>`<option>${c}</option>`).join("");$("addC").innerHTML=opts;$("edC").innerHTML=opts;$("addC").value="Sonstiges";
+function fillCats(){for(const id of ["addC","edC"]){const v=$(id).value||"Sonstiges";$(id).innerHTML=CATS.map(c=>`<option value="${c}">${catName(c)}</option>`).join("");$(id).value=v}}
+function applyLang(){document.documentElement.lang=lang;document.title=t("title");
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+  document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=t(e.dataset.tp));
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  fillCats();$("hint").innerHTML="";render()}
+document.querySelector(".lang").onclick=e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===lang)return;lang=b.dataset.l;save("lang",lang);applyLang()};
+fillCats();$("addC").value="Sonstiges";
 function renderList(){
   const done=items.filter(i=>i.checked).length;
   $("pg").style.width=items.length?(done/items.length*100)+"%":"0";
-  $("pt").textContent=items.length?`${done} von ${items.length} im Wagen`:"";
+  $("pt").textContent=items.length?t("prog",done,items.length):"";
   $("c-liste").textContent=items.length-done;
-  $("onlyNeed").textContent=need?"Alle zeigen":"Nur was noch fehlt";
-  if(!items.length){$("list").innerHTML='<p class="note">Noch keine Produkte. Füg oben welche hinzu.</p>';return}
+  $("onlyNeed").textContent=need?t("showAll"):t("onlyNeed");
+  if(!items.length){$("list").innerHTML=`<p class="note">${t("empty")}</p>`;return}
   const show=items.filter(i=>!need||!i.checked);
-  const html=CATS.map(c=>{const r=show.filter(i=>i.cat===c).sort((a,b)=>a.checked-b.checked||a.name.localeCompare(b.name,"de"));
-    return r.length?`<h2>${c}</h2><ul>${r.map(i=>{const d=dealFor(i.name);
-      return `<li class="it${i.checked?" done":""}"><label><input type="checkbox" data-id="${esc(i.id)}"${i.checked?" checked":""}><span><span class="nm">${esc(i.name)}</span>${d?`<span class="tag">${esc(d.markt)} ${esc(d.preis)}</span>`:""}</span></label><button class="ib" data-ed="${esc(i.id)}" aria-label="${esc(i.name)} ändern">✎</button><button class="ib" data-del="${esc(i.id)}" aria-label="${esc(i.name)} löschen">×</button></li>`}).join("")}</ul>`:""}).join("");
-  $("list").innerHTML=html||'<p class="note">Alles im Wagen! 🎉</p>';
+  const html=CATS.map(c=>{const r=show.filter(i=>i.cat===c).sort((a,b)=>a.checked-b.checked||a.name.localeCompare(b.name,lang));
+    return r.length?`<h2>${esc(catName(c))}</h2><ul>${r.map(i=>{const d=dealFor(i.name);
+      return `<li class="it${i.checked?" done":""}"><label><input type="checkbox" data-id="${esc(i.id)}"${i.checked?" checked":""}><span><span class="nm">${esc(i.name)}</span>${d?`<span class="tag">${esc(d.markt)} ${esc(d.preis)}</span>`:""}</span></label><button class="ib" data-ed="${esc(i.id)}" aria-label="${esc(t("edit",i.name))}">✎</button><button class="ib" data-del="${esc(i.id)}" aria-label="${esc(t("del",i.name))}">×</button></li>`}).join("")}</ul>`:""}).join("");
+  $("list").innerHTML=html||`<p class="note">${t("allDone")}</p>`;
 }
 function renderDeals(){
-  $("chips").innerHTML=MARKETS.map(m=>`<button type="button" data-m="${m}" aria-pressed="${m===mkt}">${m}</button>`).join("");
+  $("chips").innerHTML=MARKETS.map(m=>`<button type="button" data-m="${m}" aria-pressed="${m===mkt}">${m==="Alle"?t("all"):m}</button>`).join("");
   const all=deals();
   const r=all.filter(d=>(mkt==="Alle"||norm(d.markt).includes(norm(mkt)))&&(!$("mineOnly").checked||isMine(d)))
     .sort((a,b)=>isMine(b)-isMine(a)||String(a.markt).localeCompare(String(b.markt))||num(a.preis)-num(b.preis));
   $("c-ang").textContent=all.length;
-  $("angInfo").textContent=all.length?`${data.woche||"Aktuelle Angebote"}${data.aktualisiert?" · aktualisiert "+data.aktualisiert:""}. Gelb = steht auf deiner Liste.`:"Noch keine Angebote. Sie kommen montags und donnerstags früh automatisch rein.";
-  $("deals").innerHTML=r.length?r.map(d=>{const k=all.indexOf(d);return `<div class="deal${isMine(d)?" mine":""}"><div><b>${esc(d.produkt)}</b><div class="meta">${esc(d.markt)}${d.gueltig?" · bis "+esc(d.gueltig):""}${d.grundpreis?" · "+esc(d.grundpreis):""}</div></div><div><div class="pr">${esc(d.preis)}</div><button type="button" class="lnk" data-addd="${k}">+ Liste</button></div></div>`}).join(""):(all.length?'<p class="note">Nichts gefunden für diesen Filter.</p>':"");
+  $("angInfo").textContent=all.length?t("dealsInfo",data.woche,data.aktualisiert):t("noDeals");
+  $("deals").innerHTML=r.length?r.map(d=>{const k=all.indexOf(d);return `<div class="deal${isMine(d)?" mine":""}"><div><b>${esc(d.produkt)}</b><div class="meta">${esc(d.markt)}${d.gueltig?" · "+t("until")+" "+esc(d.gueltig):""}${d.grundpreis?" · "+esc(d.grundpreis):""}</div></div><div><div class="pr">${esc(d.preis)}</div><button type="button" class="lnk" data-addd="${k}">${t("addList")}</button></div></div>`}).join(""):(all.length?`<p class="note">${t("noneFilter")}</p>`:"");
 }
-function render(){renderList();renderDeals();const n=deals().length;$("sub").textContent=n?`${n} Angebote · ${data.woche||""}`:"Deine Einkaufsliste"}
+function render(){renderList();renderDeals();const n=deals().length;$("sub").textContent=n?t("subDeals",n,data.woche||""):t("sub")}
 const commit=()=>{save("items",items);render()};
 
 // ---------- Rückgängig ----------
@@ -207,19 +239,19 @@ $("onlyNeed").onclick=()=>{need=!need;renderList()};
 $("mineOnly").onchange=renderDeals;
 $("chips").onclick=e=>{const b=e.target.closest("[data-m]");if(b){mkt=b.dataset.m;renderDeals()}};
 function addItem(name,cat){name=name.trim().replace(/\s+/g," ");if(!name)return false;
-  if(items.some(i=>norm(i.name)===norm(name))){$("hint").textContent=`„${name}“ steht schon auf deiner Liste.`;return false}
+  if(items.some(i=>norm(i.name)===norm(name))){$("hint").textContent=t("dup",name);return false}
   items.push({id:uid(),name,cat:CATS.includes(cat)?cat:"Sonstiges",checked:false});commit();return true}
 let catTouched=false;
 $("addC").onchange=()=>catTouched=true;
 $("addN").oninput=()=>{const v=$("addN").value;pending=null;
   if(!catTouched)$("addC").value=guessCat(v)||"Sonstiges";
   const s=suggest(v);
-  $("hint").innerHTML=s?`Meintest du<button type="button" id="sug">${esc(s)}</button>`:"";
+  $("hint").innerHTML=s?`${esc(t("didYouMean"))}<button type="button" id="sug">${esc(s)}</button>`:"";
   if(s)$("sug").onclick=()=>{$("addN").value=s;if(!catTouched)$("addC").value=guessCat(s)||"Sonstiges";$("hint").innerHTML="";$("addN").focus()}};
 let pending=null;
 $("addF").onsubmit=e=>{e.preventDefault();const v=$("addN").value.trim();if(!v)return;
   if(pending!==norm(v)&&!known(v)){pending=norm(v);const s=suggest(v);
-    $("hint").innerHTML=`<div class="warn">⚠️ „${esc(v)}“ kenne ich nicht. Vertippt?<br>${s?`<button type="button" id="sug">${esc(s)}</button>`:""}<button type="button" class="sec2" id="force">Trotzdem hinzufügen</button></div>`;
+    $("hint").innerHTML=`<div class="warn">${esc(t("unknown",v))}<br>${s?`<button type="button" id="sug">${esc(s)}</button>`:""}<button type="button" class="sec2" id="force">${esc(t("force"))}</button></div>`;
     if(s)$("sug").onclick=()=>{$("addN").value=s;if(!catTouched)$("addC").value=guessCat(s)||"Sonstiges";pending=null;$("hint").innerHTML="";$("addN").focus()};
     $("force").onclick=()=>$("addF").requestSubmit?$("addF").requestSubmit():$("addF").dispatchEvent(new Event("submit",{cancelable:true}));
     return}
@@ -227,19 +259,19 @@ $("addF").onsubmit=e=>{e.preventDefault();const v=$("addN").value.trim();if(!v)r
 $("list").onchange=e=>{const i=items.find(x=>x.id===e.target.dataset.id);if(i){i.checked=e.target.checked;commit()}};
 let editing=null;
 $("list").onclick=e=>{const b=e.target.closest("button");if(!b)return;
-  if(b.dataset.del){const k=items.findIndex(x=>x.id===b.dataset.del);if(k<0)return;const [gone]=items.splice(k,1);commit();toast(`„${gone.name}“ gelöscht`,()=>{items.splice(Math.min(k,items.length),0,gone);commit()});return}
+  if(b.dataset.del){const k=items.findIndex(x=>x.id===b.dataset.del);if(k<0)return;const [gone]=items.splice(k,1);commit();toast(t("deleted",gone.name),()=>{items.splice(Math.min(k,items.length),0,gone);commit()});return}
   if(b.dataset.ed){editing=items.find(x=>x.id===b.dataset.ed);if(!editing)return;$("edN").value=editing.name;$("edC").value=editing.cat;$("ov").hidden=false;setTimeout(()=>$("edN").focus(),50)}};
 const closeEd=()=>{$("ov").hidden=true;editing=null};
 $("edX").onclick=closeEd;
 $("ov").onclick=e=>{if(e.target===$("ov"))closeEd()};
 $("edF").onsubmit=e=>{e.preventDefault();const n=$("edN").value.trim().replace(/\s+/g," ");
-  if(editing&&n){if(items.some(i=>i!==editing&&norm(i.name)===norm(n))){toast(`„${n}“ gibt's schon`);return}editing.name=n;editing.cat=$("edC").value;commit()}closeEd()};
+  if(editing&&n){if(items.some(i=>i!==editing&&norm(i.name)===norm(n))){toast(t("exists",n));return}editing.name=n;editing.cat=$("edC").value;commit()}closeEd()};
 $("deals").onclick=e=>{const b=e.target.closest("[data-addd]");if(!b)return;const d=deals()[+b.dataset.addd];if(!d)return;
   const name=d.fuer?String(d.fuer).split(/[;|]/)[0]:d.produkt;
   const ex=items.find(i=>sameName(i.name,name));
-  if(ex){ex.checked=false;commit();toast(`„${ex.name}“ steht auf der Liste`)}else{addItem(name,guessCat(name)||"Sonstiges");toast(`„${name}“ hinzugefügt`)}};
-$("reset").onclick=()=>{const was=items.filter(i=>i.checked).map(i=>i.id);if(!was.length)return;items.forEach(i=>i.checked=false);commit();toast("Alle Haken entfernt",()=>{items.forEach(i=>{if(was.includes(i.id))i.checked=true});commit()})};
-render();
+  if(ex){ex.checked=false;commit();toast(t("onList",ex.name))}else{addItem(name,guessCat(name)||"Sonstiges");toast(t("added",name))}};
+$("reset").onclick=()=>{const was=items.filter(i=>i.checked).map(i=>i.id);if(!was.length)return;items.forEach(i=>i.checked=false);commit();toast(t("unchecked"),()=>{items.forEach(i=>{if(was.includes(i.id))i.checked=true});commit()})};
+applyLang();
 
 // ---------- Angebote laden + Updates ----------
 async function get(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),8000);try{return await fetch(url+"?t="+Date.now(),{cache:"no-store",signal:c.signal})}finally{clearTimeout(t)}}
