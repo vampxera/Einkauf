@@ -147,7 +147,7 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU" data-t="undo">Rückgängig</button></div>
 <script>
 {
-const VER="8";
+const VER="9";
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Drogerie & Haushalt","Sonstiges"];
 const MARKETS=["Alle","Nähe","Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
 const CHAINS=["Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
@@ -308,7 +308,7 @@ async function locate(fromMap){nearState="wait";renderNear();
 // ---------- Karte (Leaflet) ----------
 let LM=null,LG={},meM=null,hidden=new Set(load("hideChains",[]));
 function loadLeaflet(){return new Promise((ok,no)=>{if(window.L)return ok();const c=document.createElement("link");c.rel="stylesheet";c.href="lib/leaflet.css";document.head.appendChild(c);const s=document.createElement("script");s.src="lib/leaflet.js";s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
-const mapMsg=m=>{$("mapInfo").textContent=m};
+let mapBase="";const mapMsg=(m,base)=>{if(base)mapBase=m;$("mapInfo").textContent=base?m:(mapBase?mapBase+" ":"")+m};
 function mapChips(){$("mapChips").innerHTML=CHAINS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${!hidden.has(c)}"><i style="background:${COL[c]}"></i>${c}</button>`).join("")}
 $("mapChips").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;const c=b.dataset.c;hidden.has(c)?hidden.delete(c):hidden.add(c);save("hideChains",[...hidden]);mapChips();for(const k in LG){if(hidden.has(k))LM.removeLayer(LG[k]);else LG[k].addTo(LM)}};
 function showMe(pan){if(!LM||!me)return;if(meM)meM.setLatLng(me);else meM=L.circleMarker(me,{radius:9,color:"#fff",weight:3,fillColor:"#1a73e8",fillOpacity:1}).addTo(LM);if(pan)LM.setView(me,Math.max(LM.getZoom(),15))}
@@ -330,7 +330,7 @@ async function openMap(){mapChips();
         return `<b>${esc(c)}</b><br>${esc(st||"")}${dd}<div class="pp"><button type="button" data-goto="${c}">${esc(t("ppDeals",n))}</button><a href="${esc(mapUrl(la,lo,c))}" target="_blank" rel="noopener">${esc(t("ppRoute"))}</a></div>`});
       mk.addTo(LG[c])}
     for(const c of CHAINS)if(!hidden.has(c))LG[c].addTo(LM);
-    mapMsg(t("mapInfo",M.m.length,M.stand||""))}
+    mapMsg(t("mapInfo",M.m.length,M.stand||""),true)}
   LM.on("popupopen",e=>{const b=e.popup.getElement().querySelector("[data-goto]");if(b)b.onclick=()=>{mkt=b.dataset.goto;shown=60;LM.closePopup();tab("ang");renderDeals()}});
   showMe(false);
   if(!me)locate(true).then(p=>{if(p)showMe(true)});
