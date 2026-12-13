@@ -1,0 +1,23 @@
+name: Supermärkte aktualisieren
+on:
+  schedule:
+    - cron: "17 3 1 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/maerkte.py, .github/workflows/maerkte.yml]
+permissions:
+  contents: write
+jobs:
+  maerkte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/maerkte.py
+      - name: Speichern
+        run: |
+          git config user.name "Einkauf-Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add maerkte.json
+          git diff --cached --quiet || (git commit -m "Supermärkte aktualisiert" && git pull --rebase && git push)
