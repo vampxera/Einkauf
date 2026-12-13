@@ -40,6 +40,9 @@ input.f,select.f{height:48px;border:2px solid var(--line);border-radius:12px;pad
 .btn.sec{background:var(--card);color:var(--ink)}
 #hint{min-height:8px;font-size:15px;margin-bottom:6px}
 #hint button{background:var(--y);color:#14201a;border:0;border-radius:8px;padding:8px 12px;font-weight:700;margin:2px 0 0 6px}
+.warn{background:#fde8e8;color:#8a1414;border-radius:12px;padding:10px 12px;font-weight:600}
+@media (prefers-color-scheme:dark){.warn{background:#3a1414;color:#ffc9c9}}
+#hint .sec2{background:var(--card);color:var(--ink);border:2px solid var(--line)}
 .bar{display:flex;align-items:center;gap:10px;margin:4px 0;flex-wrap:wrap}
 .prog{flex:1;height:10px;background:var(--line);border-radius:9px;overflow:hidden;min-width:120px}
 .prog i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
@@ -108,11 +111,12 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU">Rückgängig</button></div>
 <script>
 {
-const VER="3";
+const VER="4";
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Drogerie & Haushalt","Sonstiges"];
 const MARKETS=["Alle","Lidl","Aldi","Edeka","Netto","Kaufland"];
 const START={"Getränke":["Volvic Wasser 6er","Eiskaffee","Tee","Oatly Barista"],"Milch & Eier":["Skyr","Milch","Rjaschenka","Schmand","Actimel","Kefir","Butter","Kondensmilch","Géramont","Philadelphia","Frischkäse","Hüttenkäse","Eier"],"Fleisch":["Hähnchen","Bacon","Burger Patties Rind"],"Obst":["Mandarinen","Äpfel","Bananen","Orangen","Nektarinen","Himbeeren","Erdbeeren","Heidelbeeren"],"Gemüse":["Kartoffeln","Zwiebeln","Tomaten","Gurken","Lauch","Karotten","Paprika","Salat","Petersilie"],"Vorrat":["Haferflocken","Hafermüsli","Nudeln","Spaghetti","Reis","Mehl","Kebab-Brot","Honig","Nüsse","Walnüsse","Ketchup","Sonnenblumenöl","Olivenöl"],"Tiefkühl":["Tiefkühlpizza"]};
 const KW={"Obst":"apfel äpfel banane bananen birne orange mandarine clementine nektarine pfirsich kiwi mango ananas trauben beeren erdbeere himbeere heidelbeere blaubeere zitrone limette melone kirsche pflaume obst avocado","Gemüse":"kartoffel zwiebel tomate gurke lauch karotte möhre paprika salat petersilie knoblauch brokkoli zucchini spinat pilze champignons kohl gemüse ingwer dill basilikum mais rucola","Milch & Eier":"milch joghurt skyr quark käse butter sahne schmand kefir eier actimel mozzarella philadelphia frischkäse hüttenkäse rjaschenka ayran géramont gouda","Fleisch":"hähnchen huhn pute rind rinder schwein hack hackfleisch bacon speck wurst salami schinken steak burger patties fisch lachs thunfisch würstchen","Getränke":"wasser saft cola fanta sprite tee kaffee eiskaffee bier wein limo energy oatly smoothie","Tiefkühl":"tiefkühl tiefkühlpizza pizza pommes eiscreme","Drogerie & Haushalt":"zahnpasta zahnbürste duschgel shampoo deo seife klopapier toilettenpapier küchenrolle taschentücher spülmittel waschmittel weichspüler müllbeutel schwamm rasierer creme","Vorrat":"nudeln spaghetti reis mehl zucker salz essig ketchup senf mayo honig müsli hafer haferflocken brot toast nüsse walnüsse konserve soße kebab tortilla backpulver olivenöl sonnenblumenöl rapsöl"};
+const EXTRA="brot brötchen toast baguette croissant brezel kuchen torte keks kekse waffeln schokolade chips flips gummibärchen bonbons kaugummi müsliriegel riegel cornflakes marmelade konfitüre nutella erdnussbutter aufstrich margarine pudding sahne buttermilch kakao kaffee espresso cappuccino kaffeebohnen kaffeepads kapseln orangensaft apfelsaft multivitaminsaft limonade sprudel mineralwasser eistee energydrink bier radler wein sekt wodka whisky rum gin likör schnaps eis eiscreme lasagne kroketten fischstäbchen erbsen bohnen linsen kichererbsen sardinen hering garnelen shrimps forelle kabeljau wiener bratwurst leberwurst aufschnitt emmentaler feta parmesan camembert brie cheddar halloumi tofu tempeh hummus falafel couscous bulgur quinoa polenta gnocchi tortellini ravioli penne fusilli makkaroni basmati süßkartoffel chili pfeffer hefe vanille zimt paprikapulver curry oregano thymian rosmarin schnittlauch koriander minze mayonnaise remoulade sojasoße pesto tomatenmark passata brühe suppe bouillon eisbergsalat feldsalat blumenkohl rosenkohl weißkohl rotkohl kohlrabi sellerie fenchel aubergine kürbis radieschen rettich spargel grapefruit papaya wassermelone kirschen pflaumen aprikosen brombeeren johannisbeeren datteln feigen rosinen mandeln haselnüsse cashews erdnüsse pistazien sonnenblumenkerne kürbiskerne chiasamen leinsamen granola ahornsirup rinderhack hähnchenbrust putenbrust schnitzel kotelett gulasch geschnetzeltes döner gyros fladenbrot wraps nachos popcorn reiswaffeln zwieback knäckebrot salami joghurt quark lachs zahnseide mundspülung spülung deodorant handseife bodylotion sonnencreme rasierschaum wattepads wattestäbchen tampons binden windeln spülmaschinentabs tabs allzweckreiniger putzmittel glasreiniger reiniger alufolie frischhaltefolie backpapier gefrierbeutel batterien kerzen streichhölzer katzenfutter hundefutter coca pepsi milka haribo barilla oetker knorr maggi kinder ritter lindt redbull monster alpro müller ehrmann danone landliebe weihenstephan bärenmarke kerrygold gerolsteiner volvic vittel evian saskia lipton jacobs tchibo dallmayr lavazza nescafe kelloggs hipp iglo wagner ristorante lorenz chio pringles rügenwalder wiesenhof meica bonne maman zott arla président almette kaufland lidl aldi edeka netto";
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>String(s??"").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").trim();
@@ -151,9 +155,14 @@ function guessCat(name){const ws=words(name);let best=null,bs=0;
   for(const[c,ks]of KWS)for(const w of ws)for(const k of ks){let s=0;if(w===k)s=3;else if(k.length>=4&&(w.endsWith(k)||w.startsWith(k)))s=2;else if(k.length>=4&&lev(w,k)<=Math.min(tol(w),tol(k)))s=1;if(s>bs){bs=s;best=c}}
   return best}
 // Tippfehler-Vorschlag
+function vocab(){return [...items.map(i=>i.name),...Object.values(START).flat(),...Object.values(KW),EXTRA,...(Array.isArray(data.deals)?data.deals.map(d=>d.produkt):[])]}
+// Ist das ein bekanntes Produkt? (mind. ein Wort passt zu einem bekannten Wort)
+function known(name){const ws=words(name);if(!ws.length)return false;
+  const V=new Set(vocab().flatMap(words));
+  return ws.some(w=>{if(V.has(w))return true;for(const v of V){if(v.length>=4&&(w.endsWith(v)||w.startsWith(v)))return true}return false})}
 function suggest(name){const n=norm(name);if(n.length<4)return null;
   const own=[...new Set([...items.map(i=>i.name),...Object.values(START).flat()])];
-  const gen=Object.values(KW).join(" ").split(" ");
+  const gen=[...new Set((Object.values(KW).join(" ")+" "+EXTRA).split(" "))];
   if([...own,...gen].some(x=>norm(x)===n))return null;
   for(const v of [own,gen]){let best=null,bd=99;for(const x of v){const d=lev(n,norm(x));if(d<bd){bd=d;best=x}}
     if(bd>0&&bd<=tol(n))return best.charAt(0).toUpperCase()+best.slice(1)}
@@ -202,13 +211,19 @@ function addItem(name,cat){name=name.trim().replace(/\s+/g," ");if(!name)return 
   items.push({id:uid(),name,cat:CATS.includes(cat)?cat:"Sonstiges",checked:false});commit();return true}
 let catTouched=false;
 $("addC").onchange=()=>catTouched=true;
-$("addN").oninput=()=>{const v=$("addN").value;
+$("addN").oninput=()=>{const v=$("addN").value;pending=null;
   if(!catTouched)$("addC").value=guessCat(v)||"Sonstiges";
   const s=suggest(v);
   $("hint").innerHTML=s?`Meintest du<button type="button" id="sug">${esc(s)}</button>`:"";
   if(s)$("sug").onclick=()=>{$("addN").value=s;if(!catTouched)$("addC").value=guessCat(s)||"Sonstiges";$("hint").innerHTML="";$("addN").focus()}};
-$("addF").onsubmit=e=>{e.preventDefault();
-  if(addItem($("addN").value,$("addC").value)){$("addN").value="";$("hint").innerHTML="";catTouched=false;$("addC").value="Sonstiges"}};
+let pending=null;
+$("addF").onsubmit=e=>{e.preventDefault();const v=$("addN").value.trim();if(!v)return;
+  if(pending!==norm(v)&&!known(v)){pending=norm(v);const s=suggest(v);
+    $("hint").innerHTML=`<div class="warn">⚠️ „${esc(v)}“ kenne ich nicht. Vertippt?<br>${s?`<button type="button" id="sug">${esc(s)}</button>`:""}<button type="button" class="sec2" id="force">Trotzdem hinzufügen</button></div>`;
+    if(s)$("sug").onclick=()=>{$("addN").value=s;if(!catTouched)$("addC").value=guessCat(s)||"Sonstiges";pending=null;$("hint").innerHTML="";$("addN").focus()};
+    $("force").onclick=()=>$("addF").requestSubmit?$("addF").requestSubmit():$("addF").dispatchEvent(new Event("submit",{cancelable:true}));
+    return}
+  if(addItem(v,$("addC").value)){$("addN").value="";$("hint").innerHTML="";catTouched=false;pending=null;$("addC").value="Sonstiges"}};
 $("list").onchange=e=>{const i=items.find(x=>x.id===e.target.dataset.id);if(i){i.checked=e.target.checked;commit()}};
 let editing=null;
 $("list").onclick=e=>{const b=e.target.closest("button");if(!b)return;
