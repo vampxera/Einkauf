@@ -1,1 +1,6767 @@
-{"woche":"","aktualisiert":"","deals":[]}
+{
+ "woche": "KW 51 (14.12.–19.12.)",
+ "aktualisiert": "Montag 14.12.2026 07:17",
+ "deals": [
+  {
+   "produkt": "MELITTA Kaffee",
+   "markt": "Penny",
+   "preis": "4,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Chiquita Bananen",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Bananen"
+  },
+  {
+   "produkt": "LEERDAMMER Käsescheiben Original oder Käse-Trio (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "NUTELLA Nuss-Nugat-Creme (nur mit App)",
+   "markt": "Penny",
+   "preis": "5,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FERRERO Mon Chéri oder Küsschen (nur mit App)",
+   "markt": "Penny",
+   "preis": "2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "RED BULL Energy-Drink (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,85 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,85 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Fairtrade Litschi",
+   "markt": "Penny",
+   "preis": "0,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Heidelbeeren",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Heidelbeeren"
+  },
+  {
+   "produkt": "Orangen",
+   "markt": "Penny",
+   "preis": "1,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "ZESPRI SunGold Kiwi",
+   "markt": "Penny",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Blattspinat",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Brokkoli",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio-Rispentomaten (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "Süßkartoffeln",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "SIMPLY SUNNY Mandeln",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nüsse"
+  },
+  {
+   "produkt": "MEGGLE Feine Butter",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "RAMA Mit Butter",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "EXQUISA Frischkäsezubereitung",
+   "markt": "Penny",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Frischkäse"
+  },
+  {
+   "produkt": "ROUGETTE Ofenkäse",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "ZOTT Sahnejoghurt (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "DANONE Fruchtzwerge XXL",
+   "markt": "Penny",
+   "preis": "2,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "KINDER Pingui",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "DANONE Actimel Drink",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Actimel"
+  },
+  {
+   "produkt": "BÄRENMARKE Frischer Kakao",
+   "markt": "Penny",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "POPP Brotaufstrich",
+   "markt": "Penny",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BURGIS Festtagsknödel",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MC CAIN Airfryer Frites oder 1-2-3 Frites",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "FROSTA Fertiggericht",
+   "markt": "Penny",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "COSTA Ofen Fisch",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "BEN & JERRY'S Eisbecher",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "HOCHLAND Sandwichscheiben (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Reibekäse",
+   "markt": "Penny",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Naturjoghurt",
+   "markt": "Penny",
+   "preis": "1,15 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Blütenhonig",
+   "markt": "Penny",
+   "preis": "3,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "NATURGUT Bio Landbrötchen",
+   "markt": "Penny",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Kräuter",
+   "markt": "Penny",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Hafercookies",
+   "markt": "Penny",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Käsestücke (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Shot (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Lachsfilet (nur mit App)",
+   "markt": "Penny",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Lorbeerblätter (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Mehl (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Mehl"
+  },
+  {
+   "produkt": "NATURGUT Bio Vanilleextrakt (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NATURGUT Bio Dattelriegel (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FUNNY-FRISCH Chipsfrisch (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "STORCK Knoppers / Knoppers Riegel (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MORITZ Eiskonfekt",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "ELEPHANT Pretzel",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NESTLÉ Mini Mix",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NESTLÉ Choclait Chips oder Choco Crossies",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "STORCK Toffifee",
+   "markt": "Penny",
+   "preis": "3,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "HARIBO Fruchtgummi (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Ferrero kinder-Artikel",
+   "markt": "Penny",
+   "preis": "-30 %",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FERRERO Raffaello",
+   "markt": "Penny",
+   "preis": "3,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MERCI Tafelschokolade",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KITKAT Tafelschokolade",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MIKADO Sticks",
+   "markt": "Penny",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LINDT Pralinés",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "TRUMPF Edle Tropfen",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MARS Celebrations (nur mit App)",
+   "markt": "Penny",
+   "preis": "2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KATJES Fruchtgummi (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF Frisches Hackfleisch",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF Schweine-Minutensteaks",
+   "markt": "Penny",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF Hähnchen-Geschnetzeltes (nur mit App)",
+   "markt": "Penny",
+   "preis": "6,66 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Chicken Wings",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Ganzes Hähnchen",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "MÜHLENHOF XXL Delikatess Hinterschinken",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BERLINKI Kabanos",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF XXL Hähnchen-Wiener",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MEICA Wiener Würstchen",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "WILTMANN Leberpastete",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF Puten-Medaillons (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Lachsrückenfilet",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Lachsfilet gegrillt",
+   "markt": "Penny",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Sockeye Wildlachs",
+   "markt": "Penny",
+   "preis": "4,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Prager Schinken",
+   "markt": "Penny",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Rinderbäckchen",
+   "markt": "Penny",
+   "preis": "7,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Hirschrollbraten",
+   "markt": "Penny",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Wildschweingulasch",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Garnelenring",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Schlemmerlachs",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Rosenkohl oder Rahmgemüse",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Fonduesaucenriegel",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Senf",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Crema",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Salzriegel",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Hirschroulade",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Mini-Cherry-Rispentomaten",
+   "markt": "Penny",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "BEST MOMENTS Burrata",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Französische Käsespezialitäten",
+   "markt": "Penny",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Frischkäsegipfel",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Meraner Schinken",
+   "markt": "Penny",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Festtagsaufschnitt",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Schinken",
+   "markt": "Penny",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Salami-Trio",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Fruchtaufstrich",
+   "markt": "Penny",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Ciabatta",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Buttercroissants",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Soft Nougat",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Zimtschnecken",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Crème brûlée",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Lava Cakes",
+   "markt": "Penny",
+   "preis": "2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Trüffelstange",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Meeresfrüchte",
+   "markt": "Penny",
+   "preis": "2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Wilde Hibiskusblüte",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MAGGI 5 Minuten Terrine",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MAGGI Suppe",
+   "markt": "Penny",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FUCHS Fond",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MIRACEL WHIP Salatcreme",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LINOLADA Bites",
+   "markt": "Penny",
+   "preis": "0,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "COVO Knusprige Waffelbecher",
+   "markt": "Penny",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LANGNESE Honig",
+   "markt": "Penny",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "BONNE MAMAN Konfitüre (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MEẞMER Wintertee",
+   "markt": "Penny",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Tee"
+  },
+  {
+   "produkt": "JACOBS Instantkaffee",
+   "markt": "Penny",
+   "preis": "6,66 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LAVAZZA Caffè Crema (nur mit App)",
+   "markt": "Penny",
+   "preis": "11,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACOBS Tassimo / Morning Café XL (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BARILLA Pesto Genovese oder Rosso (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "PERSIL Universal 4in1 Discs oder Color Pulver",
+   "markt": "Penny",
+   "preis": "16,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "SENSODYNE Zahncreme",
+   "markt": "Penny",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "ODOL-MED3 All in one Mundspülung",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "POLY PALETTE Intensiv Creme Coloration",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "TAFT Haarspray oder Good Hair",
+   "markt": "Penny",
+   "preis": "4,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "AXE Duschgel",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "AXE Bodyspray",
+   "markt": "Penny",
+   "preis": "4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "PRIL Original oder Kraftgel",
+   "markt": "Penny",
+   "preis": "1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "KUSCHELWEICH Weichspüler",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "HOHES C Saft (nur mit App)",
+   "markt": "Penny",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FABER Sekt",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LIGHT LIVE 0,0 % alkoholfrei",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CONSECCO Hugo",
+   "markt": "Penny",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CHLOÉ Spritz Wild Berry",
+   "markt": "Penny",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Pfalz Liebe Weißburgunder / Grauburgunder",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Bag in Box Wein",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CHÂTEAU DAVID BEAULIEU Bordeaux Supérieur",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CALVET Crémant de Bordeaux",
+   "markt": "Penny",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "RAMAZZOTTI Crema Likör",
+   "markt": "Penny",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LILLET Rosé",
+   "markt": "Penny",
+   "preis": "10,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "KAHLÚA Coffee Liqueur",
+   "markt": "Penny",
+   "preis": "10,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MALIBU Kokoslikör",
+   "markt": "Penny",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HAVANA CLUB Rum (nur mit App)",
+   "markt": "Penny",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ABSOLUT Vodka Original (nur mit App)",
+   "markt": "Penny",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JAMESON Irish Whiskey",
+   "markt": "Penny",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BULLEIT Bourbon Frontier Whiskey",
+   "markt": "Penny",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JIM BEAM Bourbon Whiskey",
+   "markt": "Penny",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CAPTAIN MORGAN Spiced Gold",
+   "markt": "Penny",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "SMIRNOFF Vodka Red Label",
+   "markt": "Penny",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "TALISKER Skye Single Malt",
+   "markt": "Penny",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FRIEDRICHSHÖHE Sekt (nur mit App)",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "STEFANO COLUCCI Prosecco Frizzante (nur mit App)",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "1538 Dornfelder Merlot (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Riesling Sauvignon Blanc Rheinhessen (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "GREEN GOURMET Souvignier Gris (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BASTIONI DELLA ROCCA Primitivo (nur mit App)",
+   "markt": "Penny",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "RICHTIG LECKER Wein (nur mit App)",
+   "markt": "Penny",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "APREZZO Aperitivo Bitter (nur mit App)",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ORTO MIO Natives Olivenöl extra",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "ORTO MIO Bratöl Olive",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MITAKOS Natives Olivenöl extra",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "ORTO MIO Olivenöl",
+   "markt": "Penny",
+   "preis": "5,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "NATURGUT Bio-Olivenöl",
+   "markt": "Penny",
+   "preis": "6,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "SAN FABIO Crema Balsamico oder Himbeer",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "SAN FABIO Aceto Balsamico di Modena IGP",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "SAN FABIO Condimento Bianco",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "SAN FABIO Fusilli oder Penne",
+   "markt": "Penny",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "SAN FABIO Spaghetti",
+   "markt": "Penny",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Spaghetti"
+  },
+  {
+   "produkt": "SAN FABIO Lasagne al Bronzo",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "WÜRZ & CO Tafel- oder Sahnemeerrettich",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "WÜRZ & CO Senf",
+   "markt": "Penny",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "WÜRZ & CO Delikatess Senf",
+   "markt": "Penny",
+   "preis": "0,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MITAKOS Tzatziki",
+   "markt": "Penny",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "ROUGETTE Raclette Scheibenkäse (ab Do)",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "LE RUSTIQUE Camembert (ab Do)",
+   "markt": "Penny",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MITAKOS Cremiger Hirtenkäse (ab Do)",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MÜLLER Pudding mit Soße (ab Do)",
+   "markt": "Penny",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "DR. OETKER Löffelglück Vanille-Soße (ab Do)",
+   "markt": "Penny",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BÄRENMARKE Kaffee-Milch (ab Do)",
+   "markt": "Penny",
+   "preis": "1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Kondensmilch"
+  },
+  {
+   "produkt": "BOBOLI Brotring mit Camembert (ab Do)",
+   "markt": "Penny",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "TRÜFRÜ Früchte in Schokolade (ab Do)",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BEST MOMENTS Frische Festtagspute (ab Do)",
+   "markt": "Penny",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF Puten-Rollbraten (ab Do)",
+   "markt": "Penny",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MÜHLENHOF Schweine-Medaillons (ab Do)",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "¡QUE VIVA ESPAÑA! XXL Serrano-Schinken (ab Do)",
+   "markt": "Penny",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "KANZI Tafeläpfel 900 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Äpfel"
+  },
+  {
+   "produkt": "DRISCOLL'S Himbeeren 200 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 14,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Himbeeren"
+  },
+  {
+   "produkt": "Erdbeeren 250 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 11,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Erdbeeren"
+  },
+  {
+   "produkt": "Pomelo gelb/rot, Stück",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "K-BIO Bio-Bananen, je kg",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Bananen"
+  },
+  {
+   "produkt": "Rucolasalat 125 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 7,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Babyspinat 150 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 6,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Pflücksalat 125 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 7,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Rote Bete gekocht 500 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Bluccoli 2 Stück",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Multicolor-Salat, Stück",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Kopfsalat, Stück",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Spitzpaprika rot/weiß 500 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Paprika"
+  },
+  {
+   "produkt": "Sellerie lose, je kg",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Spitzkohl lose, Stück",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "K-BIO Bio-Mini-Romanasalat 2 Stück",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "K-CLASSIC Walnüsse XXL 1 kg",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Walnüsse"
+  },
+  {
+   "produkt": "Avocados 2 Stück",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "K-BIO Bio-Cocktailrispentomaten 300 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 6,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "Orangen 2 kg",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "Clementinen XXL 2,3 kg",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 1,74 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Mandarinen"
+  },
+  {
+   "produkt": "K-CLASSIC Erdnüsse XXL 750 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nüsse"
+  },
+  {
+   "produkt": "DRISCOLL'S Kulturheidelbeeren 300 g",
+   "markt": "Kaufland",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 16,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Heidelbeeren"
+  },
+  {
+   "produkt": "SANLUCAR Karamell-Datteln 200 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 8,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "SANLUCAR Tafeltrauben hell 600 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Litschi 500 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 5,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Cherryrispentomaten rot 200 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 14,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "K-BIO Bioland Speisekartoffeln 1,5 kg",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "K-BIO Bioland Zwiebeln 1 kg",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Zwiebeln"
+  },
+  {
+   "produkt": "K-BIO Bioland Kräutertopf",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Speisekartoffeln XXL 7,5 kg",
+   "markt": "Kaufland",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 0,80 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "Miniromatomaten XXL 1 kg",
+   "markt": "Kaufland",
+   "preis": "3,33 €",
+   "grundpreis": "1 kg = 3,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "K-GOLD Clementinen 750 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 3,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Mandarinen"
+  },
+  {
+   "produkt": "Auberginen dünn 250 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 9,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "XENIA Tafelbirnen 800 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 3,12 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "ZESPRI Kiwi gold 8 Stück",
+   "markt": "Kaufland",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Amaryllis (Pflanze)",
+   "markt": "Kaufland",
+   "preis": "ab 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Kalanchoe auf Schlitten (Pflanze)",
+   "markt": "Kaufland",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Orchidee im Potcover",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Cevapcici XXL 600 g",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 6,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Kasseler Schälrippchen, je kg",
+   "markt": "Kaufland",
+   "preis": "5,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Kasseler Nussschinken, je kg",
+   "markt": "Kaufland",
+   "preis": "6,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Dicke Rippe/Brustrippe, je kg",
+   "markt": "Kaufland",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Geschnetzeltes Ungar. Art 500 g",
+   "markt": "Kaufland",
+   "preis": "3,33 €",
+   "grundpreis": "1 kg = 6,66 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "TILLMAN'S Spare Ribs BBQ, je kg",
+   "markt": "Kaufland",
+   "preis": "8,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Rinderhackfleisch 500 g",
+   "markt": "Kaufland",
+   "preis": "4,59 €",
+   "grundpreis": "1 kg = 9,18 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Steakburger vom Rind 360 g",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 11,09 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Burger Patties Rind"
+  },
+  {
+   "produkt": "K-PURLAND Rumpsteak, je kg",
+   "markt": "Kaufland",
+   "preis": "20,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Rinderfilet am Stück, je kg",
+   "markt": "Kaufland",
+   "preis": "34,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Rinderschmorbraten Keule, je kg",
+   "markt": "Kaufland",
+   "preis": "13,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-PURLAND Hähnchen-Minutenschnitzel 400 g",
+   "markt": "Kaufland",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 9,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "K-PURLAND Hähnchenflügel XXL 1 kg",
+   "markt": "Kaufland",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "K-PURLAND Puten-Gulasch XXL 800 g",
+   "markt": "Kaufland",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 7,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "DAILY KITCHEN Hähnchen-Cordon-Bleu/Chili-Cheese XXL 750 g",
+   "markt": "Kaufland",
+   "preis": "6,49 €",
+   "grundpreis": "1 kg = 8,66 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "BRÜNINGHOFF Kalbs-Rollbraten, je kg",
+   "markt": "Kaufland",
+   "preis": "13,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUTFRIED Corned Turkey 100 g",
+   "markt": "Kaufland",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 13,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-CLASSIC Wiener Würstchen 400 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 6,23 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-CLASSIC Fleischwurst 150 g",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "grundpreis": "1 kg = 5,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MONTORSI Mortadella 120 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 16,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "WILTMANN Bio-Fleischkäse/Geflügel-Lyoner 80 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 22,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "HEIDEGRUND Fleischkäse 400 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 6,23 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "MOSER Bauernschinken 100 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 14,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUTFRIED Hähnchen-/Putenbrust Aufschnitt 100 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 17,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "WILTMANN Leber-Pastete 100 g",
+   "markt": "Kaufland",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 11,10 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Jamón Serrano 100 g",
+   "markt": "Kaufland",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 15,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Jamón Serrano Gran Reserva / Minis 80 g",
+   "markt": "Kaufland",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 19,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "TULIP Pancetta-Würfel 2 × 75 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 11,94 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Bacon"
+  },
+  {
+   "produkt": "K-BIO Bio-Bacon 100 g",
+   "markt": "Kaufland",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 16,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Bacon"
+  },
+  {
+   "produkt": "PICK Ungar. Salami 84 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 23,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "WILTMANN Salami 50–80 g",
+   "markt": "Kaufland",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "REINERT Chambelle 80 g",
+   "markt": "Kaufland",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 21,13 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "WIESBAUER Sonntagsaufschnitt 200 g",
+   "markt": "Kaufland",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 13,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "WILTMANN Zwiebelwurst 200 g",
+   "markt": "Kaufland",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 8,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Jamón Serrano Reserva, je kg",
+   "markt": "Kaufland",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Fuet-Salami 170 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 17,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "HANDL TYROL Pausen-Sticks 90 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 16,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Tyrolini 90 g",
+   "markt": "Kaufland",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 18,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "AOSTE Stickado Mini-Salamis 60–70 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gänsebrust (TK), je kg",
+   "markt": "Kaufland",
+   "preis": "16,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Junge Ente (TK), je kg",
+   "markt": "Kaufland",
+   "preis": "3,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Hafermastgans (TK), je kg",
+   "markt": "Kaufland",
+   "preis": "7,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "BREFOOD Kaninchenteile/-keulen 1–1,25 kg",
+   "markt": "Kaufland",
+   "preis": "8,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "DER GUSTO Rehmedaillons 300 g",
+   "markt": "Kaufland",
+   "preis": "7,99 €",
+   "grundpreis": "1 kg = 26,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "WEIDA Neuseel. Lammbraten, je kg",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "K-BLUE BAY White Tiger Garnelen 220 g",
+   "markt": "Kaufland",
+   "preis": "3,19 €",
+   "grundpreis": "1 kg = 14,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Norweg. Lachsrückenfilet 125 g",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 31,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "NORDSEE Matjesfilets 200–247 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "BÜSUMER Forellen-Caviar 50 g",
+   "markt": "Kaufland",
+   "preis": "4,44 €",
+   "grundpreis": "1 kg = 88,80 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALAKRANA Thunfisch 250 g",
+   "markt": "Kaufland",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 23,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "VICI Surimi-Sticks 200 g (Card 1,11 €)",
+   "markt": "Kaufland",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 6,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "SCHWARZWALDMILCH Bio Heumilch 3,8 % 1 l",
+   "markt": "Kaufland",
+   "preis": "1,69 €",
+   "grundpreis": "1 l = 1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "MÜLLER Joghurt mit der Ecke 113–150 g",
+   "markt": "Kaufland",
+   "preis": "0,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MÖVENPICK Sahnepudding 150 g",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "grundpreis": "1 kg = 5,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MÜLLER Doppel-Decker/Wackelpudding 4 × 125 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Tiramisu/Profiteroles 450–500 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Macarons Sélection 144 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 20,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DOLCE ITALIA Lava Cake 2 × 90 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 11,06 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Schichtdessert 85 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 17,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Mini-Desserts 6 St. 180 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 13,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "HOFGUT Crème fraîche 32 % 200 g",
+   "markt": "Kaufland",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 5,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MEGGLE Kräuter-Butter 125 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 11,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MEGGLE Butter/Streichzart 250 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "KERRYGOLD Winterzauber 125 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 19,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MILU Speisequark 20 % / 40 % 200 g",
+   "markt": "Kaufland",
+   "preis": "0,59 €",
+   "grundpreis": "1 kg = 2,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "LANDLIEBE Haltbare Landmilch 1,5/3,5 % 1 l",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "GLÜCKSKLEE Sprüh-Sahne 250 ml",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 l = 7,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BERGADER Almzeit/Bavaria Blu 175 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 11,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "SOIGNON Ziegenkäse-Rolle 150 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "LOOSE Quäse-Minis Protein 115 g",
+   "markt": "Kaufland",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 13,83 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "ERMITAGE Raclette-Käse 400 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 7,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "KIRI Mit Sahne 10 St. 180 g",
+   "markt": "Kaufland",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 15,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "GRÜNLÄNDER Schnittkäse 140 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 10,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "SALZBURGMILCH Bergkäse 150 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Le Gruyère 170 g",
+   "markt": "Kaufland",
+   "preis": "3,19 €",
+   "grundpreis": "1 kg = 18,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Grana Padano gerieben 150 g",
+   "markt": "Kaufland",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 18,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MILRAM Reibekäse 150 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 9,94 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MIREE/EXQUISA Frischkäsezubereitung 135–200 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Frischkäse"
+  },
+  {
+   "produkt": "SOIGNON Ziegen-Frischkäse Natur 150 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "COCA-COLA, FANTA, SPRITE, MEZZO MIX oder LIFT 1,25 l",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 0,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "PEPSI oder MOUNTAIN DEW 6 × 0,5 l",
+   "markt": "Kaufland",
+   "preis": "3,96 €",
+   "grundpreis": "1 l = 1,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "DEIT Zuckerfreie Limonade 0,75 l",
+   "markt": "Kaufland",
+   "preis": "0,89 €",
+   "grundpreis": "1 l = 1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CRODO Limonade 0,33-l-Dose",
+   "markt": "Kaufland",
+   "preis": "0,89 €",
+   "grundpreis": "1 l = 2,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "SANPELLEGRINO Sanbittèr 6 × 0,098 l",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 l = 5,09 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "GEROLSTEINER Mineralwasser 12 × 1 l",
+   "markt": "Kaufland",
+   "preis": "6,29 €",
+   "grundpreis": "1 l = 0,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LÖWENSTEINER SPORT Mineralwasser 9 × 1 l",
+   "markt": "Kaufland",
+   "preis": "4,79 €",
+   "grundpreis": "1 l = 0,54 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BEIL Schw.-Johannisbeer-Nektar 1 l",
+   "markt": "Kaufland",
+   "preis": "2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "VALENSINA Fruchtsaft 1 l (Card 1,39 €)",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BAILEYS Irish Cream 0,7 l (Card 8,88 €)",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,28 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "POTT Eierlikör 0,7 l",
+   "markt": "Kaufland",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,85 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LICOR 43 0,7 l",
+   "markt": "Kaufland",
+   "preis": "12,99 €",
+   "grundpreis": "1 l = 18,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MANGAROCA Batida de Côco 0,7 l",
+   "markt": "Kaufland",
+   "preis": "7,99 €",
+   "grundpreis": "1 l = 11,42 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MOLINARI Sambuca extra 0,7 l",
+   "markt": "Kaufland",
+   "preis": "12,99 €",
+   "grundpreis": "1 l = 18,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HENDRICK'S Gin 0,7 l",
+   "markt": "Kaufland",
+   "preis": "26,99 €",
+   "grundpreis": "1 l = 38,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "KRAKEN Black Spiced Rum 0,7 l",
+   "markt": "Kaufland",
+   "preis": "19,99 €",
+   "grundpreis": "1 l = 28,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CAPTAIN MORGAN Spiced Gold/White 0,7 l (Card 8,99 €)",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,28 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "DON PAPA Baroko 0,7 l",
+   "markt": "Kaufland",
+   "preis": "27,99 €",
+   "grundpreis": "1 l = 39,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ASBACH Uralt 0,7 l",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,28 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FIREBALL Liqueur 0,7 l",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,28 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JIM BEAM Black Extra Aged 0,7 l",
+   "markt": "Kaufland",
+   "preis": "16,99 €",
+   "grundpreis": "1 l = 24,28 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "TEELING Irish Whiskey Small Batch 0,7 l",
+   "markt": "Kaufland",
+   "preis": "24,99 €",
+   "grundpreis": "1 l = 35,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ABERFELDY Single Malt 0,7 l",
+   "markt": "Kaufland",
+   "preis": "29,99 €",
+   "grundpreis": "1 l = 42,85 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HIGHLAND PARK Single Malt 0,7 l",
+   "markt": "Kaufland",
+   "preis": "32,99 €",
+   "grundpreis": "1 l = 47,13 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BOWMORE 12 Single Malt 0,7 l",
+   "markt": "Kaufland",
+   "preis": "34,99 €",
+   "grundpreis": "1 l = 49,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "GLENFIDDICH Projekt XX 0,7 l",
+   "markt": "Kaufland",
+   "preis": "39,99 €",
+   "grundpreis": "1 l = 57,13 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "SUNTORY Hibiki Japanese Harmony 0,7 l",
+   "markt": "Kaufland",
+   "preis": "69,99 €",
+   "grundpreis": "1 l = 99,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "THE STANDARD 1894 Vodka 0,7 l",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,28 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "GREY GOOSE Vodka 0,7 l",
+   "markt": "Kaufland",
+   "preis": "29,99 €",
+   "grundpreis": "1 l = 42,85 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "SKYY Vodka 0,7 l",
+   "markt": "Kaufland",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 15,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "TORRES Gran Coronas Cabernet Sauvignon 0,75 l",
+   "markt": "Kaufland",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 14,66 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LAMBERTI Amarone della Valpolicella 0,75 l",
+   "markt": "Kaufland",
+   "preis": "12,99 €",
+   "grundpreis": "1 l = 17,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "TERRE DA VINO Barolo DOCG 0,75 l",
+   "markt": "Kaufland",
+   "preis": "14,99 €",
+   "grundpreis": "1 l = 19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ANTINORI Santa Cristina Rosso/Bianco 0,75 l",
+   "markt": "Kaufland",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "REBENBLICK Müller-Thurgau 1 l",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ALLURE Pinot Grigio oder Merlot Rosé 0,75 l",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 5,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ARTHUR METZ Gewürztraminer 0,75 l",
+   "markt": "Kaufland",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 9,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "KATLENBURGER Fruchtglühwein 1 l",
+   "markt": "Kaufland",
+   "preis": "3,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HEIDSIECK Monopole Blue Top 0,75 l",
+   "markt": "Kaufland",
+   "preis": "26,99 €",
+   "grundpreis": "1 l = 35,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Crémant de Loire 0,75 l",
+   "markt": "Kaufland",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 9,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "BRUT DARGENT Franz. Sekt 0,75 l (Card 5,55 €)",
+   "markt": "Kaufland",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CHANDON Spritz 0,75 l",
+   "markt": "Kaufland",
+   "preis": "15,99 €",
+   "grundpreis": "1 l = 21,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ROTKÄPPCHEN Sekt oder Fruchtsecco 0,75 l",
+   "markt": "Kaufland",
+   "preis": "2,39 €",
+   "grundpreis": "1 l = 3,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JEVER Pilsener oder Fun Alkoholfrei 20 × 0,5 l",
+   "markt": "Kaufland",
+   "preis": "11,99 €",
+   "grundpreis": "1 l = 1,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JEVER Pilsener 24 × 0,33 l",
+   "markt": "Kaufland",
+   "preis": "11,99 €",
+   "grundpreis": "1 l = 1,52 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CORONA Extra 12 × 0,355 l",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 2,35 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "RADEBERGER Pilsner oder Alkoholfrei 20 × 0,5 l (Card 9,99 €)",
+   "markt": "Kaufland",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 1,10 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FRANZISKANER Weißbier 20 × 0,5 l",
+   "markt": "Kaufland",
+   "preis": "13,99 €",
+   "grundpreis": "1 l = 1,40 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "DESPERADOS Original 0,5-l-Dose",
+   "markt": "Kaufland",
+   "preis": "1,29 €",
+   "grundpreis": "1 l = 2,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ORIGINAL Pils, Export oder Helles 0,5-l-Dose",
+   "markt": "Kaufland",
+   "preis": "0,55 €",
+   "grundpreis": "1 l = 1,10 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "SALITOS Original 0,5-l-Dose",
+   "markt": "Kaufland",
+   "preis": "1,19 €",
+   "grundpreis": "1 l = 2,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "A'LUNA Aloe Vera Drink 0,5 l",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MARS oder SNICKERS Ice Cream 12 St. (Card 4,99 €)",
+   "markt": "Kaufland",
+   "preis": "5,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "TRÜ FRÜ Beeren im Schokomantel 200 g",
+   "markt": "Kaufland",
+   "preis": "4,44 €",
+   "grundpreis": "1 kg = 22,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Röschen-Trilogie 750 g",
+   "markt": "Kaufland",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 2,12 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "ORIGINAL WAGNER Die Backfrische oder Big City Pizza (Card 1,66 €)",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "NUTELLA Croissants 4 St. 340 g",
+   "markt": "Kaufland",
+   "preis": "3,49 €",
+   "grundpreis": "1 kg = 10,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "COPPENRATH & WIESE Feinste Sahne 800 g",
+   "markt": "Kaufland",
+   "preis": "7,99 €",
+   "grundpreis": "1 kg = 9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Herzogin-Kartoffeln 600 g",
+   "markt": "Kaufland",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 2,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "JERRY'S Prinzessbohnen mit Speck 360 g",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 11,09 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "IGLO Schlemmer-Filet 380 g (Card 2,49 €)",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "LEIMER Mark- oder Gemüseklößchen 100 g",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "grundpreis": "1 kg = 7,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BARILLA Classic Pasta 500 g (Card 0,69 €)",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "grundpreis": "1 kg = 1,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "MÖVENPICK Gourmet-Frühstück 250 g (Card 1,99 €)",
+   "markt": "Kaufland",
+   "preis": "2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Manuka-Honig MGO 400+ 250 g",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 39,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "K-GOLD Pistaziencreme 190 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 13,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KÖLLN Haferfleks 375 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 5,31 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LEIMER Panko Paniermehl 175 g",
+   "markt": "Kaufland",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 8,52 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MONDAMIN Soßenbinder/Mehlschwitze 250 g",
+   "markt": "Kaufland",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 5,16 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KÜCHENMEISTER Kartoffelmehl 500 g",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "SEEBERGER Cashewkerne 200 g",
+   "markt": "Kaufland",
+   "preis": "3,49 €",
+   "grundpreis": "1 kg = 17,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nüsse"
+  },
+  {
+   "produkt": "FUNNY-FRISCH Chipsfrisch oder Ofenchips",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "GUSTO Maissnack 100 g",
+   "markt": "Kaufland",
+   "preis": "0,89 €",
+   "grundpreis": "1 kg = 8,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-CLASSIC Knabber-Mix 300 g",
+   "markt": "Kaufland",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 4,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-CLASSIC Erdnüsse 200-g-Dose",
+   "markt": "Kaufland",
+   "preis": "0,69 €",
+   "grundpreis": "1 kg = 3,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Schokolade 85–100 g",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "RITTER SPORT Schokolade 218–250 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LINDT Excellence 50–100 g (Card 2,99 €)",
+   "markt": "Kaufland",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "AMICELLI oder RITTER SPORT Schokowürfel",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LINDT Pralinés 200 g",
+   "markt": "Kaufland",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 34,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LINDT Lindor 375 g",
+   "markt": "Kaufland",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 18,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "TRUMPF Edle Tropfen in Nuss 200 g (Card 2,79 €)",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "RITTER SPORT Rum 200 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 14,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NIPPON Puffreis 200 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 8,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KATJES Fruchtgummi/Lakritz 210 g (Card 0,69 €)",
+   "markt": "Kaufland",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "STORCK Mamba 290 g",
+   "markt": "Kaufland",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 5,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FRITT Streifen 70 g",
+   "markt": "Kaufland",
+   "preis": "0,69 €",
+   "grundpreis": "1 kg = 9,86 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "PICK UP! Minis Choco / Keksriegel (3+1 gratis)",
+   "markt": "Kaufland",
+   "preis": "1,67 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "SAPORI Cantuccini 175 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 11,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DALLMAYR Prodomo 500 g (Card 4,99 €)",
+   "markt": "Kaufland",
+   "preis": "5,49 €",
+   "grundpreis": "1 kg = 10,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACOBS Crema Kaffeepads 18 St.",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "NESCAFÉ Farmers Origins Kapseln 10 St.",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "TEEKANNE Verführerischer Früchtetee 20 Btl.",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 39,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Tee"
+  },
+  {
+   "produkt": "Baguette Parisienne 420 g",
+   "markt": "Kaufland",
+   "preis": "0,79 €",
+   "grundpreis": "1 kg = 1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kastenweißbrot 750 g",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 2,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Weizenmischbrot »Anno 1688« 800 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Genussberliner, Stück",
+   "markt": "Kaufland",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Sauerteigbrötchen, Stück",
+   "markt": "Kaufland",
+   "preis": "0,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "WASA Knäckebrot (2+1 gratis)",
+   "markt": "Kaufland",
+   "preis": "1,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "WASA Tasty Snacks",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BALCONI Panettone 500 g",
+   "markt": "Kaufland",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 8,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LAMBERTZ Stollen-Bites 350 g",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 8,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-CLASSIC Lasagne Bolognese 1 kg",
+   "markt": "Kaufland",
+   "preis": "3,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "POPP Kartoffelsalat 400 g",
+   "markt": "Kaufland",
+   "preis": "1,89 €",
+   "grundpreis": "1 kg = 4,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Garnelensalat 175 g",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 11,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Antipasti-Variation 210 g",
+   "markt": "Kaufland",
+   "preis": "2,22 €",
+   "grundpreis": "1 kg = 10,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ODENWALD Wild-Preiselbeeren 220 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 11,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KÜHNE Rotkohl oder Apfelrotkohl 680 g",
+   "markt": "Kaufland",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KÜHNE Schlemmertöpfchen 530 g",
+   "markt": "Kaufland",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 8,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LACROIX Fond 400 ml",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 l = 4,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KÜHNE Sauce für Kartoffelsalat 250 ml",
+   "markt": "Kaufland",
+   "preis": "1,69 €",
+   "grundpreis": "1 l = 6,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MAILLE Dijon-Senf 200 ml",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 l = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Dijon-Senf 200 g",
+   "markt": "Kaufland",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 5,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KIKKOMAN Sojasauce 500 ml",
+   "markt": "Kaufland",
+   "preis": "4,99 €",
+   "grundpreis": "1 l = 9,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KÜHNE Condimento oder Balsamico 500 ml",
+   "markt": "Kaufland",
+   "preis": "2,99 €",
+   "grundpreis": "1 l = 5,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "K-GOLD Mandelöl / Avocadoöl / Kürbiskernöl 250 ml",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 15,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "CORAL Waschmittel",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "ARIEL Voll- oder Colorwaschmittel (Card 14,99 €)",
+   "markt": "Kaufland",
+   "preis": "15,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "IMPRESAN Hygiene-Spüler 1,5 l",
+   "markt": "Kaufland",
+   "preis": "2,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "DASH Voll- oder Colorwaschmittel",
+   "markt": "Kaufland",
+   "preis": "8,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "LENOR Weichspüler XXL 1,827 l",
+   "markt": "Kaufland",
+   "preis": "4,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "K-CLASSIC Küchentücher 12 Rollen",
+   "markt": "Kaufland",
+   "preis": "4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "BIFF Bad Total 750 ml",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "grundpreis": "1 l = 2,66 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "PALMOLIVE Spülmittel Ultra 500–750 ml",
+   "markt": "Kaufland",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "FINISH Spülmaschinen-Tabs/Caps (Card 11,99 €)",
+   "markt": "Kaufland",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "WC-FRISCH WC-Produkte",
+   "markt": "Kaufland",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "NESTLÉ Beba Junior 1+/2+ 800 g",
+   "markt": "Kaufland",
+   "preis": "11,99 €",
+   "grundpreis": "1 kg = 14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "HIPP Bio-Quetschbeutel 100 g",
+   "markt": "Kaufland",
+   "preis": "0,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "PAMPERS Feuchttücher 3 × 80 St.",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "PANTENE PRO-V Shampoo 1 l",
+   "markt": "Kaufland",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "SCHWARZKOPF Brillance Color-Creme",
+   "markt": "Kaufland",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "BEBE Reinigungstücher 25 St.",
+   "markt": "Kaufland",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "AMINOMED Zahncreme 75 ml",
+   "markt": "Kaufland",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "LISTERINE Mundspülung 500 ml",
+   "markt": "Kaufland",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 7,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "NIVEA Deo-Spray 150 ml (2 für 4,00 €)",
+   "markt": "Kaufland",
+   "preis": "2,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "HIDROFUGAL Deospray 150 ml",
+   "markt": "Kaufland",
+   "preis": "3,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "AXE Duschgel 250 ml",
+   "markt": "Kaufland",
+   "preis": "2,22 €",
+   "grundpreis": "1 l = 8,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "PALMOLIVE Flüssigseife 500 ml",
+   "markt": "Kaufland",
+   "preis": "1,75 €",
+   "grundpreis": "1 l = 3,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "GLOW25 Kollagenpulver 225 g",
+   "markt": "Kaufland",
+   "preis": "10,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "WOW Hundenahrung 800 g",
+   "markt": "Kaufland",
+   "preis": "2,69 €",
+   "grundpreis": "1 kg = 3,37 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "PURINA Gourmet Perle 85 g",
+   "markt": "Kaufland",
+   "preis": "0,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "PHILIPS Sonicare 1100 Zahnbürste",
+   "markt": "Kaufland",
+   "preis": "19,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PHILIPS Sonicare InterCare Bürstenköpfe 2 St.",
+   "markt": "Kaufland",
+   "preis": "11,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Monsieur Cuisine Smart",
+   "markt": "Kaufland",
+   "preis": "399,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Gleitbrett / Food-Processor-Aufsatz Monsieur Cuisine",
+   "markt": "Kaufland",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ROWENTA Bodenstaubsauger City Space",
+   "markt": "Kaufland",
+   "preis": "49,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PHILIPS SENSEO Vibe",
+   "markt": "Kaufland",
+   "preis": "79,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SEVERIN Kaffeemaschine KA9370",
+   "markt": "Kaufland",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "DE'LONGHI Wasserfilter DLS C002",
+   "markt": "Kaufland",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SEVERIN Mikrowelle MW 9288",
+   "markt": "Kaufland",
+   "preis": "49,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "DE'LONGHI Entkalker EcoDecalk 500 ml",
+   "markt": "Kaufland",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SEVERIN Wasserkocher WK9372 / Toaster AT9371",
+   "markt": "Kaufland",
+   "preis": "17,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "DE'LONGHI Magnifica S Kaffeevollautomat",
+   "markt": "Kaufland",
+   "preis": "269,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ROWENTA Akku-Stielsauger Air Force Light",
+   "markt": "Kaufland",
+   "preis": "74,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ROWENTA Beutelloser Staubsauger RO2915",
+   "markt": "Kaufland",
+   "preis": "59,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Dampfbürste",
+   "markt": "Kaufland",
+   "preis": "17,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Milbensauger",
+   "markt": "Kaufland",
+   "preis": "29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BRAUN Dampfbügeleisen SI 1029",
+   "markt": "Kaufland",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BRAUN Dampfbügelstation CareStyle 1",
+   "markt": "Kaufland",
+   "preis": "59,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ELO Großraumtopf",
+   "markt": "Kaufland",
+   "preis": "29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "XXL-Brat- und Auflaufform",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "CURVER Aufbewahrungsbox 50 l",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Aufbewahrungsbox für Weihnachtsdeko",
+   "markt": "Kaufland",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "W5 Wäscheständer Black XL (Card 29,99 €)",
+   "markt": "Kaufland",
+   "preis": "34,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SWIFFER Starter-Set Limited Edition",
+   "markt": "Kaufland",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SWIFFER Feuchte Bodentücher 24 St.",
+   "markt": "Kaufland",
+   "preis": "4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Chicorée 500 g",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Zucchini XXL 1 kg",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Avocados 500 g",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 3,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Erdbeeren 250 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 7,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Erdbeeren"
+  },
+  {
+   "produkt": "Kulturheidelbeeren 300 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 13,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Heidelbeeren"
+  },
+  {
+   "produkt": "Birnen rot, je kg",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Johannisbeeren 125 g",
+   "markt": "Aldi",
+   "preis": "2,22 €",
+   "grundpreis": "1 kg = 17,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Speisemöhren 2 kg",
+   "markt": "Aldi",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 0,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Karotten"
+  },
+  {
+   "produkt": "Speisekartoffeln festkochend 5 kg",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 0,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "Brokkoli 500 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Romatomaten 500 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "Bananen, je kg",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Bananen"
+  },
+  {
+   "produkt": "Tafeltrauben hell kernlos 500 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Tafeläpfel 800 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Äpfel"
+  },
+  {
+   "produkt": "Kiwi grün, Stück",
+   "markt": "Aldi",
+   "preis": "0,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Bio-Spinat 125 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 8,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Raclette-Kartoffeln 1,5 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 0,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "Grapefruit, Stück (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Birnen 1 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Mango, Stück (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Rinderfilet am Stück, je kg",
+   "markt": "Aldi",
+   "preis": "29,99 €",
+   "grundpreis": "1 kg = 29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Kasseler-Braten",
+   "markt": "Aldi",
+   "preis": "3,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gemischtes Hackfleisch XXL 1 kg",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Putenhackfleisch XXL 750 g",
+   "markt": "Aldi",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gefüllter Putenrollbraten 1 kg",
+   "markt": "Aldi",
+   "preis": "5,49 €",
+   "grundpreis": "1 kg = 5,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hähnchen-Innenfilets 400 g",
+   "markt": "Aldi",
+   "preis": "3,59 €",
+   "grundpreis": "1 kg = 8,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Junge Ente 1 kg",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Entenbrustfilet 350 g",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 14,26 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Börekstange Gyros-Style",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Superberliner",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kaninchen-Rollbraten 450 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 22,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hirsch-Medaillons 300 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 23,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Irisches Rinderbäckchen 420 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "6,49 €",
+   "grundpreis": "1 kg = 15,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Schweinefilet ca. 500 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 7,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bratwurst Merguez XXL 480 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 12,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hähnchenbrustfilet-Teilstücke XXL 1,5 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "11,79 €",
+   "grundpreis": "1 kg = 7,86 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Ganze Lachsforelle, je kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Zimtschnecke (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Steinofen-Käsestick (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DR. OETKER Die Ofenfrische (Salami, Vier Käse, Pepperoni, Speciale)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg ab 4,80 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "IGLO Schlemmerfilet à la Bordelaise 380 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 6,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "CAFETERIA fein & sahnig Torte",
+   "markt": "Aldi",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "MÖVENPICK Eis",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Bockwürste XXL 1 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUTFRIED Geflügel-Fleischwurst 350 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 7,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Geflügelbrust-Aufschnitt XXL 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,19 €",
+   "grundpreis": "1 kg = 14,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "HANDL TYROL Feinster Bacon XXL 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 15,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Bacon"
+  },
+  {
+   "produkt": "Raclette-Speck 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 19,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Eismeergarnelen 270 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 16,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Garnelensalat 200 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 14,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kartoffelsalat 500 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 4,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Gemüse-Mix 750 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "RAMA Cremefine 250 ml",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 3,16 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "FERRERO Milch-Schnitte 196 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 10,15 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "LEERDAMMER Original XXL 260 g / Caractère XXL 225 g",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg ab 10,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MILSANI Reibekäse XXL 500 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 5,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "CUCINA Mascarpone XXL 500 g",
+   "markt": "Aldi",
+   "preis": "2,69 €",
+   "grundpreis": "1 kg = 5,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MEGGLE Feine Butter oder Streichzart 250 g",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 5,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "LANDLIEBE Haltbare Landmilch 1 l",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "MILSANI Schlagsahne 500 ml",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 l = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "EHRMANN Almighurt 150 g",
+   "markt": "Aldi",
+   "preis": "0,35 €",
+   "grundpreis": "1 kg = 2,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MÖVENPICK Feinjoghurt oder Pudding 150 g",
+   "markt": "Aldi",
+   "preis": "0,69 €",
+   "grundpreis": "1 kg = 4,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Frischkäsegipfel 90 g",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 18,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Jamón Serrano 70 g",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 22,71 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Salsiccia 300 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 9,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gourmet Salami 250 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 15,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wild-Leberwurst 200 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wild-Bratwurst 300 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 9,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GÉRAMONT Scheiben fein-würzig 130 g / zartes Duo 140 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg ab 14,21 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "GÉRAMONT Französischer Weichkäse 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "GÉRAMONT Scheiben mit Skyr 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "Raclette-Käse 200 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,19 €",
+   "grundpreis": "1 kg = 10,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BRESSO Frischkäsespezialität 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 7,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Frischkäse"
+  },
+  {
+   "produkt": "WEIHENSTEPHAN Frische Milch 1 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,95 €",
+   "grundpreis": "1 l = 0,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "KERRYGOLD Extra XXL 400 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 4,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "PRÉSIDENT Meersalzbutter 250 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 9,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "GEROLSTEINER Mineralwasser 1,5 l (Preis je Flasche)",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 0,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Volvic Wasser 6er"
+  },
+  {
+   "produkt": "GEROLSTEINER Medium 1,5 l (Preis je Flasche)",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 0,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Volvic Wasser 6er"
+  },
+  {
+   "produkt": "HELLA Near Water 1,5 l",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "grundpreis": "1 l = 0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HOHES C Saft 1 l",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 l = 1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "COCA-COLA, FANTA, SPRITE, MEZZO MIX 1,25 l",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 0,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FUZE TEA Eistee 1,25 l",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "RED BULL Energydrink 0,25 l",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 3,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HEINEKEN Frische-Fass 5 l",
+   "markt": "Aldi",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 2,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "KROMBACHER Pils oder 0,0 % 0,5-l-Dose",
+   "markt": "Aldi",
+   "preis": "0,65 €",
+   "grundpreis": "1 l = 1,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Gutedel Baden QbA 0,75 l",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 5,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ROTKÄPPCHEN Sekt trocken/halbtrocken/alkoholfrei 0,75 l",
+   "markt": "Aldi",
+   "preis": "2,39 €",
+   "grundpreis": "1 l = 3,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Roter Glühwein 1 l",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Pastis de Marseille 0,7 l",
+   "markt": "Aldi",
+   "preis": "7,99 €",
+   "grundpreis": "1 l = 11,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "POTT Rum 0,7 l",
+   "markt": "Aldi",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ABSOLUT Vodka / Wild Berri / Tabasco 0,7 l",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ORANGINA 0,5 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HITCHCOCK Ingwer-Shots 0,5 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "3,49 €",
+   "grundpreis": "1 l = 6,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "POTT Eierlikör 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CARLOS I Brandy de Jerez 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "grundpreis": "1 l = 28,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JIM BEAM Black 7 Jahre 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "14,99 €",
+   "grundpreis": "1 l = 21,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JIM BEAM Bourbon / Black Cherry 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 15,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACOBS Krönung 500 g",
+   "markt": "Aldi",
+   "preis": "5,49 €",
+   "grundpreis": "1 kg = 10,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LAVAZZA Crema Classico / Crema e Aroma 1 kg",
+   "markt": "Aldi",
+   "preis": "11,99 €",
+   "grundpreis": "1 kg = 11,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACOBS Kaffee-Sticks / Espresso-Sticks",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MESSMER Wintertee",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Tee"
+  },
+  {
+   "produkt": "TRADER JOE'S Premium-Nuss-Mix 200 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 12,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nüsse"
+  },
+  {
+   "produkt": "FUNNY-FRISCH Pom-Bär 75 g",
+   "markt": "Aldi",
+   "preis": "0,88 €",
+   "grundpreis": "1 kg = 11,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Kekse mit Füllung 150 g",
+   "markt": "Aldi",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 8,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BALISTO 148 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "TRADER JOE'S Feuergebrannte Mandeln 200 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Tafelschokolade 90 g",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 kg = 8,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MARS Minis 227 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 13,17 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "CHOCEUR Mozartkugeln 200 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 12,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MOSER ROTH Pralinenmischung 200 g",
+   "markt": "Aldi",
+   "preis": "3,49 €",
+   "grundpreis": "1 kg = 17,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "HALLOREN O's 125 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 7,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "STORCK Werther's Original / Riesen",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MENTOS",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Waffelbecher 39 g",
+   "markt": "Aldi",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LORENZ Pommels / Monster Munch 160 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 12,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LORENZ Crunchips 150 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 6,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "PÅGEN Gifflar Zimtschnecken 260 g",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 6,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Winterkekse / American Cookies 175 g",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Florenz 500 g",
+   "markt": "Aldi",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 7,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MALTESERS 158 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 15,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "CHOCEUR Schokoblätter 125 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 15,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Pralinen",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KINDER Überraschungsei 4 × 20 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KNORR Basissauce / Feinschmeckersauce / -suppe",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BARILLA Spaghetti No. 5 1 kg",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Spaghetti"
+  },
+  {
+   "produkt": "BARILLA Penne / Maccheroni / Fusilli 1 kg",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "GOLDEN SEAFOOD Thunfischfilets XXL 4er",
+   "markt": "Aldi",
+   "preis": "4,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALL SEASONS Silberzwiebeln 370 ml",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALL SEASONS Spargelabschnitte 314 ml",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALL SEASONS Champignons 3 × 200 g",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ASIA GREEN GARDEN Maiskölbchen 370 ml",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DELIKATO Sauce Hollandaise 340 g",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KNORR Schlemmersauce 250 ml",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BONNE MAMAN Konfitüre 370 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 5,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "GRANDESSA Gelee 450 g",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 3,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Schottischer Räucherlachs 100 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 24,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Geräucherte Lachsforelle ca. 650 g",
+   "markt": "Aldi",
+   "preis": "7,79 €",
+   "grundpreis": "1 kg = 11,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Schwarzer Heilbutt 100 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 39,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Tilapia-Filet 400 g",
+   "markt": "Aldi",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 11,23 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Honig-Spezialitäten 250 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 11,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "Natives Olivenöl extra 500 ml",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 11,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "Sternbrötchen 315 g",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 5,68 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALT BÖHMISCHER Apfel-Walnuss-Kuchen 510 g",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 5,47 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Dessert-Törtchen 180 g",
+   "markt": "Aldi",
+   "preis": "2,89 €",
+   "grundpreis": "1 kg = 16,06 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Cheesecake",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Eierlikör-Sahnetorte 880 g",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 6,81 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Vollwaschmittel XXL 6,5 kg",
+   "markt": "Aldi",
+   "preis": "8,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Scheuermilch 750 ml",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Toilettenpapier XXL 16 × 200 Blatt",
+   "markt": "Aldi",
+   "preis": "6,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Nasenspray 20 ml (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "MULTINORM Hustensaft 200 ml (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "MULTINORM Hustenbrausetabletten 20 St. (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Hals- und Hustenbonbons 3 × 37 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Augentropfen (ab Do)",
+   "markt": "Aldi",
+   "preis": "3,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Badeöl 250 ml (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "MULTINORM Heißgetränk 100 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Manuka Honey 250 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 39,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "Kalanchoe (Pflanze)",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Hyazinthen (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Phalaenopsis (ab Do)",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "XL-Plüschtier",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "E-Gitarre für Kinder",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "6.000-Teile-Puzzle",
+   "markt": "Aldi",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Experimentierkasten",
+   "markt": "Aldi",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Kinder Thermostiefel",
+   "markt": "Aldi",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Kinder Fleece-Hoodie",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Pullover mit Wolle und Kaschmir (Damen/Herren)",
+   "markt": "Aldi",
+   "preis": "29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Schal mit Wolle und Kaschmir",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Leder-Handschuhe",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Herren-Pyjama",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Herren Retropants 3er",
+   "markt": "Aldi",
+   "preis": "16,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Socken mit Wolle 2 Paar",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MAGINON HD-LED-Projektor",
+   "markt": "Aldi",
+   "preis": "44,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "KRONTALER Wecker im Gaming-Design",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Alkaline-Batterien 20er",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Aufrollbares 3-in-1-Ladekabel",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ADIDAS Jogginghose oder Hoodie (ab Do)",
+   "markt": "Aldi",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ADIDAS T-Shirt (ab Do)",
+   "markt": "Aldi",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ADIDAS Tennissocken 3 Paar (ab Do)",
+   "markt": "Aldi",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MEXX Bademantel (ab Do)",
+   "markt": "Aldi",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MEXX Duschtuch / Handtücher (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Edelstahltopf 20 cm / 24 cm (ab Do)",
+   "markt": "Aldi",
+   "preis": "ab 22,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "XXL-Kuscheldecke (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Blutdruckmessgerät / Inhalator (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "CRANE Pilates-Trainer (ab Do)",
+   "markt": "Aldi",
+   "preis": "29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SAMSUNG Galaxy A18 (ab Do)",
+   "markt": "Aldi",
+   "preis": "199,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "AMBIANO 5-in-1-Multistyler (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Herren Strickpullover (ab Do)",
+   "markt": "Aldi",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Thermogläser 2er (ab Do)",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ZOTT Sahnejoghurt 140 g",
+   "markt": "Lidl",
+   "preis": "0,35 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "ZOTT Monte 400 g",
+   "markt": "Lidl",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 3,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BÄRENMARKE Haltbare Milch 1 l",
+   "markt": "Lidl",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "GÉRAMONT Weichkäse",
+   "markt": "Lidl",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 11,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "MILBONA Käse",
+   "markt": "Lidl",
+   "preis": "ab 0,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "LANGNESE Cremissimo Eis",
+   "markt": "Lidl",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "COPPENRATH & WIESE Bunte Sahne Platte oder Festtagstorte",
+   "markt": "Lidl",
+   "preis": "7,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "DELUXE Wildlachsfilet à la Ricetta Toscana 700 g",
+   "markt": "Lidl",
+   "preis": "7,99 €",
+   "grundpreis": "1 kg = 11,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "IGLO Fischstäbchen / Filegro XXL",
+   "markt": "Lidl",
+   "preis": "4,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "DELUXE Torte",
+   "markt": "Lidl",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 8,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "RITTER SPORT Bunte Vielfalt 100 g",
+   "markt": "Lidl",
+   "preis": "0,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "GIOVANNI RANA Pasta 500 g",
+   "markt": "Lidl",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BARILLA Pasta",
+   "markt": "Lidl",
+   "preis": "ab 1,35 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "SONDEY Cookies",
+   "markt": "Lidl",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 5,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FUNNY-FRISCH Intense Chips",
+   "markt": "Lidl",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 10,82 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NUTELLA",
+   "markt": "Lidl",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 7,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "J.D. GROSS Pralinen",
+   "markt": "Lidl",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 23,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DORITOS / LAY'S",
+   "markt": "Lidl",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 8,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "NESTLÉ Smarties / Lion / KitKat XXL",
+   "markt": "Lidl",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Pralinés (Lidl Plus)",
+   "markt": "Lidl",
+   "preis": "1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kakao-Haselnuss-Berliner 10er",
+   "markt": "Lidl",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Buttercroissant 3er (Lidl Plus)",
+   "markt": "Lidl",
+   "preis": "0,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Wienerle-Croissants 3er (Lidl Plus)",
+   "markt": "Lidl",
+   "preis": "1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Weltmeisterbrötchen 3 Stück (3 für 2)",
+   "markt": "Lidl",
+   "preis": "0,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Brioche-Croissant mit Cremefüllung",
+   "markt": "Lidl",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Birnen-Feigen-Haselnuss-Baguette 400 g",
+   "markt": "Lidl",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "FERDI FUCHS Mini Würstchen XXL",
+   "markt": "Lidl",
+   "preis": "2,19 €",
+   "grundpreis": "1 kg = 8,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Junge Hafermastgans 4,2 kg",
+   "markt": "Lidl",
+   "preis": "37,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Frische Schweinekoteletts, je kg (ab Do)",
+   "markt": "Lidl",
+   "preis": "5,49 €",
+   "grundpreis": "1 kg = 5,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Frisches Rinderhackfleisch, je kg",
+   "markt": "Lidl",
+   "preis": "9,49 €",
+   "grundpreis": "1 kg = 9,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Norweg. Lachsseite mit Haut, je kg",
+   "markt": "Lidl",
+   "preis": "13,29 €",
+   "grundpreis": "1 kg = 13,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Rinder-Minutensteaks 320 g (Lidl Plus)",
+   "markt": "Lidl",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hähnchenbrustfilets 2 kg",
+   "markt": "Lidl",
+   "preis": "16,49 €",
+   "grundpreis": "1 kg = 8,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Frische Hähnchenflügel (Lidl Plus)",
+   "markt": "Lidl",
+   "preis": "4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Hähnchen-Oberkeulen 2 kg",
+   "markt": "Lidl",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 3,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Frischer Schweinebauch mit Schwarte, je kg",
+   "markt": "Lidl",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Grobe Bratwurst vom Schwein 1,2 kg",
+   "markt": "Lidl",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "LAVAZZA Caffè ganze Bohnen 1 kg (Lidl Plus)",
+   "markt": "Lidl",
+   "preis": "11,49 €",
+   "grundpreis": "1 kg = 11,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "COCA-COLA 1,25 l",
+   "markt": "Lidl",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FLORALYS Küchentücher 8 Rollen",
+   "markt": "Lidl",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "WHISKAS Katzennassfutter 60 × 85 g",
+   "markt": "Lidl",
+   "preis": "15,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Monsieur Cuisine compact",
+   "markt": "Lidl",
+   "preis": "199,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Monsieur Cuisine Dampfgar-Aufsatz",
+   "markt": "Lidl",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Doppelzonen-Heißluftfritteuse 9,5 l",
+   "markt": "Lidl",
+   "preis": "69,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SILVERCREST Fondue-Raclettegrill",
+   "markt": "Lidl",
+   "preis": "39,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Waschsauger PWS 20",
+   "markt": "Lidl",
+   "preis": "79,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Fliesen-Werkzeugkoffer",
+   "markt": "Lidl",
+   "preis": "39,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Bohr- und Meißelhammer",
+   "markt": "Lidl",
+   "preis": "34,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Kreuzlinienlaser mit Stativ",
+   "markt": "Lidl",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Werkzeug-Set 23-tlg.",
+   "markt": "Lidl",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Ratschen-Bit-Set 81-tlg.",
+   "markt": "Lidl",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "PARKSIDE Möbeltransportset 14-tlg.",
+   "markt": "Lidl",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "LIVARNO Multifunktionsregal",
+   "markt": "Lidl",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "LIVARNO LED-Außenstrahler mit Bewegungsmelder",
+   "markt": "Lidl",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "TP-LINK TC72 Überwachungskamera",
+   "markt": "Lidl",
+   "preis": "27,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ESMARA Men Merino-Mix Pullover",
+   "markt": "Lidl",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "CIEN LED-Kosmetikspiegel (ab Do)",
+   "markt": "Lidl",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "CRELANDO Malkoffer Premium (ab Do)",
+   "markt": "Lidl",
+   "preis": "39,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Tafeltrauben 500 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Orangen 2 kg (App 2,99 €)",
+   "markt": "Edeka",
+   "preis": "3,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "Erdbeeren, Schale (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Erdbeeren"
+  },
+  {
+   "produkt": "Kulturheidelbeeren, Schale (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Heidelbeeren"
+  },
+  {
+   "produkt": "Himbeeren oder Brombeeren, Schale (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Himbeeren"
+  },
+  {
+   "produkt": "JINGOLD Kiwi, Stück",
+   "markt": "Edeka",
+   "preis": "0,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "WWF-Bananen, je kg",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Bananen"
+  },
+  {
+   "produkt": "Avocado Hass oder Mango, Stück",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "KORO Bio-Erdnussmus 500 g (App 4,45 €)",
+   "markt": "Edeka",
+   "preis": "5,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KORO Bio-Mandelmus 250 g",
+   "markt": "Edeka",
+   "preis": "8,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KORO Proteinriegel Brownie",
+   "markt": "Edeka",
+   "preis": "1,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KORO Bio-Energy-Ball 30 g",
+   "markt": "Edeka",
+   "preis": "1,35 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "SCHÄFER'S Walnussbrötchen",
+   "markt": "Edeka",
+   "preis": "1,10 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kürbiskernbrot 750 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Spritzkuchen mit Fondant",
+   "markt": "Edeka",
+   "preis": "0,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Bratapfel-Sahneschnitte",
+   "markt": "Edeka",
+   "preis": "2,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ROTKÄPPCHEN Sekt oder Fruchtsecco (App 2,19 €)",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FÜRST VON METTERNICH Sekt",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACK DANIEL'S 0,7 l (App 14,99 €)",
+   "markt": "Edeka",
+   "preis": "15,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LILLET (App 9,99 €)",
+   "markt": "Edeka",
+   "preis": "10,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HAVANA CLUB (App 9,99 €)",
+   "markt": "Edeka",
+   "preis": "10,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MOËT & CHANDON Brut Impérial 0,75 l",
+   "markt": "Edeka",
+   "preis": "34,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Rote Bio-Tafeläpfel 550 g",
+   "markt": "Rewe",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Äpfel"
+  },
+  {
+   "produkt": "Riesenorangen 2,5 kg",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "Gold Ananas Extra Sweet, je kg",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Grüne Tafelbirnen 1 kg",
+   "markt": "Rewe",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Passionsfrucht, Stück",
+   "markt": "Rewe",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Kiwi grün, Stück",
+   "markt": "Rewe",
+   "preis": "0,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Hackfleisch gemischt, 100 g",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Marinierte Rinder-Rouladen, 100 g",
+   "markt": "Rewe",
+   "preis": "2,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Suppenfleisch Querrippe, 100 g",
+   "markt": "Rewe",
+   "preis": "1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Kalbs-Leber, 100 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Schweine-Stielkotelett, 100 g",
+   "markt": "Rewe",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Puten-Brust oder -Schnitzel, 100 g",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Weihnachtskaktus, Topf",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Weihnachtsstern Princettia Trio",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Schmetterlingsorchidee",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Herren Hoodie",
+   "markt": "Rewe",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Herren Jogginghose",
+   "markt": "Rewe",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Retroboxershorts 3er",
+   "markt": "Rewe",
+   "preis": "15,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Sportsocken 3er",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "LOVINI Weine 0,75 l",
+   "markt": "Netto",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Doppelschrippen 4er",
+   "markt": "Netto",
+   "preis": "1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Weltmeister-, Sonnenblumen-, Kürbiskernbrötchen 4 Stück",
+   "markt": "Netto",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Berliner Pfannkuchen",
+   "markt": "Netto",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Laugenstange mit Käse",
+   "markt": "Netto",
+   "preis": "0,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Würstchen Dog",
+   "markt": "Netto",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Bio-Vitalbrot 500 g",
+   "markt": "Netto",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Orchidee im Keramiktopf",
+   "markt": "Netto",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Amaryllis im 2er-Bund mit Kiefer",
+   "markt": "Netto",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Kalanchoe",
+   "markt": "Netto",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Weihnachtsstern geglittert",
+   "markt": "Netto",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Christrosen-Arrangement im Zinktopf",
+   "markt": "Netto",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Longlife Rose im Dekogestell",
+   "markt": "Netto",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Fanartikel Edelstahl-Thermobecher 500 ml",
+   "markt": "Netto",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Fanartikel Wohndecke 130 × 170 cm",
+   "markt": "Netto",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Fanartikel Bettwäsche",
+   "markt": "Netto",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Tafelschokolade 90 g (App 0,72 €)",
+   "markt": "Norma",
+   "preis": "0,88 €",
+   "grundpreis": "1 kg = 9,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Italienische Pralinen XXL 800 g",
+   "markt": "Norma",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Panettone, je kg",
+   "markt": "Norma",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Erdnuss Locken XXL",
+   "markt": "Norma",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Chipsfrisch XXL ungarisch",
+   "markt": "Norma",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Marmorkuchen 600 g",
+   "markt": "Norma",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kartoffel- oder Semmelknödel",
+   "markt": "Norma",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Rotkohl 680-g-Glas",
+   "markt": "Norma",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Bauchspeck-Endstücke XXL, je kg",
+   "markt": "Norma",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Norweg. Räucherlachs, 100 g",
+   "markt": "Norma",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Forelle heißgeräuchert, Stück",
+   "markt": "Norma",
+   "preis": "4,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "ZARSKAYA Kaviarimitat 110 g",
+   "markt": "Norma",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Entenkeulen-Pfanne, je kg",
+   "markt": "Norma",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Mini-Weihnachtsstern mit Keramik",
+   "markt": "Norma",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Anthurium in Keramik",
+   "markt": "Norma",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Phalaenopsis Multiflora in Keksdose",
+   "markt": "Norma",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Teddy-Fleece-Mantel Damen",
+   "markt": "Norma",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Lederhandschuhe Lamm-Nappa",
+   "markt": "Norma",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Grobstrick-Socken 2er",
+   "markt": "Norma",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  }
+ ]
+}
