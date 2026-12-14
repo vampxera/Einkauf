@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 22:40",
+ "aktualisiert": "Montag 14.12.2026 23:05",
  "region": "rewe-sued",
  "deals": [
   {
@@ -650,6 +650,458 @@
    "grundpreis": "1 l = 12,84 €",
    "gueltig": "19.12.",
    "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Prinzessbohnen, Klasse I, 200 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Riesenorangen, Klasse I, 2,5-kg-Netz (+0,25 € REWE Bonus)",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 1,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "Speisemöhren, Klasse I, 1 kg",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Karotten"
+  },
+  {
+   "produkt": "Jacobs Barista ganze Bohnen, versch. Sorten, 1000 g",
+   "markt": "Rewe",
+   "preis": "12,99 €",
+   "grundpreis": "1 kg = 12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Schwartau Konfitüre Extra Erdbeere, 340 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 5,85 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Schwartau Samt Fruchtaufstrich Himbeere, 270 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 7,37 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Tchibo Caffè Crema oder Espresso ganze Bohnen, 1000 g",
+   "markt": "Rewe",
+   "preis": "14,99 €",
+   "grundpreis": "1 kg = 14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Wasa Vollkorn Roggen, 260 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 6,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Wasa Sesam & Vollkorn, 200 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 8,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Erasco Eintopf, versch. Sorten, 800 g",
+   "markt": "Rewe",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 2,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Barilla Pasta Sauce Basilico, 400 g",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Miracel Whip Salatcreme Original, 500 ml",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Thomy Les Sauces Hollandaise, versch. Sorten, 250 ml",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kühne Rotkohl, 680-g-Glas (650 g Abtropfgewicht)",
+   "markt": "Rewe",
+   "preis": "1,22 €",
+   "grundpreis": "1 kg = 1,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Heinz Sauce, versch. Sorten, 220 ml",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 6,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Fond, versch. Sorten, 400 ml",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 3,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Pfanni Knödel, versch. Sorten, 200 g",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 7,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Thomy Delikatess Mayonnaise oder Remoulade, 200 ml",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "grundpreis": "1 l = 8,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Feigen-Senfsauce, 90 ml",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 l = 17,67 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Saupiquet Thunfisch Naturale ohne Öl, 185-g-Dose (140 g Abtropfgewicht)",
+   "markt": "Rewe",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 17,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "De Cecco Olivenöl, versch. Sorten, 500 ml",
+   "markt": "Rewe",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 11,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "Saupiquet Thunfisch-Salat Mexicana, 160 g",
+   "markt": "Rewe",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 15,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Coca-Cola, versch. Sorten, 1,25 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "0,88 €",
+   "grundpreis": "1 l = 0,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Pepsi Cola, versch. Sorten, 6 × 0,5 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 1,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Valensina Saft, versch. Sorten, 1 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Lipton Sensations, versch. Sorten, 1 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 l = 1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Hella Near Water, versch. Sorten, 0,75 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "0,59 €",
+   "grundpreis": "1 l = 0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Gerolsteiner Mineralwasser, versch. Sorten, 6 × 1,5 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "4,69 €",
+   "grundpreis": "1 l = 0,52 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Volvic Wasser 6er"
+  },
+  {
+   "produkt": "Rotbäckchen, versch. Sorten, 0,7 l",
+   "markt": "Rewe",
+   "preis": "3,29 €",
+   "grundpreis": "1 l = 4,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Lipton Ice Tea, versch. Sorten, 1,25 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 l = 1,03 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Rote Hexe Schweizer Schnittkäse, Bedientheke, 100 g",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 22,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Käserei Champignon Cambozola oder Rougette, Bedientheke, 100 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 17,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Rotkäppchen Sekt oder Fruchtsecco, versch. Sorten, 0,75 l",
+   "markt": "Rewe",
+   "preis": "2,79 €",
+   "grundpreis": "1 l = 3,72 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Bree Wein, versch. Sorten, 0,75 l",
+   "markt": "Rewe",
+   "preis": "2,99 €",
+   "grundpreis": "1 l = 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Henkell Sekt, versch. Sorten, 0,75 l",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 5,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Havana Club Añejo 3 Años oder Rum Especial, 0,7 l",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Three Sixty Vodka, 0,7 l",
+   "markt": "Rewe",
+   "preis": "9,49 €",
+   "grundpreis": "1 l = 13,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Geldermann Sekt trocken, 0,75 l",
+   "markt": "Rewe",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 9,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Hennessy Very Special Cognac, 0,7 l",
+   "markt": "Rewe",
+   "preis": "26,99 €",
+   "grundpreis": "1 l = 38,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Mederano de Freixenet oder Mia Wein, 0,75 l",
+   "markt": "Rewe",
+   "preis": "2,99 €",
+   "grundpreis": "1 l = 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Ramazzotti Amaro oder Aperitivo Arancia alkoholfrei, 0,7 l",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Deutsches Weintor Exklusiv Qualitätswein trocken, versch. Sorten, 0,75 l",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 5,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Grappa Riserva, 0,5 l",
+   "markt": "Rewe",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 13,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Premium Eierlikör, 0,5 l",
+   "markt": "Rewe",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 13,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Weinfreunde Miluna Primitivo Salento IGT trocken, 0,75 l",
+   "markt": "Rewe",
+   "preis": "5,49 €",
+   "grundpreis": "1 l = 7,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Weinfreunde Fogt Grauer Burgunder oder Chardonnay trocken, 0,75 l",
+   "markt": "Rewe",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 9,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Weinfreunde Champagner Louis Delaunay Brut, 0,75 l",
+   "markt": "Rewe",
+   "preis": "19,99 €",
+   "grundpreis": "1 l = 26,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Sarti Rosa Aperitivo, 0,7 l",
+   "markt": "Rewe",
+   "preis": "14,99 €",
+   "grundpreis": "1 l = 21,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Weihnachtsstern »Princettia Trio«, je Topf",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Beste Wahl Weihnachtskaktus, je Topf",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
    "meins": false
   }
  ]
