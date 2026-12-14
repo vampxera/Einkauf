@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 12:40",
+ "aktualisiert": "Montag 14.12.2026 22:40",
  "region": "rewe-suedwest",
  "deals": [
   {
@@ -102,6 +102,573 @@
    "grundpreis": "1 kg = 37,16 €",
    "gueltig": "19.12.",
    "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Philadelphia, versch. Sorten, 195 g",
+   "markt": "Rewe",
+   "preis": "0,88 €",
+   "grundpreis": "1 kg = 4,51 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Philadelphia"
+  },
+  {
+   "produkt": "Ehrmann Almighurt, versch. Sorten, 500 g (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 2,22 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Landliebe Vollmilchpudding Schoko, 225 g",
+   "markt": "Rewe",
+   "preis": "0,49 €",
+   "grundpreis": "1 kg = 2,18 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Landliebe Sahnepudding Schokolade, 150 g",
+   "markt": "Rewe",
+   "preis": "0,49 €",
+   "grundpreis": "1 kg = 3,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Rügenwalder Teewurst oder Leberwurst, 125 g",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 11,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Fol Epi Classic, 150 g",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 9,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Wiltmann Salami, versch. Sorten, 80 g",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 16,13 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Arla laktosefreie Frischmilch, 1 l",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "Oatly Haferdrink Barista, versch. Sorten, 1 l",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Oatly Barista"
+  },
+  {
+   "produkt": "Fage Total, 150 g",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 6,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Zott Monte Schoko, 6 × 55 g",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 4,52 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Müller Reine Buttermilch, 500 g (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "0,59 €",
+   "grundpreis": "1 kg = 1,18 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Sanella Streichfett, 400 g",
+   "markt": "Rewe",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 3,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Alpro Mandeldrink Ungesüßt oder Barista Kokosdrink, 1 l",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Prosciutto Crudo, 100 g",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 39,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "St. Mang Allgäuer Limburger, 200 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Laru Gänse Schmaus, 125 g",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 12,72 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Rügenwalder Vegane Mühlen Salami oder Veganer Schinken Spicker Mortadella, 80 g",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 13,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Crème fraîche oder Creme Vega, 150 g",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 6,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Zimmermann Kernrauchschinken, Bedientheke, 100 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Milram Fruchtbuttermilch, versch. Sorten, 750 g",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 1,72 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Krone Kodiak Wildlachs, 80 g",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 49,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wilhelm Brandenburg Salami, Bedientheke, 100 g",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Nestlé Mousse, versch. Sorten, 4 × 57 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 8,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Crème brûlée, 100 g",
+   "markt": "Rewe",
+   "preis": "1,09 €",
+   "grundpreis": "1 kg = 10,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Belgisches Schokoladensoufflé, 2 × 100 g",
+   "markt": "Rewe",
+   "preis": "2,19 €",
+   "grundpreis": "1 kg = 10,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Mousse, versch. Sorten, 70 g",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 21,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Krone Räucher-Lachs, 150 g",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 26,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Altenburger Ziegenrolle Natur, 150 g",
+   "markt": "Rewe",
+   "preis": "2,39 €",
+   "grundpreis": "1 kg = 15,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Beste Wahl Zimtschnecken mit Apfel-Zimt-Füllung, 600 g",
+   "markt": "Rewe",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 4,15 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Trüffelbutter, 100 g",
+   "markt": "Rewe",
+   "preis": "3,19 €",
+   "grundpreis": "1 kg = 31,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Kodiak Wildlachs oder Graved Wildlachs, 100 g",
+   "markt": "Rewe",
+   "preis": "4,89 €",
+   "grundpreis": "1 kg = 48,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Lammhaxe in Rotweinsauce, 450 g",
+   "markt": "Rewe",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 15,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Rumpsteak von der Färse, 1 kg",
+   "markt": "Rewe",
+   "preis": "39,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Laru Griebenschmalz, 150 g",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 10,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Ristorante Pizza Spinaci, 390 g",
+   "markt": "Rewe",
+   "preis": "1,77 €",
+   "grundpreis": "1 kg = 4,54 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "Dr. Oetker Ristorante Pizza Salame, 320 g",
+   "markt": "Rewe",
+   "preis": "1,77 €",
+   "grundpreis": "1 kg = 5,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "Iglo Rahm-Königsgemüse, 500 g",
+   "markt": "Rewe",
+   "preis": "2,39 €",
+   "grundpreis": "1 kg = 4,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Iglo Gemüse-Ideen Pilz-Pfanne, 480 g",
+   "markt": "Rewe",
+   "preis": "2,39 €",
+   "grundpreis": "1 kg = 4,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Eiscreme Schwarzer Sesam, 500 ml",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "grundpreis": "1 l = 4,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Eiscreme Pistazie, 480 ml",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "grundpreis": "1 l = 4,77 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Kinder Riegel, 10 × 21 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Duplo, 10 × 18,2 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 10,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Feine Welt Cannoli, versch. Sorten, 150 g",
+   "markt": "Rewe",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 18,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Beste Wahl Butter-Mandel Stollen, 750 g",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 6,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Lindt Pralinés Classic, 200 g",
+   "markt": "Rewe",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 34,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Persil Colorwaschmittel Kraft Gel, 20 WL",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 WL = 0,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Persil Universal Megaperls, 16 WL",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 WL = 0,31 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Vernel Weichspüler Aromatherapie, 1,01 l",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "grundpreis": "1 l = 2,26 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Palmolive Duschcreme oder Duschgel, versch. Sorten, 250 ml",
+   "markt": "Rewe",
+   "preis": "0,88 €",
+   "grundpreis": "1 l = 3,52 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Power System Low Carb Proteinriegel, versch. Sorten, 40 g",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 32,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Grenade Proteinriegel, versch. Sorten, 35 g",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 45,43 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Koro Protein Powder, versch. Sorten, 300 g",
+   "markt": "Rewe",
+   "preis": "8,99 €",
+   "grundpreis": "1 kg = 29,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Axe Bodyspray, versch. Sorten, 150 ml",
+   "markt": "Rewe",
+   "preis": "3,49 €",
+   "grundpreis": "1 l = 23,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Gourmet Gold oder Perle Katzennahrung, versch. Sorten, 85 g",
+   "markt": "Rewe",
+   "preis": "0,49 €",
+   "grundpreis": "1 kg = 5,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Purina One Hydralife Katzenfutter Huhn, 6 × 50 g",
+   "markt": "Rewe",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 9,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Whiskas Knuspertaschen oder Dreamies Snack, versch. Sorten, 60 g",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 18,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Vitakraft Bonas Kaustangen mit Huhn oder Filets Streifen mit Entenbrust, 80 g",
+   "markt": "Rewe",
+   "preis": "1,89 €",
+   "grundpreis": "1 kg = 23,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Purina One Katzentrockennahrung Huhn, 750 g",
+   "markt": "Rewe",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Anheuser-Busch Bud, 6 × 0,3 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 3,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Barilla Pasta Spezialitäten Collezione oder Al Bronzo, 500 g",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 2,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "Moët & Chandon Champagner Brut Imperial, 0,75 l",
+   "markt": "Rewe",
+   "preis": "33,99 €",
+   "grundpreis": "1 l = 45,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Aperol Aperitif Bitter, 0,7 l",
+   "markt": "Rewe",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
    "meins": false
   }
  ]
