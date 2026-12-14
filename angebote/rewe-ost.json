@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 12:40",
+ "aktualisiert": "Montag 14.12.2026 13:35",
  "region": "rewe-ost",
  "deals": [
   {
@@ -19,7 +19,8 @@
    "gueltig": "19.12.",
    "kategorie": "Obst",
    "meins": true,
-   "fuer": "Orangen"
+   "fuer": "Orangen",
+   "grundpreis": "1 kg = 1,60 €"
   },
   {
    "produkt": "Gold Ananas Extra Sweet, je kg",
@@ -317,6 +318,96 @@
    "gueltig": "19.12.",
    "kategorie": "Sonstiges",
    "meins": false
+  },
+  {
+   "produkt": "Meggle Feine Butter",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "Valensina Orange",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Beste Wahl Schnittlauch",
+   "markt": "Rewe",
+   "preis": "0,69 €",
+   "grundpreis": "1 kg = 27,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Miracel Whip Salatcreme Original",
+   "markt": "Rewe",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "De Cecco Oliva da Cucina",
+   "markt": "Rewe",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 11,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kühne Rotkohl",
+   "markt": "Rewe",
+   "preis": "1,22 €",
+   "grundpreis": "1 kg = 1,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Thomy Les Sauces Hollandaise",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Ferrero Die Besten",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 21,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Beste Wahl Essreife Mango",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "REWE Beste Wahl Wildkräuter Salat",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 8,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
   }
  ]
 }
