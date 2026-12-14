@@ -1,62 +1,39 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 07:17",
+ "aktualisiert": "Montag 14.12.2026 12:55",
  "region": "edeka-minden-hannover",
  "deals": [
   {
-   "produkt": "Tafeltrauben 500 g",
+   "produkt": "Tafeltrauben hell, kernlos 500 g",
    "markt": "Edeka",
    "preis": "1,99 €",
+   "grundpreis": "1 kg = 3,98 €",
    "gueltig": "19.12.",
    "kategorie": "Obst",
    "meins": false
   },
   {
-   "produkt": "Orangen 2 kg (App 2,99 €)",
+   "produkt": "Herzstücke Orangen 2 kg Netz (App 2,99 €)",
    "markt": "Edeka",
    "preis": "3,33 €",
+   "grundpreis": "1 kg = 1,67 €",
    "gueltig": "19.12.",
    "kategorie": "Obst",
    "meins": true,
    "fuer": "Orangen"
   },
   {
-   "produkt": "Erdbeeren, Schale (App 1,99 €)",
+   "produkt": "Clementinen 2,3 kg Kiste (App 2,99 €)",
    "markt": "Edeka",
-   "preis": "2,99 €",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 1,73 €",
    "gueltig": "19.12.",
    "kategorie": "Obst",
    "meins": true,
-   "fuer": "Erdbeeren"
+   "fuer": "Mandarinen"
   },
   {
-   "produkt": "Kulturheidelbeeren, Schale (App 1,99 €)",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "19.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Heidelbeeren"
-  },
-  {
-   "produkt": "Himbeeren oder Brombeeren, Schale (App 1,99 €)",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "19.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Himbeeren"
-  },
-  {
-   "produkt": "JINGOLD Kiwi, Stück",
-   "markt": "Edeka",
-   "preis": "0,49 €",
-   "gueltig": "19.12.",
-   "kategorie": "Obst",
-   "meins": false
-  },
-  {
-   "produkt": "WWF-Bananen, je kg",
+   "produkt": "WWF-Bananen 1 kg",
    "markt": "Edeka",
    "preis": "1,29 €",
    "grundpreis": "1 kg = 1,29 €",
@@ -66,7 +43,82 @@
    "fuer": "Bananen"
   },
   {
-   "produkt": "Avocado Hass oder Mango, Stück",
+   "produkt": "Bio Zitronen 500 g",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Mandarinen 750 g",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 3,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Mandarinen"
+  },
+  {
+   "produkt": "Tafeltrauben rot, kernlos 500 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Erdbeeren 250 g Schale (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 11,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Erdbeeren"
+  },
+  {
+   "produkt": "Kulturheidelbeeren 300 g Schale (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 9,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Heidelbeeren"
+  },
+  {
+   "produkt": "Driscoll's Himbeeren 200 g (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 14,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Himbeeren"
+  },
+  {
+   "produkt": "Brombeeren 170 g (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 17,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Jingold Kiwi gold, rot oder grün, Stück",
+   "markt": "Edeka",
+   "preis": "0,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Avocado \"Hass\", Stück",
    "markt": "Edeka",
    "preis": "1,99 €",
    "gueltig": "19.12.",
@@ -74,41 +126,665 @@
    "meins": false
   },
   {
-   "produkt": "KORO Bio-Erdnussmus 500 g (App 4,45 €)",
+   "produkt": "Mango, Stück",
    "markt": "Edeka",
-   "preis": "5,95 €",
+   "preis": "1,99 €",
    "gueltig": "19.12.",
-   "kategorie": "Vorrat",
+   "kategorie": "Obst",
    "meins": false
   },
   {
-   "produkt": "KORO Bio-Mandelmus 250 g",
+   "produkt": "KoRo gefriergetrocknete Erdbeerscheiben 100 g",
+   "markt": "Edeka",
+   "preis": "7,99 €",
+   "grundpreis": "1 kg = 79,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Rotkohl 1 kg (App 0,49 €)",
+   "markt": "Edeka",
+   "preis": "0,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Weißkohl 1 kg (App 0,49 €)",
+   "markt": "Edeka",
+   "preis": "0,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Endivie, Stück",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Bio Rispentomaten 500 g",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "Salatgurke, Stück (App 0,66 €)",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Gurken"
+  },
+  {
+   "produkt": "Schalotten 500 g",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Zwiebeln"
+  },
+  {
+   "produkt": "Champignons-Mix braun/weiß 300 g",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 8,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "XXL-Basilikum 15 cm Topf",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Kräuter-Mix 13 cm Topf",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Petersilie glatt 40 g",
+   "markt": "Edeka",
+   "preis": "0,89 €",
+   "grundpreis": "1 kg = 22,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Petersilie"
+  },
+  {
+   "produkt": "Eisbergsalat, Stück (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Speisekartoffeln \"Raclette\" 1,5 kg (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "Meggle Butter oder Streichzart 250 g",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "Bärenmarke frische oder haltbare Milch 1 l (App 0,88 €)",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "Minus L frische Milch 1,5 % 1 l",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "Philadelphia 195 g",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 5,08 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Philadelphia"
+  },
+  {
+   "produkt": "Ehrmann High-Protein-Mousse, Pudding oder Skyr natur 200 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Skyr"
+  },
+  {
+   "produkt": "Milram Käsescheiben oder Reibekäse 150 g (App 1,29 €)",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 9,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Bergader Bavaria blu oder Almzeit 175 g (App 1,79 €)",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 11,37 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Mascarpone 500 g",
+   "markt": "Edeka",
+   "preis": "2,87 €",
+   "grundpreis": "1 kg = 5,74 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Grana Padano 200 g",
+   "markt": "Edeka",
+   "preis": "3,19 €",
+   "grundpreis": "1 kg = 15,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Käsescheiben 150/175 g",
+   "markt": "Edeka",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Huizer Gouda jung 100 g (App 0,69 €)",
+   "markt": "Edeka",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Der scharfe oder freche Maxx 100 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Butaris Butterschmalz 250 g",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 11,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Kerrygold Kräuter- oder Knoblauchbutter 80 g",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 18,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Arla Kærgården 200 g (ab 17.12.) (App 0,99 €)",
+   "markt": "Edeka",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 6,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "Weihenstephan Alpen-Schlagrahm 250 g (ab 19.12.)",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "grundpreis": "1 kg = 3,52 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Ehrmann Almighurt 150 g (App 0,29 €)",
+   "markt": "Edeka",
+   "preis": "0,35 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Landliebe Pudding 150 g",
+   "markt": "Edeka",
+   "preis": "0,49 €",
+   "grundpreis": "1 kg = 3,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Pudding, Grütze oder Milchreis 400/500 g",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Dessert-Spezialitäten 2x100 g",
+   "markt": "Edeka",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 8,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Apostels Zaziki 200 g",
+   "markt": "Edeka",
+   "preis": "0,89 €",
+   "grundpreis": "1 kg = 4,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Trüffelbutter 100 g",
+   "markt": "Edeka",
+   "preis": "3,33 €",
+   "grundpreis": "1 kg = 33,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Lätta 450 g",
+   "markt": "Edeka",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 2,64 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Hähnchenbrustfilet, 100 g",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 9,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "GUT&GÜNSTIG ganzes Hähnchen 1 kg",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Bauerngut Hähnchenflügel 1 kg",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Tulip Bacon 125 g",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 11,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Bacon"
+  },
+  {
+   "produkt": "Bauerngut Kasselernacken 1 kg",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Schweineschnitzel 1 kg",
+   "markt": "Edeka",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Rinderrouladen, -schmorbraten oder -gulasch 100 g (ab 17.12.) (App 1,11 €)",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Rinder-Beinscheibe 1 kg",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Wiener Würstchen 1000 g",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Weiße Bratwurst 500 g",
+   "markt": "Edeka",
+   "preis": "3,49 €",
+   "grundpreis": "1 kg = 6,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Meica Deutschländer 660/670 g Glas",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wiltmann Genießer-Teller Salami 50/80 g",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Parmaschinken 70 g",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 57,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Premium-Kochschinken 100 g (App 1,79 €)",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUT&GÜNSTIG Rinderroulade 500 g",
    "markt": "Edeka",
    "preis": "8,99 €",
+   "grundpreis": "1 kg = 17,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUT&GÜNSTIG Schinkengulasch 500 g",
+   "markt": "Edeka",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 7,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wiesenhof Entenschenkel 263 g",
+   "markt": "Edeka",
+   "preis": "3,39 €",
+   "grundpreis": "1 kg = 12,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Nadler Heringsfilets 380 g (App 2,29 €)",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 6,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Lachs-Carpaccio 124 g",
+   "markt": "Edeka",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 30,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUT&GÜNSTIG Lachsfilet mit Haut 300 g",
+   "markt": "Edeka",
+   "preis": "5,79 €",
+   "grundpreis": "1 kg = 19,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Barilla Pasta 500 g (App 0,69 €)",
+   "markt": "Edeka",
+   "preis": "0,79 €",
+   "grundpreis": "1 kg = 1,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "Herzstücke Lasagne oder Tagliatelle 500 g",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "Barilla Pesto oder Saucen 190–400 g (App 1,69 €)",
+   "markt": "Edeka",
+   "preis": "1,99 €",
    "gueltig": "19.12.",
    "kategorie": "Vorrat",
    "meins": false
   },
   {
-   "produkt": "KORO Proteinriegel Brownie",
+   "produkt": "Barilla Pastasaucen-Spezialitäten 300/400 g (App 2,69 €)",
    "markt": "Edeka",
-   "preis": "1,95 €",
+   "preis": "2,99 €",
    "gueltig": "19.12.",
    "kategorie": "Vorrat",
    "meins": false
   },
   {
-   "produkt": "KORO Bio-Energy-Ball 30 g",
+   "produkt": "Bertolli Olivenöl 500 ml (App 4,99 €)",
    "markt": "Edeka",
-   "preis": "1,35 €",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 11,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "Papa Joe's Tomatenketchup oder Mayonnaise 500 ml",
+   "markt": "Edeka",
+   "preis": "1,59 €",
+   "grundpreis": "1 l = 3,18 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Ketchup"
+  },
+  {
+   "produkt": "Heinz Tomato Ketchup oder Mayonnaise 400 ml",
+   "markt": "Edeka",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Ketchup"
+  },
+  {
+   "produkt": "Melitta Filterkaffee 500 g (App 4,49 €)",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 11,98 €",
    "gueltig": "19.12.",
    "kategorie": "Vorrat",
    "meins": false
   },
   {
-   "produkt": "SCHÄFER'S Walnussbrötchen",
+   "produkt": "Lavazza Caffè Crema oder Espresso, ganze Bohne 1 kg (App 9,99 €)",
    "markt": "Edeka",
-   "preis": "1,10 €",
+   "preis": "11,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Tchibo Privat Kaffee African Blue 500 g",
+   "markt": "Edeka",
+   "preis": "8,99 €",
+   "grundpreis": "1 kg = 17,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Nescafé Classic oder Gold Espresso 100/200 g (App 5,99 €)",
+   "markt": "Edeka",
+   "preis": "6,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Senseo oder Jacobs Kaffeepads 111 g (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 20,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Lavazza Kaffeepads oder -kapseln",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Cupper Bio-Teespezialitäten 20 Beutel",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Tee"
+  },
+  {
+   "produkt": "Nestlé Nesquik 280/350 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Vitalis Müsli 400/450 g",
+   "markt": "Edeka",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Mövenpick/Schwartau Gourmet-Frühstück oder The Jam",
+   "markt": "Edeka",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Golden Toast / Harry Toastbrot 500 g",
+   "markt": "Edeka",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 2,38 €",
    "gueltig": "19.12.",
    "kategorie": "Vorrat",
    "meins": false
@@ -117,12 +793,105 @@
    "produkt": "Kürbiskernbrot 750 g",
    "markt": "Edeka",
    "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,65 €",
    "gueltig": "19.12.",
    "kategorie": "Vorrat",
    "meins": false
   },
   {
-   "produkt": "Spritzkuchen mit Fondant",
+   "produkt": "Maggi Ravioli 800 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Samyang Instant-Nudeln 140 g",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 12,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Homann Kartoffel- oder Nudelsalat 375/400 g (App 1,59 €)",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Knorr Basis-Soßen 2er/3er",
+   "markt": "Edeka",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Fonds 400 ml",
+   "markt": "Edeka",
+   "preis": "2,22 €",
+   "grundpreis": "1 l = 5,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Henglein Kloßteig 750 g (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 1,72 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Premium-Backmischungen (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Rügenwalder Veganer Schinken Spicker/Aufschnitt 70/80 g (App 0,99 €)",
+   "markt": "Edeka",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Like Meat Fleischalternativen 175/180 g (App 2,34 €)",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KoRo Bio-Erdnussmus 500 g (App 4,45 €)",
+   "markt": "Edeka",
+   "preis": "5,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Schäfer's Walnussbrötchen, Stück",
+   "markt": "Edeka",
+   "preis": "1,10 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Spritzkuchen mit Fondant, Stück",
    "markt": "Edeka",
    "preis": "0,55 €",
    "gueltig": "19.12.",
@@ -130,47 +899,179 @@
    "meins": false
   },
   {
-   "produkt": "Bratapfel-Sahneschnitte",
+   "produkt": "Pinky-Donuts 4 Stück",
    "markt": "Edeka",
-   "preis": "2,60 €",
+   "preis": "2,39 €",
+   "grundpreis": "1 kg = 10,30 €",
    "gueltig": "19.12.",
    "kategorie": "Vorrat",
    "meins": false
   },
   {
-   "produkt": "ROTKÄPPCHEN Sekt oder Fruchtsecco (App 2,19 €)",
+   "produkt": "Dr. Oetker Ristorante, Piccola oder Flammkuchen",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "Mövenpick Eis 800/850 ml (App 1,49 €)",
+   "markt": "Edeka",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Coppenrath & Wiese Festtagstorten 780/800 g (App 7,99 €)",
+   "markt": "Edeka",
+   "preis": "8,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Frosta Gemüse-Mix oder Gemüse-Pfanne 480/600 g",
+   "markt": "Edeka",
+   "preis": "1,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Costa Prawns 200–275 g (App 6,99 €)",
+   "markt": "Edeka",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "McCain Pommes 500–650 g (App 1,59 €)",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Festtags-Kroketten 450 g",
+   "markt": "Edeka",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 3,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Coppenrath & Wiese Goldstücke XXL",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Junge Ente, je kg",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Himbeeren TK 300 g",
+   "markt": "Edeka",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 9,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Himbeeren"
+  },
+  {
+   "produkt": "Costa Lachsfilets 420 g (ab 19.12.)",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 23,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Coca-Cola, Fanta oder Sprite 12x1 l",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 0,83 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Gerolsteiner Mineralwasser 12x1 l",
+   "markt": "Edeka",
+   "preis": "6,49 €",
+   "grundpreis": "1 l = 0,54 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Pepsi 1,25 l",
+   "markt": "Edeka",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 0,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Booster Energy 0,33/0,5 l",
+   "markt": "Edeka",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Rauch Happy Day 1 l",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Bio Orangensaft 0,75 l",
    "markt": "Edeka",
    "preis": "2,49 €",
+   "grundpreis": "1 l = 3,32 €",
    "gueltig": "19.12.",
    "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "FÜRST VON METTERNICH Sekt",
+   "produkt": "true fruits Smoothies 750 ml",
    "markt": "Edeka",
-   "preis": "5,99 €",
+   "preis": "3,49 €",
+   "grundpreis": "1 l = 4,65 €",
    "gueltig": "19.12.",
    "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "JACK DANIEL'S 0,7 l (App 14,99 €)",
+   "produkt": "Radeberger Pilsner 20x0,5 l",
    "markt": "Edeka",
-   "preis": "15,99 €",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 1,00 €",
    "gueltig": "19.12.",
    "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "LILLET (App 9,99 €)",
-   "markt": "Edeka",
-   "preis": "10,49 €",
-   "gueltig": "19.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "HAVANA CLUB (App 9,99 €)",
+   "produkt": "Jever Pilsener Kasten",
    "markt": "Edeka",
    "preis": "10,99 €",
    "gueltig": "19.12.",
@@ -178,11 +1079,238 @@
    "meins": false
   },
   {
-   "produkt": "MOËT & CHANDON Brut Impérial 0,75 l",
+   "produkt": "Warsteiner Kasten (App 9,99 €)",
    "markt": "Edeka",
-   "preis": "34,99 €",
+   "preis": "10,99 €",
    "gueltig": "19.12.",
    "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Rotkäppchen Sekt oder Fruchtsecco 0,75 l (App 2,19 €)",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Doppio Passo Weine oder Prosecco 0,75 l",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "grundpreis": "1 l = 6,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Lillet 0,75 l (App 9,99 €)",
+   "markt": "Edeka",
+   "preis": "10,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Jack Daniel's 0,7 l (App 14,99 €)",
+   "markt": "Edeka",
+   "preis": "15,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Havana Club 0,7 l (App 9,99 €)",
+   "markt": "Edeka",
+   "preis": "10,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Moët & Chandon Brut Impérial 0,75 l",
+   "markt": "Edeka",
+   "preis": "34,99 €",
+   "grundpreis": "1 l = 46,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Millionärs-Bar 360 g",
+   "markt": "Edeka",
+   "preis": "3,33 €",
+   "grundpreis": "1 kg = 9,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Herzstücke Schokolade 90 g",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "grundpreis": "1 kg = 9,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Haribo Fruchtgummi 150–175 g",
+   "markt": "Edeka",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Lorenz Crunchips oder Nic Nac's",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Leibniz Pick Up!",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Mon Chéri 157 g",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 15,86 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Choco Crossies oder Choclait Chips (App 1,79 €)",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Lindt Lindor 100 g",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 39,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Storck Toffifee 400 g (ab 19.12.)",
+   "markt": "Edeka",
+   "preis": "3,49 €",
+   "grundpreis": "1 kg = 8,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Ariel Waschmittel 60–80 WL",
+   "markt": "Edeka",
+   "preis": "16,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Perwoll Feinwaschmittel (App 4,49 €)",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Softlan Weichspüler",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Regina Toilettenpapier 16x150 Blatt (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "4,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Schauma Shampoo oder Spülung",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Nivea Duschgel 250 ml",
+   "markt": "Edeka",
+   "preis": "1,69 €",
+   "grundpreis": "1 l = 6,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Nivea Deospray 150 ml",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "grundpreis": "1 l = 16,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Listerine Mundspülung 500 ml",
+   "markt": "Edeka",
+   "preis": "4,19 €",
+   "grundpreis": "1 l = 8,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Sheba Katzennahrung 85 g (App 0,39 €)",
+   "markt": "Edeka",
+   "preis": "0,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Scheiben-Frostschutz 5 l",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "grundpreis": "1 l = 1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Weihnachtskaktus Quattro 13 cm",
+   "markt": "Edeka",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Amaryllisstrauß",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
    "meins": false
   }
  ]
