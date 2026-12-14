@@ -8,16 +8,26 @@ on:
     paths: [tools/maerkte.py, .github/workflows/maerkte.yml]
 permissions:
   contents: write
+  actions: write
+concurrency:
+  group: maerkte
+  cancel-in-progress: false
 jobs:
   maerkte:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/maerkte.py
+      - id: laden
+        run: python3 tools/maerkte.py
       - name: Speichern
         run: |
           git config user.name "Einkauf-Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add maerkte.json
-          git diff --cached --quiet || (git commit -m "Supermärkte aktualisiert" && git pull --rebase && git push)
+          git add maerkte.json tools/kacheln
+          git diff --cached --quiet || (git commit -m "Supermärkte aktualisiert (noch offen: ${{ steps.laden.outputs.rest }})" && for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done)
+      - name: Nächste Etappe starten
+        if: steps.laden.outputs.rest != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run maerkte.yml --ref main
