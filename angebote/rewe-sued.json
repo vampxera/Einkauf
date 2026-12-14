@@ -1,0 +1,108 @@
+{
+ "woche": "KW 51 (14.12.–19.12.)",
+ "aktualisiert": "Montag 14.12.2026 12:40",
+ "region": "rewe-sued",
+ "deals": [
+  {
+   "produkt": "Barilla Pesto Rosso, 200-g-Glas",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 7,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Oatly Haferdrink Barista, 1 l",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Oatly Barista"
+  },
+  {
+   "produkt": "Ritter Sport Schokolade, 100-g-Tafel",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 9,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Red Bull Energy Drink, versch. Sorten, 0,25-l-Dose (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "0,85 €",
+   "grundpreis": "1 l = 3,40 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Aperol Aperitif, 0,7 l",
+   "markt": "Rewe",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Barilla Pasta Collezione oder Al Bronzo, 500 g",
+   "markt": "Rewe",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 2,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "Rügenwalder Vegane Mühlen Salami oder Mortadella, 80 g",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 13,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Kinder Riegel, 10 x 21 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Ristorante Pizza Salame, 320 g",
+   "markt": "Rewe",
+   "preis": "1,77 €",
+   "grundpreis": "1 kg = 5,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "Jacobs Krönung gemahlen, 500 g",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 9,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Costa Pacific Prawns, 215 g, tiefgefroren",
+   "markt": "Rewe",
+   "preis": "7,99 €",
+   "grundpreis": "1 kg = 37,16 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  }
+ ]
+}

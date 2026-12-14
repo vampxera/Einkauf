@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 07:17",
+ "aktualisiert": "Montag 14.12.2026 12:40",
  "region": "rewe-ost",
  "deals": [
   {
@@ -119,9 +119,33 @@
    "meins": false
   },
   {
+   "produkt": "Alpenveilchen in Weihnachtskeramik",
+   "markt": "Rewe",
+   "preis": "2,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
    "produkt": "Schmetterlingsorchidee",
    "markt": "Rewe",
    "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Blumenstrauß Snowfall",
+   "markt": "Rewe",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Blumenstrauß Winterfunke",
+   "markt": "Rewe",
+   "preis": "12,50 €",
    "gueltig": "19.12.",
    "kategorie": "Sonstiges",
    "meins": false
@@ -156,6 +180,142 @@
    "preis": "9,99 €",
    "gueltig": "19.12.",
    "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Red Bull Energy Drink, versch. Sorten, 0,25-l-Dose (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "0,85 €",
+   "grundpreis": "1 l = 3,40 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Ritter Sport Schokolade, 100-g-Tafel",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 9,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Milka Schokolade, 250-g-Tafel",
+   "markt": "Rewe",
+   "preis": "2,59 €",
+   "grundpreis": "1 kg = 10,36 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Barilla Pesto Rosso, 200-g-Glas",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 7,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Oatly Haferdrink Barista, 1 l",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Oatly Barista"
+  },
+  {
+   "produkt": "Herta Finesse Aufschnitt, 100 g",
+   "markt": "Rewe",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 13,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Ristorante Pizza Salame, 320 g",
+   "markt": "Rewe",
+   "preis": "1,77 €",
+   "grundpreis": "1 kg = 5,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "Kinder Riegel, 10 x 21 g",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Aperol Aperitif, 0,7 l",
+   "markt": "Rewe",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Jacobs Lungo Kaffeekapseln Intenso, 104 g",
+   "markt": "Rewe",
+   "preis": "4,44 €",
+   "grundpreis": "1 kg = 42,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Jacobs Krönung gemahlen, 500 g",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 9,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Costa Pacific Prawns, 215 g, tiefgefroren",
+   "markt": "Rewe",
+   "preis": "7,99 €",
+   "grundpreis": "1 kg = 37,16 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Krombacher Pils oder alkoholfrei, 20 x 0,5 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Berliner Kindl Jubiläumspilsener oder Radler, 20 x 0,5 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Mon Chéri, 315 g",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 15,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
    "meins": false
   }
  ]
