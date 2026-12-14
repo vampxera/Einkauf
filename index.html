@@ -58,6 +58,15 @@ input.f,select.f{height:48px;border:2px solid var(--line);border-radius:12px;pad
 .sitem{display:grid;gap:4px;padding-top:12px;border-top:1px solid var(--line)}
 .sitem p{margin:0;color:var(--mut);font-size:14px}
 .btn.dng{background:var(--r);color:#fff}
+#setOv{background:var(--bg);align-items:stretch;z-index:25}
+.spage{width:100%;height:100%;overflow:auto;-webkit-overflow-scrolling:touch;background:var(--bg)}
+.shd{background:var(--g);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 8px 10px;position:sticky;top:0;z-index:2}
+.shw,.sbody{max-width:720px;margin:auto}
+.shw{display:flex;align-items:center;gap:4px}
+.shd h3{margin:0;font-size:24px;font-weight:800}
+.back{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-items:center;padding:0}
+.sbody{display:grid;gap:14px;padding:20px 16px calc(24px + env(safe-area-inset-bottom))}
+.sbody .sitem:first-child{border-top:0;padding-top:0}
 .sheet .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border:0;background:none;font-size:26px;color:var(--mut)}
 .sheet{position:relative;max-height:90vh;overflow:auto}
 #hint .sec2{background:var(--card);color:var(--ink);border:2px solid var(--line)}
@@ -158,18 +167,19 @@ li.it.done .nm{text-decoration:line-through;color:var(--mut)}
 <select class="f" id="edC" aria-label="Kategorie"></select>
 <div class="row"><button type="button" class="btn sec" id="edX" data-t="cancel">Abbrechen</button><button class="btn" type="submit" data-t="save">Speichern</button></div>
 </form></div>
-<div class="ov" id="setOv" hidden><div class="sheet" role="dialog" aria-labelledby="setH">
-<h3 id="setH" data-t="set">Einstellungen</h3><button type="button" class="x" id="setX" aria-label="Schließen">×</button>
+<div class="ov" id="setOv" hidden><div class="spage" role="dialog" aria-modal="true" aria-labelledby="setH">
+<div class="shd"><div class="shw"><button type="button" class="back" id="setX" aria-label="Schließen"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><h3 id="setH" data-t="set">Einstellungen</h3></div></div>
+<div class="sbody">
 <div class="sitem"><b data-t="design">Design</b><div class="seg" id="thSeg"><button type="button" data-th="auto" data-t="thAuto">Automatisch</button><button type="button" data-th="light" data-t="thLight">Hell</button><button type="button" data-th="dark" data-t="thDark">Dunkel</button></div></div>
 <div class="sitem"><button type="button" class="btn sec" id="setReload" data-t="reload">App neu laden</button><p data-t="reloadD"></p></div>
 <div class="sitem"><button type="button" class="btn sec" id="setClear" data-t="clear">Liste leeren</button><p data-t="clearD"></p></div>
 <div class="sitem"><button type="button" class="btn dng" id="setReset" data-t="resetAll">Alles zurücksetzen</button><p data-t="resetAllD"></p></div>
 <p id="verT" style="margin:4px 0 0;text-align:center;font-size:13px;color:var(--mut)"></p>
-</div></div>
+</div></div></div>
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button id="toastU" data-t="undo">Rückgängig</button></div>
 <script>
 {
-const VER="1.3";
+const VER="1.4";
 const CATS=["Obst","Gemüse","Milch & Eier","Fleisch","Vorrat","Getränke","Tiefkühl","Drogerie & Haushalt","Sonstiges"];
 const MARKETS=["Alle","Nähe","Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
 const CHAINS=["Lidl","Aldi","Edeka","Netto","Kaufland","Rewe","Penny","Norma"];
