@@ -1,0 +1,1671 @@
+{
+ "woche": "KW 51 (14.12.–19.12.)",
+ "aktualisiert": "Montag 14.12.2026 07:17",
+ "region": "aldi-nord",
+ "deals": [
+  {
+   "produkt": "Chicorée 500 g",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 2,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Zucchini XXL 1 kg",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Avocados 500 g",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 3,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Erdbeeren 250 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 7,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Erdbeeren"
+  },
+  {
+   "produkt": "Kulturheidelbeeren 300 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 13,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Heidelbeeren"
+  },
+  {
+   "produkt": "Birnen rot, je kg",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Johannisbeeren 125 g",
+   "markt": "Aldi",
+   "preis": "2,22 €",
+   "grundpreis": "1 kg = 17,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Speisemöhren 2 kg",
+   "markt": "Aldi",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 0,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Karotten"
+  },
+  {
+   "produkt": "Speisekartoffeln festkochend 5 kg",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 0,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "Brokkoli 500 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Romatomaten 500 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Tomaten"
+  },
+  {
+   "produkt": "Bananen, je kg",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Bananen"
+  },
+  {
+   "produkt": "Tafeltrauben hell kernlos 500 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Tafeläpfel 800 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Äpfel"
+  },
+  {
+   "produkt": "Kiwi grün, Stück",
+   "markt": "Aldi",
+   "preis": "0,25 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Bio-Spinat 125 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 8,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Raclette-Kartoffeln 1,5 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 0,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Kartoffeln"
+  },
+  {
+   "produkt": "Grapefruit, Stück (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Birnen 1 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Mango, Stück (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Rinderfilet am Stück, je kg",
+   "markt": "Aldi",
+   "preis": "29,99 €",
+   "grundpreis": "1 kg = 29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Kasseler-Braten",
+   "markt": "Aldi",
+   "preis": "3,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gemischtes Hackfleisch XXL 1 kg",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Putenhackfleisch XXL 750 g",
+   "markt": "Aldi",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gefüllter Putenrollbraten 1 kg",
+   "markt": "Aldi",
+   "preis": "5,49 €",
+   "grundpreis": "1 kg = 5,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hähnchen-Innenfilets 400 g",
+   "markt": "Aldi",
+   "preis": "3,59 €",
+   "grundpreis": "1 kg = 8,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Junge Ente 1 kg",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Entenbrustfilet 350 g",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 14,26 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Börekstange Gyros-Style",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Superberliner",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kaninchen-Rollbraten 450 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 22,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hirsch-Medaillons 300 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "grundpreis": "1 kg = 23,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Irisches Rinderbäckchen 420 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "6,49 €",
+   "grundpreis": "1 kg = 15,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Schweinefilet ca. 500 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 7,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bratwurst Merguez XXL 480 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 12,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hähnchenbrustfilet-Teilstücke XXL 1,5 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "11,79 €",
+   "grundpreis": "1 kg = 7,86 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Ganze Lachsforelle, je kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Zimtschnecke (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Steinofen-Käsestick (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DR. OETKER Die Ofenfrische (Salami, Vier Käse, Pepperoni, Speciale)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg ab 4,80 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "IGLO Schlemmerfilet à la Bordelaise 380 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 6,55 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "CAFETERIA fein & sahnig Torte",
+   "markt": "Aldi",
+   "preis": "3,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "MÖVENPICK Eis",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Bockwürste XXL 1 kg (ab Do)",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GUTFRIED Geflügel-Fleischwurst 350 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 7,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Geflügelbrust-Aufschnitt XXL 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,19 €",
+   "grundpreis": "1 kg = 14,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "HANDL TYROL Feinster Bacon XXL 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 15,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Bacon"
+  },
+  {
+   "produkt": "Raclette-Speck 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 19,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Eismeergarnelen 270 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 16,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Garnelensalat 200 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 14,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kartoffelsalat 500 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 4,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Gemüse-Mix 750 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 2,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "RAMA Cremefine 250 ml",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 3,16 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "FERRERO Milch-Schnitte 196 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 10,15 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "LEERDAMMER Original XXL 260 g / Caractère XXL 225 g",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg ab 10,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MILSANI Reibekäse XXL 500 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 5,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "CUCINA Mascarpone XXL 500 g",
+   "markt": "Aldi",
+   "preis": "2,69 €",
+   "grundpreis": "1 kg = 5,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MEGGLE Feine Butter oder Streichzart 250 g",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 5,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "LANDLIEBE Haltbare Landmilch 1 l",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "MILSANI Schlagsahne 500 ml",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 l = 3,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "EHRMANN Almighurt 150 g",
+   "markt": "Aldi",
+   "preis": "0,35 €",
+   "grundpreis": "1 kg = 2,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "MÖVENPICK Feinjoghurt oder Pudding 150 g",
+   "markt": "Aldi",
+   "preis": "0,69 €",
+   "grundpreis": "1 kg = 4,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Frischkäsegipfel 90 g",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "grundpreis": "1 kg = 18,78 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Jamón Serrano 70 g",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 22,71 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Salsiccia 300 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 9,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Gourmet Salami 250 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 15,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wild-Leberwurst 200 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wild-Bratwurst 300 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 9,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "GÉRAMONT Scheiben fein-würzig 130 g / zartes Duo 140 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg ab 14,21 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "GÉRAMONT Französischer Weichkäse 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "GÉRAMONT Scheiben mit Skyr 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Géramont"
+  },
+  {
+   "produkt": "Raclette-Käse 200 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,19 €",
+   "grundpreis": "1 kg = 10,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "BRESSO Frischkäsespezialität 150 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "grundpreis": "1 kg = 7,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Frischkäse"
+  },
+  {
+   "produkt": "WEIHENSTEPHAN Frische Milch 1 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,95 €",
+   "grundpreis": "1 l = 0,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Milch"
+  },
+  {
+   "produkt": "KERRYGOLD Extra XXL 400 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 4,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "PRÉSIDENT Meersalzbutter 250 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 9,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "GEROLSTEINER Mineralwasser 1,5 l (Preis je Flasche)",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 0,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Volvic Wasser 6er"
+  },
+  {
+   "produkt": "GEROLSTEINER Medium 1,5 l (Preis je Flasche)",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 0,50 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Volvic Wasser 6er"
+  },
+  {
+   "produkt": "HELLA Near Water 1,5 l",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "grundpreis": "1 l = 0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HOHES C Saft 1 l",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 l = 1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "COCA-COLA, FANTA, SPRITE, MEZZO MIX 1,25 l",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "grundpreis": "1 l = 0,63 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "FUZE TEA Eistee 1,25 l",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "RED BULL Energydrink 0,25 l",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 3,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HEINEKEN Frische-Fass 5 l",
+   "markt": "Aldi",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 2,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "KROMBACHER Pils oder 0,0 % 0,5-l-Dose",
+   "markt": "Aldi",
+   "preis": "0,65 €",
+   "grundpreis": "1 l = 1,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Gutedel Baden QbA 0,75 l",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 5,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ROTKÄPPCHEN Sekt trocken/halbtrocken/alkoholfrei 0,75 l",
+   "markt": "Aldi",
+   "preis": "2,39 €",
+   "grundpreis": "1 l = 3,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Roter Glühwein 1 l",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Pastis de Marseille 0,7 l",
+   "markt": "Aldi",
+   "preis": "7,99 €",
+   "grundpreis": "1 l = 11,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "POTT Rum 0,7 l",
+   "markt": "Aldi",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ABSOLUT Vodka / Wild Berri / Tabasco 0,7 l",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "ORANGINA 0,5 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 1,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "HITCHCOCK Ingwer-Shots 0,5 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "3,49 €",
+   "grundpreis": "1 l = 6,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "POTT Eierlikör 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "8,99 €",
+   "grundpreis": "1 l = 12,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "CARLOS I Brandy de Jerez 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "grundpreis": "1 l = 28,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JIM BEAM Black 7 Jahre 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "14,99 €",
+   "grundpreis": "1 l = 21,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JIM BEAM Bourbon / Black Cherry 0,7 l (ab Do)",
+   "markt": "Aldi",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 15,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACOBS Krönung 500 g",
+   "markt": "Aldi",
+   "preis": "5,49 €",
+   "grundpreis": "1 kg = 10,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "LAVAZZA Crema Classico / Crema e Aroma 1 kg",
+   "markt": "Aldi",
+   "preis": "11,99 €",
+   "grundpreis": "1 kg = 11,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "JACOBS Kaffee-Sticks / Espresso-Sticks",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "MESSMER Wintertee",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Tee"
+  },
+  {
+   "produkt": "TRADER JOE'S Premium-Nuss-Mix 200 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 12,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nüsse"
+  },
+  {
+   "produkt": "FUNNY-FRISCH Pom-Bär 75 g",
+   "markt": "Aldi",
+   "preis": "0,88 €",
+   "grundpreis": "1 kg = 11,73 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Kekse mit Füllung 150 g",
+   "markt": "Aldi",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 8,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BALISTO 148 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 13,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "TRADER JOE'S Feuergebrannte Mandeln 200 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Tafelschokolade 90 g",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 kg = 8,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MARS Minis 227 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 13,17 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "CHOCEUR Mozartkugeln 200 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 12,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MOSER ROTH Pralinenmischung 200 g",
+   "markt": "Aldi",
+   "preis": "3,49 €",
+   "grundpreis": "1 kg = 17,45 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "HALLOREN O's 125 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 7,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "STORCK Werther's Original / Riesen",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MENTOS",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Waffelbecher 39 g",
+   "markt": "Aldi",
+   "preis": "1,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LORENZ Pommels / Monster Munch 160 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 12,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "LORENZ Crunchips 150 g",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 6,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "PÅGEN Gifflar Zimtschnecken 260 g",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 6,88 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Winterkekse / American Cookies 175 g",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BISCOTTO Florenz 500 g",
+   "markt": "Aldi",
+   "preis": "3,79 €",
+   "grundpreis": "1 kg = 7,58 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MALTESERS 158 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 15,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "CHOCEUR Schokoblätter 125 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 15,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "MILKA Pralinen",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KINDER Überraschungsei 4 × 20 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KNORR Basissauce / Feinschmeckersauce / -suppe",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BARILLA Spaghetti No. 5 1 kg",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Spaghetti"
+  },
+  {
+   "produkt": "BARILLA Penne / Maccheroni / Fusilli 1 kg",
+   "markt": "Aldi",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nudeln"
+  },
+  {
+   "produkt": "GOLDEN SEAFOOD Thunfischfilets XXL 4er",
+   "markt": "Aldi",
+   "preis": "4,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALL SEASONS Silberzwiebeln 370 ml",
+   "markt": "Aldi",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALL SEASONS Spargelabschnitte 314 ml",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALL SEASONS Champignons 3 × 200 g",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ASIA GREEN GARDEN Maiskölbchen 370 ml",
+   "markt": "Aldi",
+   "preis": "0,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "DELIKATO Sauce Hollandaise 340 g",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "KNORR Schlemmersauce 250 ml",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "grundpreis": "1 l = 3,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "BONNE MAMAN Konfitüre 370 g",
+   "markt": "Aldi",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 5,38 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "GRANDESSA Gelee 450 g",
+   "markt": "Aldi",
+   "preis": "1,59 €",
+   "grundpreis": "1 kg = 3,53 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Schottischer Räucherlachs 100 g",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 24,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Geräucherte Lachsforelle ca. 650 g",
+   "markt": "Aldi",
+   "preis": "7,79 €",
+   "grundpreis": "1 kg = 11,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Schwarzer Heilbutt 100 g",
+   "markt": "Aldi",
+   "preis": "3,99 €",
+   "grundpreis": "1 kg = 39,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Tilapia-Filet 400 g",
+   "markt": "Aldi",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 11,23 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Honig-Spezialitäten 250 g",
+   "markt": "Aldi",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 11,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "Natives Olivenöl extra 500 ml",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 11,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Olivenöl"
+  },
+  {
+   "produkt": "Sternbrötchen 315 g",
+   "markt": "Aldi",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 5,68 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "ALT BÖHMISCHER Apfel-Walnuss-Kuchen 510 g",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 5,47 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Dessert-Törtchen 180 g",
+   "markt": "Aldi",
+   "preis": "2,89 €",
+   "grundpreis": "1 kg = 16,06 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Cheesecake",
+   "markt": "Aldi",
+   "preis": "2,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Eierlikör-Sahnetorte 880 g",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "grundpreis": "1 kg = 6,81 €",
+   "gueltig": "19.12.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Vollwaschmittel XXL 6,5 kg",
+   "markt": "Aldi",
+   "preis": "8,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Scheuermilch 750 ml",
+   "markt": "Aldi",
+   "preis": "0,75 €",
+   "grundpreis": "1 l = 1,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Toilettenpapier XXL 16 × 200 Blatt",
+   "markt": "Aldi",
+   "preis": "6,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Nasenspray 20 ml (ab Do)",
+   "markt": "Aldi",
+   "preis": "0,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "MULTINORM Hustensaft 200 ml (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "MULTINORM Hustenbrausetabletten 20 St. (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Hals- und Hustenbonbons 3 × 37 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Augentropfen (ab Do)",
+   "markt": "Aldi",
+   "preis": "3,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Badeöl 250 ml (ab Do)",
+   "markt": "Aldi",
+   "preis": "2,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "MULTINORM Heißgetränk 100 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Manuka Honey 250 g (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "grundpreis": "1 kg = 39,96 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Honig"
+  },
+  {
+   "produkt": "Kalanchoe (Pflanze)",
+   "markt": "Aldi",
+   "preis": "1,49 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Hyazinthen (ab Do)",
+   "markt": "Aldi",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Phalaenopsis (ab Do)",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "XL-Plüschtier",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "E-Gitarre für Kinder",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "6.000-Teile-Puzzle",
+   "markt": "Aldi",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Experimentierkasten",
+   "markt": "Aldi",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Kinder Thermostiefel",
+   "markt": "Aldi",
+   "preis": "14,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Kinder Fleece-Hoodie",
+   "markt": "Aldi",
+   "preis": "6,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Pullover mit Wolle und Kaschmir (Damen/Herren)",
+   "markt": "Aldi",
+   "preis": "29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Schal mit Wolle und Kaschmir",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Leder-Handschuhe",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Herren-Pyjama",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Herren Retropants 3er",
+   "markt": "Aldi",
+   "preis": "16,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Socken mit Wolle 2 Paar",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MAGINON HD-LED-Projektor",
+   "markt": "Aldi",
+   "preis": "44,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "KRONTALER Wecker im Gaming-Design",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Alkaline-Batterien 20er",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Aufrollbares 3-in-1-Ladekabel",
+   "markt": "Aldi",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ADIDAS Jogginghose oder Hoodie (ab Do)",
+   "markt": "Aldi",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ADIDAS T-Shirt (ab Do)",
+   "markt": "Aldi",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "ADIDAS Tennissocken 3 Paar (ab Do)",
+   "markt": "Aldi",
+   "preis": "7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MEXX Bademantel (ab Do)",
+   "markt": "Aldi",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "MEXX Duschtuch / Handtücher (ab Do)",
+   "markt": "Aldi",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Edelstahltopf 20 cm / 24 cm (ab Do)",
+   "markt": "Aldi",
+   "preis": "ab 22,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "XXL-Kuscheldecke (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Blutdruckmessgerät / Inhalator (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "CRANE Pilates-Trainer (ab Do)",
+   "markt": "Aldi",
+   "preis": "29,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "SAMSUNG Galaxy A18 (ab Do)",
+   "markt": "Aldi",
+   "preis": "199,00 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "AMBIANO 5-in-1-Multistyler (ab Do)",
+   "markt": "Aldi",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Herren Strickpullover (ab Do)",
+   "markt": "Aldi",
+   "preis": "12,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Thermogläser 2er (ab Do)",
+   "markt": "Aldi",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  }
+ ]
+}

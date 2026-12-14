@@ -2,7 +2,7 @@ name: Mitteilung bei neuen Angeboten
 on:
   push:
     branches: [main]
-    paths: [angebote.json]
+    paths: [angebote/national.json]
   workflow_dispatch:
 jobs:
   notify:
@@ -15,12 +15,11 @@ jobs:
         run: |
           MSG=$(python3 - <<'PY'
           import json,collections
-          d=json.load(open("angebote.json",encoding="utf-8"))
+          d=json.load(open("angebote/national.json",encoding="utf-8"))
           deals=d.get("deals",[])
           c=collections.Counter(x.get("markt","?") for x in deals)
-          mine=[x for x in deals if x.get("meins")]
           maerkte=", ".join(f"{k} {v}" for k,v in c.most_common())
-          print(f"{len(deals)} Angebote / акций ({maerkte}). Davon {len(mine)} für deine Liste. {d.get('woche','')}")
+          print(f"Neue Prospekte / Новые акции: {d.get('woche','')} ({maerkte}, dazu Aldi, Edeka und Rewe aus deiner Region).")
           PY
           )
           curl -sS -H "Title: Neue Angebote / Новые акции" -H "Tags: shopping_cart" -H "Click: https://vampxera.github.io/Einkauf/" -d "$MSG" "https://ntfy.sh/$TOPIC"

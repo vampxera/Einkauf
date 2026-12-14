@@ -1,0 +1,162 @@
+{
+ "woche": "KW 51 (14.12.–19.12.)",
+ "aktualisiert": "Montag 14.12.2026 07:17",
+ "region": "rewe-ost",
+ "deals": [
+  {
+   "produkt": "Rote Bio-Tafeläpfel 550 g",
+   "markt": "Rewe",
+   "preis": "1,89 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Äpfel"
+  },
+  {
+   "produkt": "Riesenorangen 2,5 kg",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "Gold Ananas Extra Sweet, je kg",
+   "markt": "Rewe",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Grüne Tafelbirnen 1 kg",
+   "markt": "Rewe",
+   "preis": "1,69 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Passionsfrucht, Stück",
+   "markt": "Rewe",
+   "preis": "0,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Kiwi grün, Stück",
+   "markt": "Rewe",
+   "preis": "0,33 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Hackfleisch gemischt, 100 g",
+   "markt": "Rewe",
+   "preis": "1,11 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Marinierte Rinder-Rouladen, 100 g",
+   "markt": "Rewe",
+   "preis": "2,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Suppenfleisch Querrippe, 100 g",
+   "markt": "Rewe",
+   "preis": "1,39 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Kalbs-Leber, 100 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Schweine-Stielkotelett, 100 g",
+   "markt": "Rewe",
+   "preis": "0,79 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Theke: Puten-Brust oder -Schnitzel, 100 g",
+   "markt": "Rewe",
+   "preis": "1,59 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Weihnachtskaktus, Topf",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Weihnachtsstern Princettia Trio",
+   "markt": "Rewe",
+   "preis": "3,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Schmetterlingsorchidee",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Herren Hoodie",
+   "markt": "Rewe",
+   "preis": "24,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Herren Jogginghose",
+   "markt": "Rewe",
+   "preis": "19,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Retroboxershorts 3er",
+   "markt": "Rewe",
+   "preis": "15,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "BENCH Sportsocken 3er",
+   "markt": "Rewe",
+   "preis": "9,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  }
+ ]
+}
