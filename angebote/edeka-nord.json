@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 12:55",
+ "aktualisiert": "Donnerstag 17.12.2026 08:17",
  "region": "edeka-nord",
  "deals": [
   {
@@ -1144,6 +1144,67 @@
    "preis": "4,99 €",
    "gueltig": "19.12.",
    "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Arla Kærgården 200 g (ab 17.12.) (App 0,99 €)",
+   "markt": "Edeka",
+   "preis": "1,39 €",
+   "grundpreis": "1 kg = 6,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
+  },
+  {
+   "produkt": "Barilla Pasta Sauce Spezialität 400 g (App 2,69 €)",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 7,48 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Bombay Sapphire Gin 0,7 l (App 16,49 €)",
+   "markt": "Edeka",
+   "preis": "16,99 €",
+   "grundpreis": "1 l = 24,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Nestlé Choco Crossies oder Choclait Chips 115–150 g (App 1,79 €)",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Ferrero Duplo oder Kinder Riegel 18 Riegel",
+   "markt": "Edeka",
+   "preis": "4,44 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Perwoll Feinwaschmittel 27 WL (App 4,49 €)",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Sheba Katzennahrung 85 g (App 0,39 €)",
+   "markt": "Edeka",
+   "preis": "0,49 €",
+   "grundpreis": "1 kg = 5,76 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
    "meins": false
   }
  ]

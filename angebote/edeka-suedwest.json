@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 12:55",
+ "aktualisiert": "Donnerstag 17.12.2026 08:17",
  "region": "edeka-suedwest",
  "deals": [
   {
@@ -664,6 +664,15 @@
    "preis": "0,49 €",
    "gueltig": "19.12.",
    "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Billie Green Vegane Snack Balls 100 g (App 1,99 €)",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "grundpreis": "1 kg = 24,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
    "meins": false
   }
  ]

@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 12:55",
+ "aktualisiert": "Donnerstag 17.12.2026 08:17",
  "region": "edeka-minden-hannover",
  "deals": [
   {
@@ -1307,6 +1307,333 @@
   },
   {
    "produkt": "Amaryllisstrauß",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Brie de Meaux 100 g (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "2,22 €",
+   "grundpreis": "1 kg = 22,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Zum Dorfkrug Pudding 360/375 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Zum Dorfkrug Fruchtgrütze 360/375 g",
+   "markt": "Edeka",
+   "preis": "2,23 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Zum Dorfkrug Sylter Salatfrische 500 ml",
+   "markt": "Edeka",
+   "preis": "2,63 €",
+   "grundpreis": "1 l = 5,26 €",
+   "gueltig": "19.12.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Genussmomente Tête de Moine Rosetten 100 g",
+   "markt": "Edeka",
+   "preis": "3,59 €",
+   "grundpreis": "1 kg = 35,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Grana Padano fein 150 g + Reibe",
+   "markt": "Edeka",
+   "preis": "4,79 €",
+   "grundpreis": "1 kg = 31,93 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Schwarzwaldmilch Bio-Schlagsahne 500 ml",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 l = 5,98 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Kaltbach Le Gruyère 100 g",
+   "markt": "Edeka",
+   "preis": "3,69 €",
+   "grundpreis": "1 kg = 36,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Burrata 100 g",
+   "markt": "Edeka",
+   "preis": "2,79 €",
+   "grundpreis": "1 kg = 27,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Mago Geflügelwurst 100 g",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 kg = 14,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Fleischsalat 100 g",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 9,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Wiltmann Hähnchenbrustfilet in Aspik 100 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 19,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Casa Modena Prosciutto di Parma 100 g",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "grundpreis": "1 kg = 29,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Hartwurstspezialitäten 100 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 19,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Bauern- oder Jägerfrühstück 150 g",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 8,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Rügenwalder Gutsleberwurst oder Geflügelleberwurst 125 g",
+   "markt": "Edeka",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 18,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Hähnchengeschnetzeltes Madras 100 g",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 17,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Volvic Vitamin, Bio-Tee oder Vitamin+ 0,75 l",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "grundpreis": "1 l = 1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Krombacher Pils 5-l-Fass (App 10,49 €)",
+   "markt": "Edeka",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 2,20 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Pilsner Urquell 20x0,5 l",
+   "markt": "Edeka",
+   "preis": "15,99 €",
+   "grundpreis": "1 l = 1,60 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Störtebeker Bierspezialitäten 4x0,5/6x0,5 l",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Württemberger Weine 0,75 l (App 2,99 €)",
+   "markt": "Edeka",
+   "preis": "3,49 €",
+   "grundpreis": "1 l = 4,65 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Martini 0,75 l",
+   "markt": "Edeka",
+   "preis": "6,99 €",
+   "grundpreis": "1 l = 9,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Fürst von Metternich Sekt 0,75 l",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 7,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Mumm Sekt 0,75 l (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "3,79 €",
+   "grundpreis": "1 l = 5,05 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Chantré 0,7 l (ab 17.12.)",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 8,56 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Bombay Gin 0,7 l (App 15,49 €)",
+   "markt": "Edeka",
+   "preis": "15,99 €",
+   "grundpreis": "1 l = 22,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Asbach Uralt 0,7 l",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 14,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Jameson Irish Whiskey 0,7 l",
+   "markt": "Edeka",
+   "preis": "14,99 €",
+   "grundpreis": "1 l = 21,41 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Verpoorten Eierlikör 0,7 l",
+   "markt": "Edeka",
+   "preis": "10,99 €",
+   "grundpreis": "1 l = 15,70 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Cottonelle Feuchtes Toilettenpapier 38/42 Stück",
+   "markt": "Edeka",
+   "preis": "1,19 €",
+   "gueltig": "19.12.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Ferrero Kinder Duo-Kekse 150 g",
+   "markt": "Edeka",
+   "preis": "2,29 €",
+   "grundpreis": "1 kg = 15,27 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Bahlsen Gebäck 125 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 15,92 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Ferrero Minis Kinderschokolade oder Bueno 108/120 g",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Storck Merci Petits 125 g",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 14,32 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Topfrose mit Glitzer 11 cm",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "19.12.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Hyazinthen in Keramik",
    "markt": "Edeka",
    "preis": "4,99 €",
    "gueltig": "19.12.",
