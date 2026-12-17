@@ -1,6 +1,6 @@
 {
  "woche": "KW 51 (14.12.–19.12.)",
- "aktualisiert": "Montag 14.12.2026 23:05",
+ "aktualisiert": "Donnerstag 17.12.2026 08:48",
  "region": "rewe-sued",
  "deals": [
   {
@@ -1102,6 +1102,79 @@
    "preis": "2,29 €",
    "gueltig": "19.12.",
    "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Melonen-Mix, 300-g-Schale",
+   "markt": "Rewe",
+   "preis": "2,39 €",
+   "grundpreis": "1 kg = 7,97 €",
+   "gueltig": "19.12.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Weißkohl geschnitten, 300 g (+0,10 € REWE Bonus)",
+   "markt": "Rewe",
+   "preis": "0,99 €",
+   "grundpreis": "1 kg = 3,30 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Popp Meistersalat, versch. Sorten, 200 g (+0,20 € REWE Bonus)",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 8,95 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "True Fruits Smoothie, versch. Sorten, 250 ml",
+   "markt": "Rewe",
+   "preis": "2,29 €",
+   "grundpreis": "1 l = 9,16 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Noa Hummus, versch. Sorten, 175 g",
+   "markt": "Rewe",
+   "preis": "1,89 €",
+   "grundpreis": "1 kg = 10,80 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Florette Salat Wintergenuss, 100 g",
+   "markt": "Rewe",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 17,90 €",
+   "gueltig": "19.12.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Corona Mexican Beer oder alkoholfrei, 6er-Pack 0,355 l (zzgl. Pfand)",
+   "markt": "Rewe",
+   "preis": "5,99 €",
+   "grundpreis": "1 l = 2,81 €",
+   "gueltig": "19.12.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Mon Chéri, 315 g",
+   "markt": "Rewe",
+   "preis": "4,99 €",
+   "grundpreis": "1 kg = 15,84 €",
+   "gueltig": "19.12.",
+   "kategorie": "Sonstiges",
    "meins": false
   }
  ]
