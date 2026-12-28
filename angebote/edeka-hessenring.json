@@ -1,944 +1,106 @@
 {
- "woche": "KW 52 (21.12.–26.12.)",
- "aktualisiert": "Donnerstag 24.12.2026 08:15",
+ "woche": "KW 53 (28.12.–02.01.)",
+ "aktualisiert": "Montag 28.12.2026 08:09",
  "region": "edeka-hessenring",
  "deals": [
   {
-   "produkt": "Herzstücke Mango, Stück",
+   "produkt": "Lauchzwiebeln",
    "markt": "Edeka",
-   "preis": "1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": false
-  },
-  {
-   "produkt": "Dallmayr Prodomo 500 g",
-   "markt": "Edeka",
-   "preis": "5,99 €",
-   "grundpreis": "1 kg = 11,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Coca-Cola 1,25 l (App 0,79 €)",
-   "markt": "Edeka",
-   "preis": "0,89 €",
-   "grundpreis": "1 l = 0,71 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Jules Mumm Sekt 0,75 l",
-   "markt": "Edeka",
-   "preis": "3,69 €",
-   "grundpreis": "1 l = 4,92 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Unsere Heimat Kartoffeln 2 kg",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "grundpreis": "1 kg = 1,25 €",
-   "gueltig": "26.12.",
+   "preis": "0,79 €",
+   "gueltig": "02.01.",
    "kategorie": "Gemüse",
-   "meins": true,
-   "fuer": "Kartoffeln"
+   "meins": false
   },
   {
-   "produkt": "Feldsalat 150 g",
+   "produkt": "Hakle Toilettenpapier Traumweich",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Krone Räucher-Lachs",
+   "markt": "Edeka",
+   "preis": "4,49 €",
+   "grundpreis": "1 kg = 29,93 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Momente Secco",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "grundpreis": "1 l = 5,32 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Trolli Fruchtgummi",
+   "markt": "Edeka",
+   "preis": "1,09 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Arla Gratinkäse",
    "markt": "Edeka",
    "preis": "1,49 €",
    "grundpreis": "1 kg = 9,93 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": true,
-   "fuer": "Salat"
-  },
-  {
-   "produkt": "Zespri Kiwi Gold Jumbo, Stück",
-   "markt": "Edeka",
-   "preis": "1,00 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
    "meins": false
   },
   {
-   "produkt": "SanLucar Ananas extra sweet, Stück",
+   "produkt": "Rothaus Tannenzäpfle",
    "markt": "Edeka",
-   "preis": "3,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
+   "preis": "4,99 €",
+   "grundpreis": "1 l = 2,52 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "SanLucar Orangen 1,5 kg",
+   "produkt": "Unsere Heimat Bioland-Hirtenkäse",
    "markt": "Edeka",
-   "preis": "3,99 €",
-   "grundpreis": "1 kg = 2,66 €",
-   "gueltig": "26.12.",
+   "preis": "2,22 €",
+   "grundpreis": "1 kg = 14,80 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Herzstücke Riesenorangen",
+   "markt": "Edeka",
+   "preis": "ab 2,99 €",
+   "grundpreis": "1 kg = 1,50 €",
+   "gueltig": "02.01.",
    "kategorie": "Obst",
    "meins": true,
    "fuer": "Orangen"
   },
   {
-   "produkt": "SanLucar Mandarinen 1,3 kg",
-   "markt": "Edeka",
-   "preis": "3,99 €",
-   "grundpreis": "1 kg = 3,07 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Mandarinen"
-  },
-  {
-   "produkt": "Bio Demeter Bananen 1 kg",
+   "produkt": "EDEKA Herzstücke Mini Rispentomaten",
    "markt": "Edeka",
    "preis": "2,49 €",
-   "grundpreis": "1 kg = 2,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Bananen"
-  },
-  {
-   "produkt": "EDEKA Bio Zucchini 500 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "grundpreis": "1 kg = 3,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": false
-  },
-  {
-   "produkt": "Unsere Heimat Bio Hokkaido-Kürbis 1 kg",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "grundpreis": "1 kg = 1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": false
-  },
-  {
-   "produkt": "EDEKA Bio Möhren 1 kg",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "grundpreis": "1 kg = 1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": true,
-   "fuer": "Karotten"
-  },
-  {
-   "produkt": "GUT&GÜNSTIG Brokkoli 500 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "grundpreis": "1 kg = 2,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": false
-  },
-  {
-   "produkt": "GUT&GÜNSTIG Champignons braun 400 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "grundpreis": "1 kg = 4,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": false
-  },
-  {
-   "produkt": "GUT&GÜNSTIG Walnüsse 500 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "grundpreis": "1 kg = 3,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": true,
-   "fuer": "Walnüsse"
-  },
-  {
-   "produkt": "Schmetterlingsorchidee 12 cm",
-   "markt": "Edeka",
-   "preis": "9,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Floristenstrauß",
-   "markt": "Edeka",
-   "preis": "9,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Weihnachtsstern 11 cm",
-   "markt": "Edeka",
-   "preis": "9,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Waxamaryllis, Stück",
-   "markt": "Edeka",
-   "preis": "9,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Amaryllis, 3 Stiele",
-   "markt": "Edeka",
-   "preis": "7,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Mini-Pflaumentomaten 250 g (3 für 3,00 €)",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "grundpreis": "1 kg = 5,96 €",
-   "gueltig": "26.12.",
+   "grundpreis": "1 kg = 6,23 €",
+   "gueltig": "02.01.",
    "kategorie": "Gemüse",
    "meins": true,
    "fuer": "Tomaten"
   },
   {
-   "produkt": "Herzstücke Zuckererbsen 200 g",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "grundpreis": "1 kg = 14,95 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Prinzessbohnen 200 g",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "grundpreis": "1 kg = 12,45 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Zwiebelmix 750 g",
+   "produkt": "Spitzpaprika rot",
    "markt": "Edeka",
    "preis": "1,99 €",
-   "grundpreis": "1 kg = 2,65 €",
-   "gueltig": "26.12.",
+   "grundpreis": "1 kg = 3,98 €",
+   "gueltig": "02.01.",
    "kategorie": "Gemüse",
    "meins": true,
-   "fuer": "Zwiebeln"
-  },
-  {
-   "produkt": "Herzstücke Avocados genussreif, Stück",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Granatapfelkerne 100 g",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": false
-  },
-  {
-   "produkt": "Raclette-Käse (Theke), 100 g",
-   "markt": "Edeka",
-   "preis": "0,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Straehl Original Raclette, 100 g",
-   "markt": "Edeka",
-   "preis": "1,69 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Comté 30 Monate, 100 g",
-   "markt": "Edeka",
-   "preis": "3,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Roquefort, 100 g",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Appenzeller, 100 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Demeter Heumilch-Raclette, 100 g",
-   "markt": "Edeka",
-   "preis": "2,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Kaltbach Le Gruyère, 100 g",
-   "markt": "Edeka",
-   "preis": "2,69 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Frico Gouda jung, 100 g",
-   "markt": "Edeka",
-   "preis": "0,89 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Bergader Lottes Liebling, 100 g",
-   "markt": "Edeka",
-   "preis": "1,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Bio Wiesenmilch Gouda, 100 g",
-   "markt": "Edeka",
-   "preis": "1,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Wolfram Berge Tessiner Senfsauce 60 ml",
-   "markt": "Edeka",
-   "preis": "2,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Genussmomente Racletteplatte 600 g",
-   "markt": "Edeka",
-   "preis": "6,79 €",
-   "grundpreis": "1 kg = 11,32 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Genussmomente Burrata 225 g",
-   "markt": "Edeka",
-   "preis": "1,11 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Genussmomente Crème Brûlée, Tiramisu oder Panna Cotta 2x100 g",
-   "markt": "Edeka",
-   "preis": "1,69 €",
-   "grundpreis": "1 kg = 8,45 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Grana Padano 100 g",
-   "markt": "Edeka",
-   "preis": "1,79 €",
-   "grundpreis": "1 kg = 17,90 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Saint Albray oder Saint Agur 125/180 g",
-   "markt": "Edeka",
-   "preis": "2,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Alpenhain Back-Camembert 200 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "grundpreis": "1 kg = 9,95 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Kerrygold Käse in Scheiben 130–150 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Arla Buko Frischkäse 200 g",
-   "markt": "Edeka",
-   "preis": "0,88 €",
-   "grundpreis": "1 kg = 4,40 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Frischkäse"
-  },
-  {
-   "produkt": "Zott Zottarella Minis 250 g (App 1,49 €)",
-   "markt": "Edeka",
-   "preis": "1,69 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Le Rustique Raclette 360 g (App 3,29 €)",
-   "markt": "Edeka",
-   "preis": "3,59 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Leerdammer Scheiben oder Reibekäse 100–150 g (App 1,11 €)",
-   "markt": "Edeka",
-   "preis": "1,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Müller Milchreis 200 g",
-   "markt": "Edeka",
-   "preis": "0,49 €",
-   "grundpreis": "1 kg = 2,45 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Zott Sahnejoghurt 140 g",
-   "markt": "Edeka",
-   "preis": "0,44 €",
-   "grundpreis": "1 kg = 3,14 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Rama Cremefine zum Kochen 250 ml",
-   "markt": "Edeka",
-   "preis": "0,99 €",
-   "grundpreis": "1 l = 3,96 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Schwarzwaldmilch Weidemilch 1,5/3,8 % 1 l",
-   "markt": "Edeka",
-   "preis": "1,59 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Milch"
-  },
-  {
-   "produkt": "Weihenstephan haltbare Milch 1,5/3,5 % 1 l",
-   "markt": "Edeka",
-   "preis": "1,19 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Milch"
-  },
-  {
-   "produkt": "Schwälbchen Magerquark 500 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "grundpreis": "1 kg = 2,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Schwälbchen Schmand 24 % oder Schlagsahne 200 g",
-   "markt": "Edeka",
-   "preis": "1,29 €",
-   "grundpreis": "1 kg = 6,45 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Schmand"
-  },
-  {
-   "produkt": "Weihenstephan Butter oder Die Streichzarte 250 g",
-   "markt": "Edeka",
-   "preis": "0,99 €",
-   "grundpreis": "1 kg = 3,96 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Butter"
-  },
-  {
-   "produkt": "Rama mit Butter 225 g",
-   "markt": "Edeka",
-   "preis": "1,29 €",
-   "grundpreis": "1 kg = 5,73 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Apostels Zaziki 200 g",
-   "markt": "Edeka",
-   "preis": "0,89 €",
-   "grundpreis": "1 kg = 4,45 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Dr. Oetker Crème fraîche 125–150 g",
-   "markt": "Edeka",
-   "preis": "0,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Exquisa Quark 400–500 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Alpro Joghurtalternative 400 g",
-   "markt": "Edeka",
-   "preis": "1,69 €",
-   "grundpreis": "1 kg = 4,23 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Ehrmann Grand Dessert 190 g",
-   "markt": "Edeka",
-   "preis": "0,49 €",
-   "grundpreis": "1 kg = 2,58 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Danone Activia oder Activia Kefir 345–460 g (App 1,29 €)",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Kefir"
-  },
-  {
-   "produkt": "Danone Actimel 800 g",
-   "markt": "Edeka",
-   "preis": "2,22 €",
-   "grundpreis": "1 kg = 2,78 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Actimel"
-  },
-  {
-   "produkt": "Premium Baguette (3 für 5,00 €)",
-   "markt": "Edeka",
-   "preis": "2,20 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Sauerteig-Urbrot 750 g",
-   "markt": "Edeka",
-   "preis": "3,30 €",
-   "grundpreis": "1 kg = 4,40 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Tiger Ciabatta 270 g",
-   "markt": "Edeka",
-   "preis": "2,50 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Pasta Rey Nudeln 500 g",
-   "markt": "Edeka",
-   "preis": "0,85 €",
-   "grundpreis": "1 kg = 1,70 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": true,
-   "fuer": "Nudeln"
-  },
-  {
-   "produkt": "Tress Großmutters Küche Nudeln 500 g",
-   "markt": "Edeka",
-   "preis": "2,22 €",
-   "grundpreis": "1 kg = 4,44 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": true,
-   "fuer": "Nudeln"
-  },
-  {
-   "produkt": "EDEKA Bio Basis Porridge 500 g",
-   "markt": "Edeka",
-   "preis": "2,29 €",
-   "grundpreis": "1 kg = 4,58 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "EDEKA Bio Mehrkorn- oder Weizenkruste 250 g",
-   "markt": "Edeka",
-   "preis": "1,19 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Kürbiskernbrötchen, Stück (2 für 0,58 €)",
-   "markt": "Edeka",
-   "preis": "0,39 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Dinkelsteinofenbürli 400 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "grundpreis": "1 kg = 3,73 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Costa Lachsfilets 420 g",
-   "markt": "Edeka",
-   "preis": "12,99 €",
-   "grundpreis": "1 kg = 30,93 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Deutsche See Garnelen 220 g",
-   "markt": "Edeka",
-   "preis": "8,99 €",
-   "grundpreis": "1 kg = 40,86 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Coppenrath & Wiese Unsere Goldstücke 450–540 g",
-   "markt": "Edeka",
-   "preis": "1,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Conditorei Meister-Torte Mandel-Bienenstich 800 g",
-   "markt": "Edeka",
-   "preis": "6,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Langnese Cremissimo 825–900 ml",
-   "markt": "Edeka",
-   "preis": "1,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Iced Love 130 g",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Wild-Heidelbeeren 750 g",
-   "markt": "Edeka",
-   "preis": "4,99 €",
-   "grundpreis": "1 kg = 6,65 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": true,
-   "fuer": "Heidelbeeren"
-  },
-  {
-   "produkt": "Original Wagner Steinofen Pizza oder Flammkuchen 300–380 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": true,
-   "fuer": "Tiefkühlpizza"
-  },
-  {
-   "produkt": "Gustavo Gusto Steinofenpizza 410–460 g (App 3,33 €)",
-   "markt": "Edeka",
-   "preis": "3,69 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": true,
-   "fuer": "Tiefkühlpizza"
-  },
-  {
-   "produkt": "McCain Kroketten 500 g",
-   "markt": "Edeka",
-   "preis": "1,69 €",
-   "grundpreis": "1 kg = 3,38 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Herzstücke Erbsen mit Möhrchen 1 kg",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Tiefkühl",
-   "meins": false
-  },
-  {
-   "produkt": "Lachsfilets mit Haut (Fischtheke), 100 g",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Thunfisch-Steaks, 100 g",
-   "markt": "Edeka",
-   "preis": "3,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Karpfen, 100 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Regenbogenforellen, 100 g",
-   "markt": "Edeka",
-   "preis": "1,59 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Seelachsrückenfilets, 100 g",
-   "markt": "Edeka",
-   "preis": "2,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Garnelensalat mit Portweindressing, 100 g",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Riesengarnelenschwänze Black Tiger, 100 g (ab 22.12.)",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Räucherlachs geschnitten, 100 g",
-   "markt": "Edeka",
-   "preis": "3,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Friedrichs Kodiak Wildlachs 80 g",
-   "markt": "Edeka",
-   "preis": "6,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Krone Forellen-Filets, 100 g",
-   "markt": "Edeka",
-   "preis": "2,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Stremellachs Würfel, 100 g",
-   "markt": "Edeka",
-   "preis": "3,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Genussmomente Festtags-Lachs 300 g",
-   "markt": "Edeka",
-   "preis": "6,99 €",
-   "grundpreis": "1 kg = 23,30 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Austern Fines de Claire, 6 Stück",
-   "markt": "Edeka",
-   "preis": "11,90 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Rinder-Gulasch oder -Rouladen, 100 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Wiener Würstchen lang, 100 g",
-   "markt": "Edeka",
-   "preis": "0,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Schweinefilet, 100 g (App 0,99 €)",
-   "markt": "Edeka",
-   "preis": "1,11 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Iberico-Schweinekarree, 100 g",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Neuseeland Lammlachse, 100 g",
-   "markt": "Edeka",
-   "preis": "4,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Hirschfleisch aus der Keule, 100 g",
-   "markt": "Edeka",
-   "preis": "3,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Kalbsrückensteaks, 100 g",
-   "markt": "Edeka",
-   "preis": "3,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Rumpsteaks, 100 g",
-   "markt": "Edeka",
-   "preis": "2,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Schinken im Brotteig, 100 g",
-   "markt": "Edeka",
-   "preis": "1,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Premium-Fonduefleisch gemischt, 100 g",
-   "markt": "Edeka",
-   "preis": "2,22 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
+   "fuer": "Paprika"
   }
  ]
 }
