@@ -1,6 +1,6 @@
 {
  "woche": "KW 53 (28.12.–02.01.)",
- "aktualisiert": "Montag 28.12.2026 08:09",
+ "aktualisiert": "Donnerstag 31.12.2026 08:05",
  "region": "edeka-minden-hannover",
  "deals": [
   {
@@ -346,6 +346,103 @@
    "preis": "24,99 €",
    "gueltig": "31.12.",
    "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Berliner Kindl Jubiläums-Pilsener, Kasten",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "grundpreis": "1 l = 1,00 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Herzstücke Mischsalat Classic",
+   "markt": "Edeka",
+   "preis": "1,11 €",
+   "grundpreis": "1 kg = 5,55 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "The Potato Chef Kartoffelstücke",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 2,58 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Meine Zeit Dessert",
+   "markt": "Edeka",
+   "preis": "2,22 €",
+   "grundpreis": "1 kg = 12,00 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Tulpen",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Herzstücke Prinzessbohnen",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "grundpreis": "1 kg = 9,95 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Regional Bio-Champignons weiß",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "grundpreis": "1 kg = 8,95 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Glücksklee in Schale",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Kalanchoe",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Bauerngut Mariniertes Hähnchenbrustfilet Teilstück, 100 g",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "grundpreis": "1 kg = 12,90 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Hähnchen"
+  },
+  {
+   "produkt": "Hacker-Pschorr, Kasten 20 x 0,5 l",
+   "markt": "Edeka",
+   "preis": "12,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
    "meins": false
   }
  ]

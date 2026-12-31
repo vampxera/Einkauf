@@ -1,438 +1,926 @@
 {
- "woche": "KW 52 (21.12.–26.12.)",
- "aktualisiert": "Donnerstag 24.12.2026 08:15",
+ "woche": "KW 53 (28.12.–02.01.)",
+ "aktualisiert": "Donnerstag 31.12.2026 08:05",
  "region": "edeka-nord",
  "deals": [
   {
-   "produkt": "Herzstücke Riesenorangen 2 kg (App 2,99 €)",
+   "produkt": "EDEKA Herzstücke Mais",
    "markt": "Edeka",
-   "preis": "3,33 €",
-   "grundpreis": "1 kg = 1,67 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Orangen"
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": false
   },
   {
-   "produkt": "Kerrygold Butter oder Streichfett 80–250 g (App 0,99 €)",
+   "produkt": "Hendrick's Gin oder Monkey Shoulder Blended Scotch Whisky",
    "markt": "Edeka",
-   "preis": "1,19 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Butter"
+   "preis": "24,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
   },
   {
-   "produkt": "Arla Buko Frischkäse 200 g",
+   "produkt": "Domestos Kraft & Frische WC-Gel",
    "markt": "Edeka",
-   "preis": "0,88 €",
-   "grundpreis": "1 kg = 4,40 €",
-   "gueltig": "26.12.",
+   "preis": "1,69 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Odol med 3 Zahncreme",
+   "markt": "Edeka",
+   "preis": "1,39 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Hakle Traumweich Toilettenpapier",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Dithmarscher Bügelflasche oder König Pilsener, Kasten",
+   "markt": "Edeka",
+   "preis": "10,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Teekanne Kräuter- oder Früchtetee",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Tee"
+  },
+  {
+   "produkt": "7er Tulpen",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Almette Frischkäsezubereitung",
+   "markt": "Edeka",
+   "preis": "1,11 €",
+   "gueltig": "02.01.",
    "kategorie": "Milch & Eier",
    "meins": true,
    "fuer": "Frischkäse"
   },
   {
-   "produkt": "Ehrmann Grand Dessert 190 g",
+   "produkt": "Happy Day Fruchtsaft",
    "markt": "Edeka",
-   "preis": "0,49 €",
-   "grundpreis": "1 kg = 2,58 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "Gutfleisch Rumpsteak, 100 g",
+   "produkt": "Super Dickmann's Schaumküsse",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "GUT&GÜNSTIG Sturmfeuerzeug",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Kukki Cocktail",
    "markt": "Edeka",
    "preis": "2,99 €",
-   "gueltig": "26.12.",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Lorenz Erdnuß Locken",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Rügenwalder Gegrillter oder zarter Kochschinken",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
    "kategorie": "Fleisch",
    "meins": false
   },
   {
-   "produkt": "Dallmayr Prodomo 500 g",
+   "produkt": "Bad Heilbrunner Kräuter-, Gesundheits- oder Arzneitee",
    "markt": "Edeka",
-   "preis": "5,99 €",
-   "grundpreis": "1 kg = 11,98 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
+   "preis": "1,39 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": true,
+   "fuer": "Tee"
   },
   {
-   "produkt": "Langnese Cremissimo 825–1300 ml",
+   "produkt": "Mondelez oder Nuii Stieleis-Multipackung",
    "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
    "kategorie": "Tiefkühl",
    "meins": false
   },
   {
-   "produkt": "Albi Saft oder Nektar 1 l (App 1,11 €)",
+   "produkt": "Zetti Knusperflocken",
    "markt": "Edeka",
-   "preis": "1,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
    "meins": false
   },
   {
-   "produkt": "Krombacher 24x0,33 l oder 20x0,5 l",
+   "produkt": "Bio Kohlrabi weiß",
    "markt": "Edeka",
-   "preis": "10,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
    "meins": false
   },
   {
-   "produkt": "Leerdammer Scheiben 100–140 g (App 1,11 €)",
+   "produkt": "Gutfleisch Schnitzelbraten oder Schinkengulasch",
    "markt": "Edeka",
-   "preis": "1,29 €",
-   "gueltig": "26.12.",
+   "preis": "5,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Raclette-Käse",
+   "markt": "Edeka",
+   "preis": "3,59 €",
+   "gueltig": "02.01.",
    "kategorie": "Milch & Eier",
    "meins": false
   },
   {
-   "produkt": "Herzstücke Mini-Pflaumentomaten 250 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "grundpreis": "1 kg = 5,96 €",
-   "gueltig": "26.12.",
-   "kategorie": "Gemüse",
-   "meins": true,
-   "fuer": "Tomaten"
-  },
-  {
-   "produkt": "Zespri Kiwi Gold Jumbo, Stück",
-   "markt": "Edeka",
-   "preis": "1,00 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": false
-  },
-  {
-   "produkt": "Driscoll's Himbeeren 125 g",
+   "produkt": "EDEKA Herzstücke Speisekartoffeln Drillinge",
    "markt": "Edeka",
    "preis": "1,99 €",
-   "grundpreis": "1 kg = 15,92 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Himbeeren"
-  },
-  {
-   "produkt": "Herzstücke Tafeläpfel Magic Star 1 kg",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "grundpreis": "1 kg = 2,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Äpfel"
-  },
-  {
-   "produkt": "EDEKA Regional Speisekartoffeln 2 kg",
-   "markt": "Edeka",
-   "preis": "2,49 €",
-   "grundpreis": "1 kg = 1,25 €",
-   "gueltig": "26.12.",
+   "gueltig": "02.01.",
    "kategorie": "Gemüse",
    "meins": true,
    "fuer": "Kartoffeln"
   },
   {
-   "produkt": "EDEKA Bio Kulturheidelbeeren 125 g",
+   "produkt": "Ouzo Plomari, Mangaroca Batida de Coco",
    "markt": "Edeka",
-   "preis": "2,49 €",
-   "grundpreis": "1 kg = 19,92 €",
-   "gueltig": "26.12.",
-   "kategorie": "Obst",
-   "meins": true,
-   "fuer": "Heidelbeeren"
-  },
-  {
-   "produkt": "Saint Albray oder Chavroux 125–180 g",
-   "markt": "Edeka",
-   "preis": "2,29 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
+   "preis": "8,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "Danone Activia 345–460 g (App 1,29 €)",
+   "produkt": "EDEKA Herzstücke Antipasti",
    "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
    "meins": false
   },
   {
-   "produkt": "Alpro Soja-Joghurtalternative 400 g",
-   "markt": "Edeka",
-   "preis": "1,69 €",
-   "grundpreis": "1 kg = 4,23 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Danone Actimel 800 g",
-   "markt": "Edeka",
-   "preis": "2,22 €",
-   "grundpreis": "1 kg = 2,78 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": true,
-   "fuer": "Actimel"
-  },
-  {
-   "produkt": "Milram Burlander oder Benjamin, 100 g",
-   "markt": "Edeka",
-   "preis": "0,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Milch & Eier",
-   "meins": false
-  },
-  {
-   "produkt": "Kühne Grill- & Würzsauce 250 ml",
-   "markt": "Edeka",
-   "preis": "0,99 €",
-   "grundpreis": "1 l = 3,96 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Kühne Rotkohl 680 g (App 0,99 €)",
-   "markt": "Edeka",
-   "preis": "1,11 €",
-   "grundpreis": "1 kg = 1,71 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Knorr Fix",
-   "markt": "Edeka",
-   "preis": "0,44 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": false
-  },
-  {
-   "produkt": "Melitta Bella Crema ganze Bohnen 1 kg (App 9,99 €)",
+   "produkt": "Absolut Vodka, Kahlúa oder Sierra Tequila",
    "markt": "Edeka",
    "preis": "10,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
    "meins": false
   },
   {
-   "produkt": "Kölln Müsli 380–600 g",
+   "produkt": "Oldesloer oder Strothmann Weizenkorn",
    "markt": "Edeka",
-   "preis": "2,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Vorrat",
-   "meins": true,
-   "fuer": "Hafermüsli"
+   "preis": "5,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
   },
   {
-   "produkt": "Coppenrath & Wiese Unsere Goldstücke 300–540 g",
+   "produkt": "EDEKA Herzstücke Champignons braun",
    "markt": "Edeka",
-   "preis": "1,11 €",
-   "gueltig": "26.12.",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Aperitivo Italiano",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Arla Finello Reibekäse",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Palmolive Duschgel",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Carta Premium Sparkling Wine",
+   "markt": "Edeka",
+   "preis": "3,69 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Hyazinthen",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Ferrero Raffaello",
+   "markt": "Edeka",
+   "preis": "3,29 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Desperados Beer",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Lorenz Saltletts Sticks oder Brezel",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Lenor Waschmittel",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Regional Schalotten",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Meggle Kräuterbutter Riegel oder Tube",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Käsescheiben",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Bistro Baguette",
+   "markt": "Edeka",
+   "preis": "1,39 €",
+   "gueltig": "02.01.",
    "kategorie": "Tiefkühl",
    "meins": false
   },
   {
-   "produkt": "Gutfleisch Rinderrouladen, Schmorbraten oder Gulasch, 100 g",
-   "markt": "Edeka",
-   "preis": "1,59 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Gutfleisch Kasseler Stielkotelett 1 kg",
-   "markt": "Edeka",
-   "preis": "5,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Gutfleisch Schinken-Krustenbraten 1 kg",
-   "markt": "Edeka",
-   "preis": "5,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "GUT&GÜNSTIG Gemischtes Hackfleisch 500 g",
-   "markt": "Edeka",
-   "preis": "3,79 €",
-   "grundpreis": "1 kg = 7,58 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Gutfleisch Frische feine Bratwurst 300 g",
+   "produkt": "Tuc Bake Rolls oder Mini Cracker",
    "markt": "Edeka",
    "preis": "1,49 €",
-   "grundpreis": "1 kg = 4,97 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Gutfleisch Gekochter Hinterschinken, 100 g",
-   "markt": "Edeka",
-   "preis": "1,79 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Gutfleisch Bratenkasseler oder Schweinebraten 80 g",
-   "markt": "Edeka",
-   "preis": "1,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Abraham Schinken 80 g",
-   "markt": "Edeka",
-   "preis": "1,79 €",
-   "grundpreis": "1 kg = 22,38 €",
-   "gueltig": "26.12.",
-   "kategorie": "Fleisch",
-   "meins": false
-  },
-  {
-   "produkt": "Amaryllis mit Eukalyptus, Bund",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Weihnachtsstern 11 cm",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Non-Food",
-   "meins": false
-  },
-  {
-   "produkt": "Monster Energy 0,5 l",
-   "markt": "Edeka",
-   "preis": "0,88 €",
-   "grundpreis": "1 l = 1,76 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Coca-Cola oder Limonade 1,25 l",
-   "markt": "Edeka",
-   "preis": "0,88 €",
-   "grundpreis": "1 l = 0,70 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Paulaner Spezi, Cola oder Limo 0,33 l Dose (App 0,59 €)",
-   "markt": "Edeka",
-   "preis": "0,69 €",
-   "grundpreis": "1 l = 2,09 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Ramazzotti 0,7 l (App 8,99 €)",
-   "markt": "Edeka",
-   "preis": "9,49 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Baileys 0,5–0,7 l (App 8,99 €)",
-   "markt": "Edeka",
-   "preis": "9,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Freixenet Premium Sparkling 0,75 l (App 3,49 €)",
-   "markt": "Edeka",
-   "preis": "3,69 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Bree Wein 0,75 l",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "grundpreis": "1 l = 3,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Freixenet Mederaño oder Mia 0,75 l",
-   "markt": "Edeka",
-   "preis": "2,99 €",
-   "grundpreis": "1 l = 3,99 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Benediktiner Hell 20x0,5 l",
-   "markt": "Edeka",
-   "preis": "14,99 €",
-   "grundpreis": "1 l = 1,50 €",
-   "gueltig": "26.12.",
-   "kategorie": "Getränke",
-   "meins": false
-  },
-  {
-   "produkt": "Pringles 165–185 g (App 1,19 €)",
-   "markt": "Edeka",
-   "preis": "1,59 €",
-   "gueltig": "26.12.",
+   "gueltig": "02.01.",
    "kategorie": "Sonstiges",
    "meins": false
   },
   {
-   "produkt": "funny-frisch Snack-Spezialität 75–100 g",
+   "produkt": "Weihenstephan Butter oder Die Streichzarte",
    "markt": "Edeka",
    "preis": "1,11 €",
-   "gueltig": "26.12.",
-   "kategorie": "Sonstiges",
-   "meins": false
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Butter"
   },
   {
-   "produkt": "Nimm2 Lachgummi 225–325 g",
+   "produkt": "Gutfleisch Festtagswiener",
    "markt": "Edeka",
-   "preis": "0,99 €",
-   "gueltig": "26.12.",
+   "preis": "7,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "funny-frisch Ofen Chips, Intense Chips oder Erdnuss Flippies",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "gueltig": "02.01.",
    "kategorie": "Sonstiges",
    "meins": false
   },
   {
-   "produkt": "Whiskas Katzenfutter 12x85 g",
+   "produkt": "Bitburger Pils, Kasten",
+   "markt": "Edeka",
+   "preis": "11,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Raclette- oder Fonduefleisch vom Rind",
+   "markt": "Edeka",
+   "preis": "7,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Dr. Oetker Pizza Suprema",
+   "markt": "Edeka",
+   "preis": "5,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Tiefkühl",
+   "meins": true,
+   "fuer": "Tiefkühlpizza"
+  },
+  {
+   "produkt": "Nordisch Fonduefleisch von der Pute",
    "markt": "Edeka",
    "preis": "3,99 €",
-   "grundpreis": "1 kg = 3,91 €",
-   "gueltig": "26.12.",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Beck's, Kasten",
+   "markt": "Edeka",
+   "preis": "10,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Eisbergsalat, Stück",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": true,
+   "fuer": "Salat"
+  },
+  {
+   "produkt": "Michel Schneider Wein",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Oldesloer Fruchtige",
+   "markt": "Edeka",
+   "preis": "4,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Storck Toffifee",
+   "markt": "Edeka",
+   "preis": "1,11 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Nestlé Cerealien",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Bio Staudensellerie",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Kartoffelsalat mit Ei",
+   "markt": "Edeka",
+   "preis": "0,59 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Riesenorangen",
+   "markt": "Edeka",
+   "preis": "3,33 €",
+   "gueltig": "02.01.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Orangen"
+  },
+  {
+   "produkt": "Grünländer Käse",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Em-eukal Bonbons",
+   "markt": "Edeka",
+   "preis": "1,95 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Grillfackeln",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "gueltig": "02.01.",
+   "kategorie": "Non-Food",
+   "meins": false
+  },
+  {
+   "produkt": "Germini Mix",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Energy Drink 0,25-l-Dose",
+   "markt": "Edeka",
+   "preis": "0,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Flensburger Bier oder Küstenlimo, Kasten",
+   "markt": "Edeka",
+   "preis": "11,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Beefburger",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Burger Patties Rind"
+  },
+  {
+   "produkt": "Gwitterchäs",
+   "markt": "Edeka",
+   "preis": "2,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Freche Kuh Hartkäse",
+   "markt": "Edeka",
+   "preis": "2,59 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Glücksklee mit Feger",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "iglo Chicken Nuggets",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Entrecôte-Steak oder Rumpsteak",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Maggi 5 Minuten Terrine oder Magic Asia",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Kalanchoe",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Pepsi oder Schwip Schwap Cola oder Limonade, Kasten",
+   "markt": "Edeka",
+   "preis": "7,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Silvesterstrauß",
+   "markt": "Edeka",
+   "preis": "5,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Bauer Fruchtjoghurt, Kefir oder Drink",
+   "markt": "Edeka",
+   "preis": "0,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Kefir"
+  },
+  {
+   "produkt": "Ültje Erdnüsse",
+   "markt": "Edeka",
+   "preis": "1,69 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Nüsse"
+  },
+  {
+   "produkt": "Philadelphia Frischkäsezubereitung, Cottage Cheese oder Hüttenkäse",
+   "markt": "Edeka",
+   "preis": "0,88 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": true,
+   "fuer": "Philadelphia"
+  },
+  {
+   "produkt": "San Lucar Orangen oder Mandarinen",
+   "markt": "Edeka",
+   "preis": "2,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Mandarinen"
+  },
+  {
+   "produkt": "Wiesenhof Bruzzzler",
+   "markt": "Edeka",
+   "preis": "3,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Bahlsen Comtess Kuchen",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Herzstücke Limetten",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Obst",
+   "meins": false
+  },
+  {
+   "produkt": "Dickmann's Schoko Strolche oder Bites",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Regional Spitzkohl",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Wagner Airfryer Snack",
+   "markt": "Edeka",
+   "preis": "2,19 €",
+   "gueltig": "02.01.",
+   "kategorie": "Tiefkühl",
+   "meins": false
+  },
+  {
+   "produkt": "Papa Joe's Ketchup oder Mayo",
+   "markt": "Edeka",
+   "preis": "1,59 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": true,
+   "fuer": "Ketchup"
+  },
+  {
+   "produkt": "Hella Mineralwasser, Kasten",
+   "markt": "Edeka",
+   "preis": "5,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Nico Schokolierte Früchte",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Herzstücke High Protein Fertiggericht",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Tulip Bacon Streifen",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": true,
+   "fuer": "Bacon"
+  },
+  {
+   "produkt": "Helles Pülleken, Ratsherrn oder Pilsner Urquell, Kasten",
+   "markt": "Edeka",
+   "preis": "14,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Milram Gewürzquark",
+   "markt": "Edeka",
+   "preis": "0,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Moët & Chandon Rosé Impérial",
+   "markt": "Edeka",
+   "preis": "49,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Herzstücke Mini Donuts",
+   "markt": "Edeka",
+   "preis": "2,59 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Fondue- oder Raclettefleisch",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Demeter Bio Tafeläpfel Braeburn",
+   "markt": "Edeka",
+   "preis": "2,22 €",
+   "gueltig": "02.01.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Äpfel"
+  },
+  {
+   "produkt": "Pantene Pro-V Shampoo oder Spülung",
+   "markt": "Edeka",
+   "preis": "3,29 €",
+   "gueltig": "02.01.",
+   "kategorie": "Drogerie & Haushalt",
+   "meins": false
+  },
+  {
+   "produkt": "Erdbeeren",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Obst",
+   "meins": true,
+   "fuer": "Erdbeeren"
+  },
+  {
+   "produkt": "Wasa Selection oder Protein+",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Hochland Käse-Sauce, Sandwich- oder Toast-Scheiben",
+   "markt": "Edeka",
+   "preis": "1,79 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Aperol Aperitivo",
+   "markt": "Edeka",
+   "preis": "9,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Regional Pastinaken oder Petersilienwurzeln",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Bratengulasch",
+   "markt": "Edeka",
+   "preis": "1,59 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Pfanner Eistee",
+   "markt": "Edeka",
+   "preis": "1,19 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Schöfferhofer Weizen-Mix",
+   "markt": "Edeka",
+   "preis": "4,19 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Milchjunge",
+   "markt": "Edeka",
+   "preis": "1,29 €",
+   "gueltig": "02.01.",
+   "kategorie": "Milch & Eier",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Weihnachtsmarkt-Krakauer oder Bratwurst",
+   "markt": "Edeka",
+   "preis": "4,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Kühne Schlemmertöpfchen Gürkchen",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Cola oder Limonade",
+   "markt": "Edeka",
+   "preis": "0,89 €",
+   "gueltig": "02.01.",
+   "kategorie": "Getränke",
+   "meins": false
+  },
+  {
+   "produkt": "Ming Chu Glückskekse",
+   "markt": "Edeka",
+   "preis": "1,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Sonstiges",
+   "meins": false
+  },
+  {
+   "produkt": "Gutfleisch Raclette- oder Fonduefleisch vom Schwein",
+   "markt": "Edeka",
+   "preis": "3,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "Abraham Katenschinken",
+   "markt": "Edeka",
+   "preis": "2,49 €",
+   "gueltig": "02.01.",
+   "kategorie": "Fleisch",
+   "meins": false
+  },
+  {
+   "produkt": "EDEKA Bio Fenchel",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
+   "kategorie": "Gemüse",
+   "meins": false
+  },
+  {
+   "produkt": "Dallmayr Capsa Kaffeekapseln",
+   "markt": "Edeka",
+   "preis": "2,59 €",
+   "gueltig": "02.01.",
+   "kategorie": "Vorrat",
+   "meins": false
+  },
+  {
+   "produkt": "Block House Brot",
+   "markt": "Edeka",
+   "preis": "1,99 €",
+   "gueltig": "02.01.",
    "kategorie": "Sonstiges",
    "meins": false
   }
